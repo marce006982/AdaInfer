@@ -1,0 +1,4160 @@
+[
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "all_small",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "h4",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "fixed",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "slack",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "tuned_static",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "reserve",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120201,
+    "policy": "observed_only",
+    "trace": [
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 0.0,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 1.371591782687291,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 2.597828591361483,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 4.098380279616688,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 5.437352613798254,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 6.923818932787739,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 8.332088792963013,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 9.810763588956208,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 11.359699986956393,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 12.718181183551225,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 14.321985016366195,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 15.544035822493164,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 16.995778467927487,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 18.365010616661095,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 19.672464244213355,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 20.931517773346275,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 22.219978745110495,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 23.427307786242526,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 24.913207920453274,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 26.395093702090694,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 27.70411176100494,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 28.998410490852223,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 30.202527039465586,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 31.438182795903252,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 32.6679093298957,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 34.07158150163588,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 35.45798230549164,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 36.73030767496999,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 37.966642854015966,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 39.23974867528909,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 40.636178803081904,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 42.07289542026565,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 43.47783627620514,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 44.93899238692641,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 46.36347410300315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 47.66539396137149,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 49.00049642882315,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 50.41968787218381,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 51.610509518129774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 52.97592651635444,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 54.41335929673049,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 55.84781170693943,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 57.376761000789834,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 58.78541218044099,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 60.08398122771262,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 61.635785262392076,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 62.95857275997313,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 64.39000000000001,
+        "deadline_s": 1.5
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "h4",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "reserve",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "fixed",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "slack",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "tuned_static",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "observed_only",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  },
+  {
+    "gap": 1.37,
+    "scale": 1.0,
+    "pattern": "interleaved",
+    "seed": 2026120202,
+    "policy": "all_small",
+    "trace": [
+      {
+        "id": "29e1ed9c7781_normal",
+        "mode": "normal",
+        "offset_s": 0.0,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "ca5eaea1444c_recovery",
+        "mode": "recovery",
+        "offset_s": 1.2898159197552876,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b2ca7b329e56_normal",
+        "mode": "normal",
+        "offset_s": 2.665377114853242,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "651fa7ad4578_recovery",
+        "mode": "recovery",
+        "offset_s": 4.151429536789558,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "a8e51e6d39f3_normal",
+        "mode": "normal",
+        "offset_s": 5.641274554120231,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "29e1ed9c7781_recovery",
+        "mode": "recovery",
+        "offset_s": 7.054435464430873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "4fc6a1ecda56_normal",
+        "mode": "normal",
+        "offset_s": 8.571497438580792,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "2a168d1d1654_recovery",
+        "mode": "recovery",
+        "offset_s": 9.958451787060579,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "baa57f87b196_normal",
+        "mode": "normal",
+        "offset_s": 11.10258336978445,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "62dba5a97d17_recovery",
+        "mode": "recovery",
+        "offset_s": 12.554472977728913,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "0885236e7ead_normal",
+        "mode": "normal",
+        "offset_s": 13.932396908035962,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3bfef4caa835_recovery",
+        "mode": "recovery",
+        "offset_s": 15.388871462813281,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "ca5eaea1444c_normal",
+        "mode": "normal",
+        "offset_s": 16.79603343285443,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3a3f3e2f6a84_recovery",
+        "mode": "recovery",
+        "offset_s": 17.969682788534666,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "06f272f34641_normal",
+        "mode": "normal",
+        "offset_s": 19.18504878746109,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b2ca7b329e56_recovery",
+        "mode": "recovery",
+        "offset_s": 20.683324113176873,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dc82b5697457_normal",
+        "mode": "normal",
+        "offset_s": 22.00263338094832,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "0885236e7ead_recovery",
+        "mode": "recovery",
+        "offset_s": 23.49811282498915,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "651fa7ad4578_normal",
+        "mode": "normal",
+        "offset_s": 25.019530298104108,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "3ddb867b3b82_recovery",
+        "mode": "recovery",
+        "offset_s": 26.337361185431984,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "b87f5546c036_normal",
+        "mode": "normal",
+        "offset_s": 27.822107647525335,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e1330f34eb5f_recovery",
+        "mode": "recovery",
+        "offset_s": 29.077152203021054,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "62dba5a97d17_normal",
+        "mode": "normal",
+        "offset_s": 30.289286288838838,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "4fc6a1ecda56_recovery",
+        "mode": "recovery",
+        "offset_s": 31.627852432978454,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "2a168d1d1654_normal",
+        "mode": "normal",
+        "offset_s": 33.12619105547188,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "b87f5546c036_recovery",
+        "mode": "recovery",
+        "offset_s": 34.41835018539148,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3a3f3e2f6a84_normal",
+        "mode": "normal",
+        "offset_s": 35.862723843974436,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "d675ea576b43_recovery",
+        "mode": "recovery",
+        "offset_s": 37.10329904857836,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "dbe6870e1e92_normal",
+        "mode": "normal",
+        "offset_s": 38.52813139692573,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "804d32444833_recovery",
+        "mode": "recovery",
+        "offset_s": 39.76902946696898,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3bfef4caa835_normal",
+        "mode": "normal",
+        "offset_s": 41.222223746996214,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dbe6870e1e92_recovery",
+        "mode": "recovery",
+        "offset_s": 42.54772046850372,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "d675ea576b43_normal",
+        "mode": "normal",
+        "offset_s": 43.76394033767072,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "a8e51e6d39f3_recovery",
+        "mode": "recovery",
+        "offset_s": 45.138722209881784,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "804d32444833_normal",
+        "mode": "normal",
+        "offset_s": 46.40486150372626,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "cbd03a1b862c_recovery",
+        "mode": "recovery",
+        "offset_s": 47.92662441501312,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e7fef3359e2d_normal",
+        "mode": "normal",
+        "offset_s": 49.25789380299958,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "baa57f87b196_recovery",
+        "mode": "recovery",
+        "offset_s": 50.785903512260774,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e6b00102e73d_normal",
+        "mode": "normal",
+        "offset_s": 52.25925663747798,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "dc82b5697457_recovery",
+        "mode": "recovery",
+        "offset_s": 53.53558560185524,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "018caad950b0_normal",
+        "mode": "normal",
+        "offset_s": 54.91065807717119,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e7fef3359e2d_recovery",
+        "mode": "recovery",
+        "offset_s": 56.25457841363851,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "e1330f34eb5f_normal",
+        "mode": "normal",
+        "offset_s": 57.54093718277357,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "e6b00102e73d_recovery",
+        "mode": "recovery",
+        "offset_s": 58.85638416699672,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "3ddb867b3b82_normal",
+        "mode": "normal",
+        "offset_s": 60.230176487833994,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "018caad950b0_recovery",
+        "mode": "recovery",
+        "offset_s": 61.37108280875616,
+        "deadline_s": 4.0
+      },
+      {
+        "id": "cbd03a1b862c_normal",
+        "mode": "normal",
+        "offset_s": 62.89174258719729,
+        "deadline_s": 1.5
+      },
+      {
+        "id": "06f272f34641_recovery",
+        "mode": "recovery",
+        "offset_s": 64.38999999999999,
+        "deadline_s": 4.0
+      }
+    ]
+  }
+]

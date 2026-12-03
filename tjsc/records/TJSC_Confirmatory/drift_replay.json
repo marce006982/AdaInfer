@@ -1,0 +1,605 @@
+{
+  "protocol": "All 8 conditions; 4 group-disjoint development folds, 12 new seeds; first half interval factor 1.5 vs second half 0.5 or reverse, renormalized to same mean; measured replay only; static comparator frozen from stationary development tuning",
+  "rows": [
+    {
+      "pattern": "interleaved",
+      "gap": 1.37,
+      "direction": "slow_to_fast",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 291,
+          "correct": 432,
+          "timely": 411,
+          "large": 288
+        },
+        "slack": {
+          "n": 576,
+          "joint": 351,
+          "correct": 426,
+          "timely": 499,
+          "large": 240
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 373,
+          "correct": 416,
+          "timely": 532,
+          "large": 169
+        },
+        "probability": {
+          "n": 576,
+          "joint": 345,
+          "correct": 429,
+          "timely": 486,
+          "large": 248
+        },
+        "h4": {
+          "n": 576,
+          "joint": 367,
+          "correct": 428,
+          "timely": 514,
+          "large": 239
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 363,
+          "correct": 416,
+          "timely": 522,
+          "large": 209
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 367,
+          "correct": 428,
+          "timely": 514,
+          "large": 243
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 384,
+          "large": 0
+        }
+      }
+    },
+    {
+      "pattern": "interleaved",
+      "gap": 1.37,
+      "direction": "fast_to_slow",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 258,
+          "correct": 432,
+          "timely": 370,
+          "large": 288
+        },
+        "slack": {
+          "n": 576,
+          "joint": 350,
+          "correct": 424,
+          "timely": 498,
+          "large": 240
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 388,
+          "correct": 388,
+          "timely": 576,
+          "large": 18
+        },
+        "probability": {
+          "n": 576,
+          "joint": 329,
+          "correct": 422,
+          "timely": 476,
+          "large": 248
+        },
+        "h4": {
+          "n": 576,
+          "joint": 365,
+          "correct": 420,
+          "timely": 518,
+          "large": 234
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 372,
+          "correct": 395,
+          "timely": 553,
+          "large": 59
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 365,
+          "correct": 420,
+          "timely": 518,
+          "large": 234
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 384,
+          "large": 0
+        }
+      }
+    },
+    {
+      "pattern": "interleaved",
+      "gap": 2.11,
+      "direction": "slow_to_fast",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 372,
+          "correct": 432,
+          "timely": 514,
+          "large": 288
+        },
+        "slack": {
+          "n": 576,
+          "joint": 374,
+          "correct": 428,
+          "timely": 520,
+          "large": 279
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 368,
+          "correct": 418,
+          "timely": 524,
+          "large": 228
+        },
+        "probability": {
+          "n": 576,
+          "joint": 374,
+          "correct": 428,
+          "timely": 520,
+          "large": 281
+        },
+        "h4": {
+          "n": 576,
+          "joint": 374,
+          "correct": 428,
+          "timely": 520,
+          "large": 279
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 370,
+          "correct": 423,
+          "timely": 521,
+          "large": 266
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 374,
+          "correct": 428,
+          "timely": 520,
+          "large": 281
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 396,
+          "large": 252
+        }
+      }
+    },
+    {
+      "pattern": "interleaved",
+      "gap": 2.11,
+      "direction": "fast_to_slow",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 361,
+          "correct": 432,
+          "timely": 499,
+          "large": 288
+        },
+        "slack": {
+          "n": 576,
+          "joint": 378,
+          "correct": 429,
+          "timely": 522,
+          "large": 266
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 398,
+          "correct": 398,
+          "timely": 576,
+          "large": 48
+        },
+        "probability": {
+          "n": 576,
+          "joint": 363,
+          "correct": 429,
+          "timely": 505,
+          "large": 281
+        },
+        "h4": {
+          "n": 576,
+          "joint": 381,
+          "correct": 430,
+          "timely": 524,
+          "large": 265
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 366,
+          "correct": 385,
+          "timely": 557,
+          "large": 114
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 378,
+          "correct": 428,
+          "timely": 523,
+          "large": 270
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 390,
+          "large": 249
+        }
+      }
+    },
+    {
+      "pattern": "burst",
+      "gap": 1.37,
+      "direction": "slow_to_fast",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 306,
+          "correct": 425,
+          "timely": 414,
+          "large": 263
+        },
+        "slack": {
+          "n": 576,
+          "joint": 357,
+          "correct": 419,
+          "timely": 511,
+          "large": 221
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 368,
+          "correct": 405,
+          "timely": 536,
+          "large": 157
+        },
+        "probability": {
+          "n": 576,
+          "joint": 352,
+          "correct": 419,
+          "timely": 506,
+          "large": 228
+        },
+        "h4": {
+          "n": 576,
+          "joint": 361,
+          "correct": 418,
+          "timely": 516,
+          "large": 219
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 361,
+          "correct": 413,
+          "timely": 521,
+          "large": 199
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 362,
+          "correct": 421,
+          "timely": 513,
+          "large": 228
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 371,
+          "large": 194
+        }
+      }
+    },
+    {
+      "pattern": "burst",
+      "gap": 1.37,
+      "direction": "fast_to_slow",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 309,
+          "correct": 439,
+          "timely": 408,
+          "large": 258
+        },
+        "slack": {
+          "n": 576,
+          "joint": 384,
+          "correct": 427,
+          "timely": 531,
+          "large": 211
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 389,
+          "correct": 389,
+          "timely": 576,
+          "large": 15
+        },
+        "probability": {
+          "n": 576,
+          "joint": 378,
+          "correct": 426,
+          "timely": 521,
+          "large": 221
+        },
+        "h4": {
+          "n": 576,
+          "joint": 385,
+          "correct": 421,
+          "timely": 538,
+          "large": 212
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 396,
+          "correct": 397,
+          "timely": 575,
+          "large": 59
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 380,
+          "correct": 419,
+          "timely": 532,
+          "large": 220
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 387,
+          "large": 191
+        }
+      }
+    },
+    {
+      "pattern": "burst",
+      "gap": 2.11,
+      "direction": "slow_to_fast",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 363,
+          "correct": 430,
+          "timely": 481,
+          "large": 283
+        },
+        "slack": {
+          "n": 576,
+          "joint": 401,
+          "correct": 430,
+          "timely": 543,
+          "large": 249
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 389,
+          "correct": 418,
+          "timely": 543,
+          "large": 206
+        },
+        "probability": {
+          "n": 576,
+          "joint": 399,
+          "correct": 429,
+          "timely": 540,
+          "large": 255
+        },
+        "h4": {
+          "n": 576,
+          "joint": 401,
+          "correct": 430,
+          "timely": 543,
+          "large": 249
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 393,
+          "correct": 421,
+          "timely": 543,
+          "large": 240
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 400,
+          "correct": 428,
+          "timely": 542,
+          "large": 256
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 400,
+          "large": 241
+        }
+      }
+    },
+    {
+      "pattern": "burst",
+      "gap": 2.11,
+      "direction": "fast_to_slow",
+      "metrics": {
+        "all_small": {
+          "n": 576,
+          "joint": 384,
+          "correct": 384,
+          "timely": 576,
+          "large": 0
+        },
+        "fixed": {
+          "n": 576,
+          "joint": 353,
+          "correct": 433,
+          "timely": 466,
+          "large": 278
+        },
+        "slack": {
+          "n": 576,
+          "joint": 398,
+          "correct": 425,
+          "timely": 549,
+          "large": 244
+        },
+        "reserve": {
+          "n": 576,
+          "joint": 395,
+          "correct": 395,
+          "timely": 576,
+          "large": 48
+        },
+        "probability": {
+          "n": 576,
+          "joint": 396,
+          "correct": 425,
+          "timely": 544,
+          "large": 247
+        },
+        "h4": {
+          "n": 576,
+          "joint": 398,
+          "correct": 425,
+          "timely": 549,
+          "large": 243
+        },
+        "opportunity": {
+          "n": 576,
+          "joint": 384,
+          "correct": 389,
+          "timely": 570,
+          "large": 112
+        },
+        "observed_only": {
+          "n": 576,
+          "joint": 401,
+          "correct": 425,
+          "timely": 550,
+          "large": 248
+        },
+        "tuned_static": {
+          "n": 576,
+          "joint": 404,
+          "large": 238
+        }
+      }
+    }
+  ],
+  "stats": {
+    "all_small": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": -0.08680555555555555
+    },
+    "fixed": {
+      "win": 7,
+      "tie": 0,
+      "loss": 1,
+      "mean_pp": 9.874131944444445
+    },
+    "slack": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 1.6276041666666667
+    },
+    "reserve": {
+      "win": 0,
+      "tie": 8,
+      "loss": 0,
+      "mean_pp": 0.0
+    },
+    "probability": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 2.8645833333333335
+    },
+    "h4": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 0.78125
+    },
+    "opportunity": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 1.3671875
+    },
+    "observed_only": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 0.8897569444444444
+    },
+    "tuned_static": {
+      "win": 3,
+      "tie": 0,
+      "loss": 5,
+      "mean_pp": -1.0416666666666667
+    }
+  }
+}

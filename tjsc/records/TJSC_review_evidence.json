@@ -1,0 +1,2383 @@
+{
+  "q_l": 2.900374978999025,
+  "q_s": 0.2295564790001663,
+  "fresh": {
+    "aggregates": {
+      "all_small": {
+        "n": 384,
+        "joint": 208,
+        "large": 0,
+        "correct": 208,
+        "timely": 384,
+        "normal": 184,
+        "recovery": 24,
+        "service_s": 123.65906076307874
+      },
+      "h4": {
+        "n": 384,
+        "joint": 289,
+        "large": 180,
+        "correct": 308,
+        "timely": 365,
+        "normal": 166,
+        "recovery": 123,
+        "service_s": 435.29789291106863
+      },
+      "fixed": {
+        "n": 384,
+        "joint": 273,
+        "large": 192,
+        "correct": 312,
+        "timely": 345,
+        "normal": 154,
+        "recovery": 119,
+        "service_s": 455.18911667494103
+      },
+      "slack": {
+        "n": 384,
+        "joint": 289,
+        "large": 179,
+        "correct": 307,
+        "timely": 366,
+        "normal": 167,
+        "recovery": 122,
+        "service_s": 434.97250457415066
+      },
+      "tuned_static": {
+        "n": 384,
+        "joint": 271,
+        "large": 123,
+        "correct": 275,
+        "timely": 380,
+        "normal": 180,
+        "recovery": 91,
+        "service_s": 338.94700364886376
+      },
+      "reserve": {
+        "n": 384,
+        "joint": 256,
+        "large": 89,
+        "correct": 258,
+        "timely": 382,
+        "normal": 182,
+        "recovery": 74,
+        "service_s": 279.5726647089614
+      },
+      "observed_only": {
+        "n": 384,
+        "joint": 289,
+        "large": 182,
+        "correct": 307,
+        "timely": 366,
+        "normal": 167,
+        "recovery": 122,
+        "service_s": 438.6522227239475
+      }
+    },
+    "cells": {
+      "interleaved/1.37": {
+        "all_small": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 13.969825029009371,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.895542918995488,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "h4": [
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 54.69843093997042,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.613668816004065,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "fixed": [
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.534583631015266,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 33,
+            "large": 24,
+            "correct": 39,
+            "timely": 42,
+            "normal": 17,
+            "recovery": 16,
+            "service_s": 55.658020915987436,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "slack": [
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.40665447807987,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.553843128014705,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "tuned_static": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.841447629063623,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.813419283993426,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "reserve": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.698288913961733,
+            "diag": {
+              "recovery": 24,
+              "warm_start": 1,
+              "forecast_reject": 23
+            },
+            "rejection_budget_s": [
+              2.7990719050139887,
+              2.855501286503568,
+              2.8901088055135915,
+              2.9432942099956563,
+              2.9434762529854197,
+              2.929741523512348,
+              2.8901165165152634,
+              2.8705506110054557,
+              2.870603602998017,
+              2.8705547070057946,
+              2.8636885524974787,
+              2.848433762010245,
+              2.8635321724941605,
+              2.8486262370061013,
+              2.848441633999755,
+              2.8636983764954493,
+              2.870538964001753,
+              2.863517869503994,
+              2.8634737735046656,
+              2.867269924507127,
+              2.8705331400051364,
+              2.8705446280000615,
+              2.8707778049938497
+            ]
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.906849286024226,
+            "diag": {
+              "recovery": 24,
+              "forecast_reject": 24
+            },
+            "rejection_budget_s": [
+              2.790823586998158,
+              2.875573262994294,
+              2.912829673005035,
+              2.9126040800038027,
+              2.9125885279936483,
+              2.9126017749949824,
+              2.906599567999365,
+              2.9066114710003603,
+              2.9065997909929138,
+              2.9066545099922223,
+              2.9065889439953025,
+              2.8865585169987753,
+              2.886480790999485,
+              2.8864938780025113,
+              2.8867254570068326,
+              2.886717936999048,
+              2.877350980998017,
+              2.877416963005089,
+              2.877351875999011,
+              2.877341251994949,
+              2.8753254300099798,
+              2.8748924969986547,
+              2.874438586004544,
+              2.874908111989498
+            ]
+          }
+        ],
+        "observed_only": [
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.40489000505477,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 24,
+            "correct": 39,
+            "timely": 43,
+            "normal": 18,
+            "recovery": 16,
+            "service_s": 55.61026458998094,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ]
+      },
+      "interleaved/2.11": {
+        "all_small": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 16.35084049399302,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 16.70554069908394,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "h4": [
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 58.21326364703418,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.676504684000975,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "fixed": [
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 58.131630871022935,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.95052137598395,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "slack": [
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 57.97906274703564,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.723021271056496,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "tuned_static": [
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 57.33375958194665,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.90366602895665,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "reserve": [
+          {
+            "n": 48,
+            "joint": 38,
+            "large": 23,
+            "correct": 38,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 15,
+            "service_s": 55.832105627981946,
+            "diag": {
+              "recovery": 24,
+              "warm_start": 1,
+              "admitted": 23
+            },
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.838005540004815,
+            "diag": {
+              "recovery": 24,
+              "admitted": 24
+            },
+            "rejection_budget_s": []
+          }
+        ],
+        "observed_only": [
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 58.07853812893154,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 16,
+            "service_s": 57.825234628006,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ]
+      },
+      "burst/1.37": {
+        "all_small": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.753615663023083,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.680345334025333,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "h4": [
+          {
+            "n": 48,
+            "joint": 35,
+            "large": 20,
+            "correct": 37,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 14,
+            "service_s": 48.92955073901976,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 20,
+            "correct": 38,
+            "timely": 44,
+            "normal": 19,
+            "recovery": 15,
+            "service_s": 49.37130580600933,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "fixed": [
+          {
+            "n": 48,
+            "joint": 28,
+            "large": 24,
+            "correct": 39,
+            "timely": 37,
+            "normal": 17,
+            "recovery": 11,
+            "service_s": 55.77985019297921,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 24,
+            "correct": 39,
+            "timely": 35,
+            "normal": 13,
+            "recovery": 13,
+            "service_s": 55.50176071100577,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "slack": [
+          {
+            "n": 48,
+            "joint": 36,
+            "large": 20,
+            "correct": 37,
+            "timely": 47,
+            "normal": 22,
+            "recovery": 14,
+            "service_s": 49.05123260199616,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 33,
+            "large": 19,
+            "correct": 37,
+            "timely": 44,
+            "normal": 19,
+            "recovery": 14,
+            "service_s": 48.30747366297874,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "tuned_static": [
+          {
+            "n": 48,
+            "joint": 35,
+            "large": 16,
+            "correct": 35,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 12,
+            "service_s": 42.72593549796147,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 31,
+            "large": 15,
+            "correct": 33,
+            "timely": 46,
+            "normal": 21,
+            "recovery": 10,
+            "service_s": 41.724973368953215,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "reserve": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.912478578014998,
+            "diag": {
+              "recovery": 24,
+              "forecast_reject": 24
+            },
+            "rejection_budget_s": [
+              2.8725059520074865,
+              2.8901792885080795,
+              2.907855280005606,
+              2.943216276500607,
+              2.9433681774971774,
+              2.90787950399681,
+              2.8725266869878396,
+              2.8704073109911405,
+              2.8725249269919004,
+              2.870406191002985,
+              2.862990543995693,
+              2.858029401002568,
+              2.8580306170042604,
+              2.847668464506569,
+              2.8582120860082796,
+              2.8629435369875864,
+              2.8702295220064116,
+              2.8681274259870406,
+              2.865310420995229,
+              2.8704173590012942,
+              2.872689916010131,
+              2.8702352509935736,
+              2.8702140989989857,
+              2.8725161280017346
+            ]
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 14.574780920040212,
+            "diag": {
+              "recovery": 24,
+              "warm_start": 1,
+              "forecast_reject": 23
+            },
+            "rejection_budget_s": [
+              2.7908192739851074,
+              2.8332040534951375,
+              2.9305379680081387,
+              2.9129938000114635,
+              2.912980745008099,
+              2.909917900993605,
+              2.9068123689939966,
+              2.896632676500303,
+              2.8966301804975956,
+              2.9066501329944003,
+              2.9068131689855363,
+              2.896874719510379,
+              2.8867505130183417,
+              2.896637316509441,
+              2.8966938915036735,
+              2.8867383540055016,
+              2.8777402639825596,
+              2.8765273850003723,
+              2.8777581530011958,
+              2.882192766490334,
+              2.8765318649966503,
+              2.8753709890152095,
+              2.8748468220001087
+            ]
+          }
+        ],
+        "observed_only": [
+          {
+            "n": 48,
+            "joint": 35,
+            "large": 20,
+            "correct": 36,
+            "timely": 47,
+            "normal": 22,
+            "recovery": 13,
+            "service_s": 48.54906046895485,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 34,
+            "large": 20,
+            "correct": 38,
+            "timely": 44,
+            "normal": 19,
+            "recovery": 15,
+            "service_s": 49.51825781793741,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ]
+      },
+      "burst/2.11": {
+        "all_small": [
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 16.29035828099586,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 26,
+            "large": 0,
+            "correct": 26,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 3,
+            "service_s": 16.012992343952646,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "h4": [
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 22,
+            "correct": 38,
+            "timely": 47,
+            "normal": 23,
+            "recovery": 14,
+            "service_s": 55.60776257402904,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 22,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 55.187405705000856,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "fixed": [
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 24,
+            "correct": 39,
+            "timely": 46,
+            "normal": 22,
+            "recovery": 15,
+            "service_s": 58.43094651996216,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 24,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 58.201802456984296,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "slack": [
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 22,
+            "correct": 38,
+            "timely": 47,
+            "normal": 23,
+            "recovery": 14,
+            "service_s": 55.810046501021134,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 22,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 55.141170183967915,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "tuned_static": [
+          {
+            "n": 48,
+            "joint": 38,
+            "large": 22,
+            "correct": 38,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 15,
+            "service_s": 54.60506625601556,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 22,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 54.99873600197316,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ],
+        "reserve": [
+          {
+            "n": 48,
+            "joint": 38,
+            "large": 21,
+            "correct": 38,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 15,
+            "service_s": 52.742763707006816,
+            "diag": {
+              "recovery": 24,
+              "admitted": 21,
+              "head_infeasible": 1,
+              "forecast_reject": 2
+            },
+            "rejection_budget_s": [
+              3.0297437259869184,
+              2.571188693997101
+            ]
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 21,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 54.06739213592664,
+            "diag": {
+              "recovery": 24,
+              "warm_start": 1,
+              "admitted": 21,
+              "head_infeasible": 2
+            },
+            "rejection_budget_s": []
+          }
+        ],
+        "observed_only": [
+          {
+            "n": 48,
+            "joint": 37,
+            "large": 23,
+            "correct": 38,
+            "timely": 47,
+            "normal": 23,
+            "recovery": 14,
+            "service_s": 56.9325753620069,
+            "diag": {},
+            "rejection_budget_s": []
+          },
+          {
+            "n": 48,
+            "joint": 39,
+            "large": 23,
+            "correct": 39,
+            "timely": 48,
+            "normal": 23,
+            "recovery": 16,
+            "service_s": 56.733401723075076,
+            "diag": {},
+            "rejection_budget_s": []
+          }
+        ]
+      }
+    },
+    "blocks": [
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "seed": 2026120201,
+        "joint": {
+          "all_small": 26,
+          "h4": 34,
+          "fixed": 34,
+          "slack": 34,
+          "tuned_static": 26,
+          "reserve": 26,
+          "observed_only": 34
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "seed": 2026120202,
+        "joint": {
+          "h4": 34,
+          "reserve": 26,
+          "fixed": 33,
+          "slack": 34,
+          "tuned_static": 26,
+          "observed_only": 34,
+          "all_small": 26
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "seed": 2026120201,
+        "joint": {
+          "all_small": 26,
+          "h4": 39,
+          "fixed": 39,
+          "slack": 39,
+          "tuned_static": 39,
+          "reserve": 38,
+          "observed_only": 39
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "seed": 2026120202,
+        "joint": {
+          "h4": 37,
+          "reserve": 37,
+          "fixed": 37,
+          "slack": 37,
+          "tuned_static": 37,
+          "observed_only": 37,
+          "all_small": 26
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "seed": 2026120201,
+        "joint": {
+          "all_small": 26,
+          "h4": 35,
+          "fixed": 28,
+          "slack": 36,
+          "tuned_static": 35,
+          "reserve": 26,
+          "observed_only": 35
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "seed": 2026120202,
+        "joint": {
+          "h4": 34,
+          "reserve": 26,
+          "fixed": 26,
+          "slack": 33,
+          "tuned_static": 31,
+          "observed_only": 34,
+          "all_small": 26
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "seed": 2026120201,
+        "joint": {
+          "all_small": 26,
+          "h4": 37,
+          "fixed": 37,
+          "slack": 37,
+          "tuned_static": 38,
+          "reserve": 38,
+          "observed_only": 37
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "seed": 2026120202,
+        "joint": {
+          "h4": 39,
+          "reserve": 39,
+          "fixed": 39,
+          "slack": 39,
+          "tuned_static": 39,
+          "observed_only": 39,
+          "all_small": 26
+        }
+      }
+    ]
+  },
+  "drift": {
+    "all_small": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": -0.08680555555555555
+    },
+    "fixed": {
+      "win": 7,
+      "tie": 0,
+      "loss": 1,
+      "mean_pp": 9.874131944444445
+    },
+    "slack": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 1.6276041666666667
+    },
+    "reserve": {
+      "win": 0,
+      "tie": 8,
+      "loss": 0,
+      "mean_pp": 0.0
+    },
+    "probability": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 2.8645833333333335
+    },
+    "h4": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 0.78125
+    },
+    "opportunity": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 1.3671875
+    },
+    "observed_only": {
+      "win": 5,
+      "tie": 0,
+      "loss": 3,
+      "mean_pp": 0.8897569444444444
+    },
+    "tuned_static": {
+      "win": 3,
+      "tie": 0,
+      "loss": 5,
+      "mean_pp": -1.0416666666666667
+    }
+  },
+  "mix": {
+    "protocol": "Development-only four group-disjoint folds; 12 positions per trace; 12 fresh seeds; five recovery fractions; cyclic sampling within held-out class if count exceeds six; evenly spaced or one cyclic recovery burst; 2 gaps; all eight policies; measured replay.",
+    "rows": [
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "recovery_count": 2,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 489,
+            "correct": 508,
+            "timely": 557,
+            "large": 96
+          },
+          "slack": {
+            "n": 576,
+            "joint": 489,
+            "correct": 508,
+            "timely": 557,
+            "large": 96
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 489,
+            "correct": 508,
+            "timely": 557,
+            "large": 96
+          },
+          "h4": {
+            "n": 576,
+            "joint": 489,
+            "correct": 508,
+            "timely": 557,
+            "large": 96
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 484,
+            "correct": 494,
+            "timely": 566,
+            "large": 52
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 489,
+            "correct": 508,
+            "timely": 557,
+            "large": 96
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "recovery_count": 4,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 439,
+            "correct": 474,
+            "timely": 537,
+            "large": 192
+          },
+          "slack": {
+            "n": 576,
+            "joint": 439,
+            "correct": 474,
+            "timely": 537,
+            "large": 192
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 439,
+            "correct": 474,
+            "timely": 537,
+            "large": 192
+          },
+          "h4": {
+            "n": 576,
+            "joint": 439,
+            "correct": 474,
+            "timely": 537,
+            "large": 192
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 423,
+            "correct": 442,
+            "timely": 553,
+            "large": 105
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 439,
+            "correct": 474,
+            "timely": 537,
+            "large": 192
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "recovery_count": 6,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 356,
+            "correct": 432,
+            "timely": 497,
+            "large": 288
+          },
+          "slack": {
+            "n": 576,
+            "joint": 356,
+            "correct": 430,
+            "timely": 499,
+            "large": 286
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 356,
+            "correct": 432,
+            "timely": 497,
+            "large": 288
+          },
+          "h4": {
+            "n": 576,
+            "joint": 356,
+            "correct": 430,
+            "timely": 499,
+            "large": 286
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 339,
+            "correct": 377,
+            "timely": 535,
+            "large": 147
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 356,
+            "correct": 432,
+            "timely": 497,
+            "large": 288
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "recovery_count": 8,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 221,
+            "correct": 388,
+            "timely": 356,
+            "large": 384
+          },
+          "slack": {
+            "n": 576,
+            "joint": 328,
+            "correct": 377,
+            "timely": 520,
+            "large": 315
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 314,
+            "correct": 378,
+            "timely": 498,
+            "large": 325
+          },
+          "h4": {
+            "n": 576,
+            "joint": 328,
+            "correct": 377,
+            "timely": 520,
+            "large": 315
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 311,
+            "correct": 331,
+            "timely": 550,
+            "large": 161
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 323,
+            "correct": 377,
+            "timely": 513,
+            "large": 317
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 1.37,
+        "recovery_count": 10,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 127,
+            "correct": 347,
+            "timely": 199,
+            "large": 427
+          },
+          "slack": {
+            "n": 576,
+            "joint": 320,
+            "correct": 340,
+            "timely": 555,
+            "large": 347
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 309,
+            "correct": 338,
+            "timely": 537,
+            "large": 356
+          },
+          "h4": {
+            "n": 576,
+            "joint": 320,
+            "correct": 340,
+            "timely": 555,
+            "large": 347
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 266,
+            "correct": 274,
+            "timely": 565,
+            "large": 176
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 315,
+            "correct": 338,
+            "timely": 544,
+            "large": 352
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "recovery_count": 2,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "slack": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 506,
+            "correct": 506,
+            "timely": 576,
+            "large": 88
+          },
+          "probability": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "h4": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "recovery_count": 4,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          },
+          "slack": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 470,
+            "correct": 470,
+            "timely": 576,
+            "large": 176
+          },
+          "probability": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          },
+          "h4": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 474,
+            "correct": 474,
+            "timely": 576,
+            "large": 192
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "recovery_count": 6,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          },
+          "slack": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 426,
+            "correct": 426,
+            "timely": 576,
+            "large": 264
+          },
+          "probability": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          },
+          "h4": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 432,
+            "correct": 432,
+            "timely": 576,
+            "large": 288
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "recovery_count": 8,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 383,
+            "correct": 388,
+            "timely": 570,
+            "large": 384
+          },
+          "slack": {
+            "n": 576,
+            "joint": 380,
+            "correct": 385,
+            "timely": 570,
+            "large": 380
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 369,
+            "correct": 369,
+            "timely": 575,
+            "large": 309
+          },
+          "probability": {
+            "n": 576,
+            "joint": 382,
+            "correct": 386,
+            "timely": 571,
+            "large": 381
+          },
+          "h4": {
+            "n": 576,
+            "joint": 380,
+            "correct": 385,
+            "timely": 570,
+            "large": 380
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 376,
+            "correct": 377,
+            "timely": 574,
+            "large": 356
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 382,
+            "correct": 386,
+            "timely": 571,
+            "large": 381
+          }
+        }
+      },
+      {
+        "pattern": "interleaved",
+        "gap": 2.11,
+        "recovery_count": 10,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 336,
+            "correct": 354,
+            "timely": 558,
+            "large": 480
+          },
+          "slack": {
+            "n": 576,
+            "joint": 336,
+            "correct": 345,
+            "timely": 567,
+            "large": 444
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 330,
+            "correct": 330,
+            "timely": 576,
+            "large": 346
+          },
+          "probability": {
+            "n": 576,
+            "joint": 330,
+            "correct": 343,
+            "timely": 563,
+            "large": 459
+          },
+          "h4": {
+            "n": 576,
+            "joint": 336,
+            "correct": 345,
+            "timely": 567,
+            "large": 444
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 331,
+            "correct": 339,
+            "timely": 568,
+            "large": 420
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 330,
+            "correct": 343,
+            "timely": 563,
+            "large": 459
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "recovery_count": 2,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 479,
+            "correct": 508,
+            "timely": 546,
+            "large": 96
+          },
+          "slack": {
+            "n": 576,
+            "joint": 485,
+            "correct": 508,
+            "timely": 553,
+            "large": 91
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 485,
+            "correct": 507,
+            "timely": 554,
+            "large": 89
+          },
+          "h4": {
+            "n": 576,
+            "joint": 485,
+            "correct": 508,
+            "timely": 553,
+            "large": 91
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 485,
+            "correct": 494,
+            "timely": 567,
+            "large": 46
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 485,
+            "correct": 507,
+            "timely": 554,
+            "large": 89
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "recovery_count": 4,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 392,
+            "correct": 474,
+            "timely": 470,
+            "large": 192
+          },
+          "slack": {
+            "n": 576,
+            "joint": 453,
+            "correct": 468,
+            "timely": 561,
+            "large": 149
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 447,
+            "correct": 470,
+            "timely": 552,
+            "large": 153
+          },
+          "h4": {
+            "n": 576,
+            "joint": 453,
+            "correct": 468,
+            "timely": 561,
+            "large": 149
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 432,
+            "correct": 439,
+            "timely": 568,
+            "large": 79
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 447,
+            "correct": 469,
+            "timely": 553,
+            "large": 152
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "recovery_count": 6,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 300,
+            "correct": 433,
+            "timely": 383,
+            "large": 278
+          },
+          "slack": {
+            "n": 576,
+            "joint": 416,
+            "correct": 430,
+            "timely": 562,
+            "large": 209
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 408,
+            "correct": 429,
+            "timely": 554,
+            "large": 216
+          },
+          "h4": {
+            "n": 576,
+            "joint": 416,
+            "correct": 430,
+            "timely": 562,
+            "large": 209
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 379,
+            "correct": 384,
+            "timely": 570,
+            "large": 105
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 410,
+            "correct": 430,
+            "timely": 555,
+            "large": 215
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "recovery_count": 8,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 226,
+            "correct": 389,
+            "timely": 315,
+            "large": 353
+          },
+          "slack": {
+            "n": 576,
+            "joint": 363,
+            "correct": 375,
+            "timely": 564,
+            "large": 269
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 349,
+            "correct": 376,
+            "timely": 541,
+            "large": 282
+          },
+          "h4": {
+            "n": 576,
+            "joint": 363,
+            "correct": 375,
+            "timely": 564,
+            "large": 269
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 317,
+            "correct": 326,
+            "timely": 565,
+            "large": 141
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 357,
+            "correct": 377,
+            "timely": 550,
+            "large": 279
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 1.37,
+        "recovery_count": 10,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 140,
+            "correct": 350,
+            "timely": 233,
+            "large": 420
+          },
+          "slack": {
+            "n": 576,
+            "joint": 310,
+            "correct": 331,
+            "timely": 555,
+            "large": 337
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "probability": {
+            "n": 576,
+            "joint": 302,
+            "correct": 332,
+            "timely": 537,
+            "large": 347
+          },
+          "h4": {
+            "n": 576,
+            "joint": 310,
+            "correct": 331,
+            "timely": 555,
+            "large": 337
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 262,
+            "correct": 270,
+            "timely": 567,
+            "large": 171
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 304,
+            "correct": 333,
+            "timely": 538,
+            "large": 346
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "recovery_count": 2,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 497,
+            "correct": 497,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "slack": {
+            "n": 576,
+            "joint": 509,
+            "correct": 509,
+            "timely": 576,
+            "large": 94
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 506,
+            "correct": 506,
+            "timely": 576,
+            "large": 83
+          },
+          "probability": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          },
+          "h4": {
+            "n": 576,
+            "joint": 509,
+            "correct": 509,
+            "timely": 576,
+            "large": 94
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 509,
+            "correct": 509,
+            "timely": 576,
+            "large": 93
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 508,
+            "correct": 508,
+            "timely": 576,
+            "large": 96
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "recovery_count": 4,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 441,
+            "correct": 441,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 469,
+            "correct": 474,
+            "timely": 570,
+            "large": 192
+          },
+          "slack": {
+            "n": 576,
+            "joint": 470,
+            "correct": 473,
+            "timely": 572,
+            "large": 183
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 466,
+            "correct": 466,
+            "timely": 576,
+            "large": 144
+          },
+          "probability": {
+            "n": 576,
+            "joint": 467,
+            "correct": 470,
+            "timely": 572,
+            "large": 186
+          },
+          "h4": {
+            "n": 576,
+            "joint": 470,
+            "correct": 473,
+            "timely": 572,
+            "large": 183
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 466,
+            "correct": 468,
+            "timely": 573,
+            "large": 175
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 467,
+            "correct": 470,
+            "timely": 572,
+            "large": 186
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "recovery_count": 6,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 384,
+            "correct": 384,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 426,
+            "correct": 432,
+            "timely": 569,
+            "large": 288
+          },
+          "slack": {
+            "n": 576,
+            "joint": 422,
+            "correct": 425,
+            "timely": 573,
+            "large": 266
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 422,
+            "correct": 422,
+            "timely": 576,
+            "large": 209
+          },
+          "probability": {
+            "n": 576,
+            "joint": 421,
+            "correct": 425,
+            "timely": 571,
+            "large": 275
+          },
+          "h4": {
+            "n": 576,
+            "joint": 422,
+            "correct": 425,
+            "timely": 573,
+            "large": 266
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 424,
+            "correct": 425,
+            "timely": 575,
+            "large": 250
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 421,
+            "correct": 425,
+            "timely": 571,
+            "large": 275
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "recovery_count": 8,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 329,
+            "correct": 329,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 372,
+            "correct": 388,
+            "timely": 554,
+            "large": 384
+          },
+          "slack": {
+            "n": 576,
+            "joint": 379,
+            "correct": 381,
+            "timely": 574,
+            "large": 352
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 368,
+            "correct": 369,
+            "timely": 575,
+            "large": 279
+          },
+          "probability": {
+            "n": 576,
+            "joint": 371,
+            "correct": 380,
+            "timely": 563,
+            "large": 361
+          },
+          "h4": {
+            "n": 576,
+            "joint": 379,
+            "correct": 381,
+            "timely": 574,
+            "large": 352
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 376,
+            "correct": 380,
+            "timely": 572,
+            "large": 337
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 371,
+            "correct": 380,
+            "timely": 563,
+            "large": 361
+          }
+        }
+      },
+      {
+        "pattern": "burst",
+        "gap": 2.11,
+        "recovery_count": 10,
+        "metrics": {
+          "all_small": {
+            "n": 576,
+            "joint": 273,
+            "correct": 273,
+            "timely": 576,
+            "large": 0
+          },
+          "fixed": {
+            "n": 576,
+            "joint": 334,
+            "correct": 354,
+            "timely": 545,
+            "large": 480
+          },
+          "slack": {
+            "n": 576,
+            "joint": 337,
+            "correct": 342,
+            "timely": 569,
+            "large": 442
+          },
+          "reserve": {
+            "n": 576,
+            "joint": 328,
+            "correct": 328,
+            "timely": 576,
+            "large": 342
+          },
+          "probability": {
+            "n": 576,
+            "joint": 337,
+            "correct": 341,
+            "timely": 567,
+            "large": 456
+          },
+          "h4": {
+            "n": 576,
+            "joint": 337,
+            "correct": 342,
+            "timely": 569,
+            "large": 442
+          },
+          "opportunity": {
+            "n": 576,
+            "joint": 336,
+            "correct": 339,
+            "timely": 572,
+            "large": 414
+          },
+          "observed_only": {
+            "n": 576,
+            "joint": 337,
+            "correct": 341,
+            "timely": 567,
+            "large": 456
+          }
+        }
+      }
+    ]
+  }
+}

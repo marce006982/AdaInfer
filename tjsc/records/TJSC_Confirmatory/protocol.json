@@ -1,0 +1,41 @@
+{
+  "cohort_sha256": "59f23f314ecc06203e3851b0434876aca2450ffc2523e68d31c95c5476d14e2a",
+  "tuning_sha256": "2c3d4d60809c622895dbafa050b6ce47a18258695d40cc8bedab5fcd59e85d86",
+  "conditions": [
+    [
+      "interleaved",
+      1.37
+    ],
+    [
+      "interleaved",
+      2.11
+    ],
+    [
+      "burst",
+      1.37
+    ],
+    [
+      "burst",
+      2.11
+    ]
+  ],
+  "seeds": [
+    2026120201,
+    2026120202
+  ],
+  "policies": [
+    "all_small",
+    "fixed",
+    "slack",
+    "h4",
+    "observed_only",
+    "tuned_static",
+    "reserve"
+  ],
+  "deadlines": {
+    "normal": 1.5,
+    "recovery": 4.0
+  },
+  "cap": 128,
+  "note": "No model outcomes from confirmatory cohort used in selection; controller unchanged."
+}
