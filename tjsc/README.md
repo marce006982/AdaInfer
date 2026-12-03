@@ -1,6 +1,6 @@
 # AdaInfer: Deadline-Aware Model Selection with Routine-Time Reservation for Edge Inference
 
-TJSC manuscript companion artifact (version v2.1.0-tjsc). Authors: Yu Gong and Ling Wang, Harbin Institute of Technology.
+TJSC manuscript companion artifact (version v2.1.1-tjsc). Authors: Yu Gong and Ling Wang, Harbin Institute of Technology.
 
 This version is a distinct deadline-aware FIFO model-selection mechanism, not the tabular Q-learning controller in the legacy v1.0.0 artifact.
 
@@ -19,7 +19,7 @@ Python 3.10 or later; the offline checks use only the standard library and do no
 
     git clone https://github.com/marce006982/AdaInfer.git
     cd AdaInfer
-    git checkout v2.1.0-tjsc
+    git checkout v2.1.1-tjsc
     python -B tjsc/verify.py
 
 The initial matched online campaigns contain 272 runs and 13,056 request positions on Jetson Orin, Jetson Thor and RTX 5060 Ti, including the second model pair and normalized desktop load. The closed-loop records contain 384 episode instances. Repeated task states across arrival seeds are not independent observations. The 84-cell development grid is a replay of measured service time and correctness, not 84 new live campaigns.
@@ -49,7 +49,7 @@ The legacy Q-learning artifact remains available in the v1.0.0 release.
 
 ## Independent-cohort and workload sensitivity evidence
 
-Version v2.1.0-tjsc includes the complete 56-run Orin evaluation on 24 task groups disjoint from both the calibration and first evaluation cohorts (2,688 request positions). In total the next-action campaigns contain 328 runs and 15,744 request positions. The independent cohort includes all seven tested policies, including the calibration-tuned static slack comparator. All outcomes are retained, including negative comparisons. The unchanged reserve obtains 256/384 timely-correct responses, versus 289/384 for head slack and 271/384 for tuned static, with 89 versus 179 and 123 larger-model calls respectively.
+Version v2.1.1-tjsc includes the complete 56-run Orin evaluation on 24 task groups disjoint from both the calibration and first evaluation cohorts (2,688 request positions). In total the next-action campaigns contain 328 runs and 15,744 request positions. The independent cohort includes all seven tested policies, including the calibration-tuned static slack comparator. All outcomes are retained, including negative comparisons. The unchanged reserve obtains 256/384 timely-correct responses, versus 289/384 for head slack and 271/384 for tuned static, with 89 versus 179 and 123 larger-model calls respectively.
 
 The additional records include the frozen cohort and protocol, per-request outputs and plans, eight arrival-rate-change replay conditions and twenty request-composition replay conditions. Use:
 
@@ -57,3 +57,7 @@ The additional records include the frozen cohort and protocol, per-request outpu
     python -B tjsc/verify_review.py
 
 The second command independently reconstructs all 2,688 fresh-cohort decisions, parses raw model outputs, checks deadlines and queue visibility, and reproduces the 20-cell composition replay from the original measured development outcomes. The eight dynamic-arrival replay results can be regenerated using replay/TJSC_Confirmatory/drift_replay.py in a disposable copy. The native live execution script is replay/TJSC_Confirmatory/confirmatory_live.py; copy the frozen independent_cases.json, independent_manifest.json, tuned_static.json and independent_inventory.json from records/TJSC_Confirmatory/ and configure local models/environment. The archived records permit offline verification without device setup. No new GPU outcomes were collected for the composition replay.
+
+## Paired quality-resource accounting
+
+Run python -B tjsc/verify_joint_resource.py to reconstruct the five Qwen-pair online comparisons against head slack from matched request IDs, arrival plans and deadlines. The table reports 1,728 request positions per policy; the Orin pool has 768 positions per policy. These are descriptive totals, not independent observations or estimates for a deployment mixture. Cumulative service time is measured worker service, not energy. All underlying records are unchanged from v2.1.0-tjsc.

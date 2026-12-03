@@ -2,7 +2,7 @@
 
 ## Deadline-aware TJSC version
 
-The current manuscript, **AdaInfer: Deadline-Aware Model Selection with Routine-Time Reservation for Edge Inference**, has its own code and data in [tjsc/](tjsc/README.md), released as [v2.1.0-tjsc](https://github.com/marce006982/AdaInfer/releases/tag/v2.1.0-tjsc). It uses failure feedback, dispatch slack and routine-time reservation across three GPU platforms. Run the offline audit with python -B tjsc/verify.py and python -B tjsc/verify_review.py. The v2.0.0-tjsc release remains available.
+The current manuscript, **AdaInfer: Deadline-Aware Model Selection with Routine-Time Reservation for Edge Inference**, has its own code and data in [tjsc/](tjsc/README.md), released as [v2.1.1-tjsc](https://github.com/marce006982/AdaInfer/releases/tag/v2.1.1-tjsc). It uses failure feedback, dispatch slack and routine-time reservation across three GPU platforms. Run the offline audit with python -B tjsc/verify.py and python -B tjsc/verify_review.py. The v2.0.0-tjsc and v2.1.0-tjsc releases remain available. Run python -B tjsc/verify_joint_resource.py for paired resource accounting.
 
 The remainder of this README documents the legacy tabular Q-learning artifact (v1.0.0).
 

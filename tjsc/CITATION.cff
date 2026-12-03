@@ -7,7 +7,7 @@ authors:
     family-names: Gong
   - given-names: Ling
     family-names: Wang
-version: "2.1.0-tjsc"
+version: "2.1.1-tjsc"
 date-released: 2026-12-04
 url: "https://github.com/marce006982/AdaInfer"
 repository-code: "https://github.com/marce006982/AdaInfer"
