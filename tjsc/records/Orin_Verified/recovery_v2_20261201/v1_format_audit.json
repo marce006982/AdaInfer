@@ -1,0 +1,37 @@
+{
+  "opportunity/4B": {
+    "n": 2,
+    "invalid": 1,
+    "numbered_action_rejected": 1
+  },
+  "opportunity/0.6B": {
+    "n": 382,
+    "invalid": 376,
+    "numbered_action_rejected": 356
+  },
+  "slack/4B": {
+    "n": 186,
+    "invalid": 56,
+    "numbered_action_rejected": 55
+  },
+  "slack/0.6B": {
+    "n": 187,
+    "invalid": 179,
+    "numbered_action_rejected": 179
+  },
+  "small/0.6B": {
+    "n": 384,
+    "invalid": 379,
+    "numbered_action_rejected": 359
+  },
+  "fixed/4B": {
+    "n": 206,
+    "invalid": 40,
+    "numbered_action_rejected": 35
+  },
+  "fixed/0.6B": {
+    "n": 128,
+    "invalid": 106,
+    "numbered_action_rejected": 106
+  }
+}

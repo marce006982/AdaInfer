@@ -1,0 +1,1594 @@
+[
+  {
+    "id": "84f80a3ce2bd_normal",
+    "source": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026/game.tw-pddl",
+    "source_sha256": "84f80a3ce2bd94d3651a4faa8d6225dff5721c65914ef77d32679307fa35770f",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 2",
+      "take egg 3 from countertop 2",
+      "go to microwave 1",
+      "heat egg 3 with microwave 1",
+      "go to countertop 2"
+    ],
+    "last_result": "You arrive at countertop 2. On the countertop 2, you see a bread 2, a bread 1, a cellphone 1, a egg 2, a egg 1, a fork 2, a kettle 1, a knife 1, a ladle 1, a lettuce 1, a pot 2, a potato 2, a spatula 2, and a tomato 3.",
+    "choices": [
+      "go to drawer 1",
+      "go to coffeemachine 1",
+      "go to stoveburner 4",
+      "go to fridge 1",
+      "go to toaster 1",
+      "move egg 3 to countertop 2"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [],
+    "prompt": "Goal: heat some egg and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a bread 2, a bread 1, a cellphone 1, a egg 3, a egg 2, a egg 1, a fork 2, a kettle 1, a knife 1, a ladle 1, a lettuce 1, a pot 2, a potato 2, a spatula 2, and a tomato 3.\n> take egg 3 from countertop 2\nYou pick up the egg 3 from the countertop 2.\n> go to microwave 1\nYou arrive at microwave 1. The microwave 1 is closed.\n> heat egg 3 with microwave 1\nYou heat the egg 3 using the microwave 1.\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a bread 2, a bread 1, a cellphone 1, a egg 2, a egg 1, a fork 2, a kettle 1, a knife 1, a ladle 1, a lettuce 1, a pot 2, a potato 2, a spatula 2, and a tomato 3.\n\nCurrent observation:\nYou arrive at countertop 2. On the countertop 2, you see a bread 2, a bread 1, a cellphone 1, a egg 2, a egg 1, a fork 2, a kettle 1, a knife 1, a ladle 1, a lettuce 1, a pot 2, a potato 2, a spatula 2, and a tomato 3.\n\nPick the best next action to finish the goal.\n1. go to drawer 1\n2. go to coffeemachine 1\n3. go to stoveburner 4\n4. go to fridge 1\n5. go to toaster 1\n6. move egg 3 to countertop 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2",
+    "split": "valid_seen"
+  },
+  {
+    "id": "84f80a3ce2bd_recovery",
+    "source": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026/game.tw-pddl",
+    "source_sha256": "84f80a3ce2bd94d3651a4faa8d6225dff5721c65914ef77d32679307fa35770f",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 2",
+      "take egg 3 from countertop 2",
+      "go to microwave 1",
+      "heat egg 3 with microwave 1",
+      "go to countertop 2",
+      "go to fridge 1",
+      "open fridge 1",
+      "move egg 3 to fridge 1",
+      "go to drawer 8",
+      "move egg 3 to countertop 2"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to stoveburner 2",
+      "go to fridge 1",
+      "go to cabinet 6",
+      "go to countertop 2",
+      "go to drawer 3",
+      "go to drawer 13"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take egg 3 from fridge 1",
+      "go to countertop 2",
+      "move egg 3 to countertop 2"
+    ],
+    "prompt": "Goal: heat some egg and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a bread 2, a bread 1, a cellphone 1, a egg 2, a egg 1, a fork 2, a kettle 1, a knife 1, a ladle 1, a lettuce 1, a pot 2, a potato 2, a spatula 2, and a tomato 3.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> open fridge 1\nYou open the fridge 1. The fridge 1 is open. In it, you see a bowl 1, a pan 1, a plate 2, and a potato 1.\n> move egg 3 to fridge 1\nYou move the egg 3 to the fridge 1.\n> go to drawer 8\nYou arrive at drawer 8. On the drawer 8, you see nothing.\n> move egg 3 to countertop 2\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to stoveburner 2\n2. go to fridge 1\n3. go to cabinet 6\n4. go to countertop 2\n5. go to drawer 3\n6. go to drawer 13\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_heat_then_place_in_recep-Egg-None-CounterTop-2",
+    "split": "valid_seen"
+  },
+  {
+    "id": "703a71ff3651_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874/game.tw-pddl",
+    "source_sha256": "703a71ff3651b588f0bc7b682417fc0d2d90c91263920e2dfed2b730a021f83c",
+    "mode": "normal",
+    "prefix": [
+      "go to diningtable 1",
+      "take bowl 1 from diningtable 1",
+      "go to fridge 1",
+      "cool bowl 1 with fridge 1",
+      "go to cabinet 13"
+    ],
+    "last_result": "You arrive at cabinet 13. On the cabinet 13, you see nothing.",
+    "choices": [
+      "go to diningtable 1",
+      "move bowl 1 to cabinet 13",
+      "go to drawer 1",
+      "go to garbagecan 1",
+      "go to coffeemachine 1",
+      "go to cabinet 11"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a cool bowl in cabinet.\n\nRecent observations and actions:\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bowl 1, a bread 1, a butterknife 1, a dishsponge 1, a egg 2, a fork 3, a fork 1, a ladle 1, a lettuce 1, a pan 2, a saltshaker 1, and a soapbottle 2.\n> take bowl 1 from diningtable 1\nYou pick up the bowl 1 from the diningtable 1.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool bowl 1 with fridge 1\nYou cool the bowl 1 using the fridge 1.\n> go to cabinet 13\nYou arrive at cabinet 13. On the cabinet 13, you see nothing.\n\nCurrent observation:\nYou arrive at cabinet 13. On the cabinet 13, you see nothing.\n\nPick the best next action to finish the goal.\n1. go to diningtable 1\n2. move bowl 1 to cabinet 13\n3. go to drawer 1\n4. go to garbagecan 1\n5. go to coffeemachine 1\n6. go to cabinet 11\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20",
+    "split": "valid_seen"
+  },
+  {
+    "id": "703a71ff3651_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874/game.tw-pddl",
+    "source_sha256": "703a71ff3651b588f0bc7b682417fc0d2d90c91263920e2dfed2b730a021f83c",
+    "mode": "recovery",
+    "prefix": [
+      "go to diningtable 1",
+      "take bowl 1 from diningtable 1",
+      "go to fridge 1",
+      "cool bowl 1 with fridge 1",
+      "go to cabinet 13",
+      "go to diningtable 1",
+      "move bowl 1 to diningtable 1",
+      "go to cabinet 9",
+      "move bowl 1 to cabinet 13"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 5",
+      "go to diningtable 1",
+      "go to cabinet 7",
+      "go to cabinet 3",
+      "go to fridge 1",
+      "go to cabinet 4"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take bowl 1 from diningtable 1",
+      "go to cabinet 13",
+      "move bowl 1 to cabinet 13"
+    ],
+    "prompt": "Goal: put a cool bowl in cabinet.\n\nRecent observations and actions:\n> cool bowl 1 with fridge 1\nYou cool the bowl 1 using the fridge 1.\n> go to cabinet 13\nYou arrive at cabinet 13. On the cabinet 13, you see nothing.\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bread 1, a butterknife 1, a dishsponge 1, a egg 2, a fork 3, a fork 1, a ladle 1, a lettuce 1, a pan 2, a saltshaker 1, and a soapbottle 2.\n> move bowl 1 to diningtable 1\nYou move the bowl 1 to the diningtable 1.\n> go to cabinet 9\nYou arrive at cabinet 9. The cabinet 9 is closed.\n> move bowl 1 to cabinet 13\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 5\n2. go to diningtable 1\n3. go to cabinet 7\n4. go to cabinet 3\n5. go to fridge 1\n6. go to cabinet 4\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20",
+    "split": "valid_seen"
+  },
+  {
+    "id": "a032de7156b9_normal",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+    "source_sha256": "a032de7156b99bd2297a6df1d9382fa24c2c4986fd18ea25a8ef10cb15e77817",
+    "mode": "normal",
+    "prefix": [
+      "go to bed 1",
+      "take book 2 from bed 1",
+      "go to desk 1",
+      "move book 2 to desk 1",
+      "go to bed 1",
+      "take book 1 from bed 1",
+      "go to desk 1"
+    ],
+    "last_result": "You arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 2, a laptop 1, and a pencil 2.",
+    "choices": [
+      "go to bed 1",
+      "go to sidetable 1",
+      "go to drawer 3",
+      "move book 1 to desk 1",
+      "examine desk 1",
+      "go to drawer 2"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: find two book and put them in desk.\n\nRecent observations and actions:\n> take book 2 from bed 1\nYou pick up the book 2 from the bed 1.\n> go to desk 1\nYou arrive at desk 1. On the desk 1, you see a alarmclock 1, a laptop 1, and a pencil 2.\n> move book 2 to desk 1\nYou move the book 2 to the desk 1.\n> go to bed 1\nYou arrive at bed 1. On the bed 1, you see a book 1, a pillow 1, and a teddybear 1.\n> take book 1 from bed 1\nYou pick up the book 1 from the bed 1.\n> go to desk 1\nYou arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 2, a laptop 1, and a pencil 2.\n\nCurrent observation:\nYou arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 2, a laptop 1, and a pencil 2.\n\nPick the best next action to finish the goal.\n1. go to bed 1\n2. go to sidetable 1\n3. go to drawer 3\n4. move book 1 to desk 1\n5. examine desk 1\n6. go to drawer 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Book-None-Desk-302",
+    "split": "valid_seen"
+  },
+  {
+    "id": "a032de7156b9_recovery",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+    "source_sha256": "a032de7156b99bd2297a6df1d9382fa24c2c4986fd18ea25a8ef10cb15e77817",
+    "mode": "recovery",
+    "prefix": [
+      "go to bed 1",
+      "take book 2 from bed 1",
+      "go to desk 1",
+      "move book 2 to desk 1",
+      "go to bed 1",
+      "take book 1 from bed 1",
+      "go to desk 1",
+      "go to drawer 1",
+      "move book 1 to drawer 1",
+      "go to sidetable 2",
+      "move book 1 to desk 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to shelf 1",
+      "go to drawer 1",
+      "go to sidetable 1",
+      "go to shelf 2",
+      "go to drawer 3",
+      "go to bed 1"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take book 1 from drawer 1",
+      "go to desk 1",
+      "move book 1 to desk 1"
+    ],
+    "prompt": "Goal: find two book and put them in desk.\n\nRecent observations and actions:\n> take book 1 from bed 1\nYou pick up the book 1 from the bed 1.\n> go to desk 1\nYou arrive at desk 1. On the desk 1, you see a alarmclock 1, a book 2, a laptop 1, and a pencil 2.\n> go to drawer 1\nYou arrive at drawer 1. On the drawer 1, you see nothing.\n> move book 1 to drawer 1\nYou move the book 1 to the drawer 1.\n> go to sidetable 2\nYou arrive at sidetable 2. On the sidetable 2, you see a cellphone 2, a desklamp 1, a pen 1, and a pencil 1.\n> move book 1 to desk 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to shelf 1\n2. go to drawer 1\n3. go to sidetable 1\n4. go to shelf 2\n5. go to drawer 3\n6. go to bed 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Book-None-Desk-302",
+    "split": "valid_seen"
+  },
+  {
+    "id": "e7f693e73f09_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776/game.tw-pddl",
+    "source_sha256": "e7f693e73f0902d5ed810dd5666aa9f22018fb087fa2cf13ab107588b5350ef1",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 2",
+      "take butterknife 1 from countertop 2",
+      "go to sinkbasin 1",
+      "clean butterknife 1 with sinkbasin 1",
+      "go to drawer 17",
+      "open drawer 11"
+    ],
+    "last_result": "You open the drawer 11. The drawer 11 is open. In it, you see nothing.",
+    "choices": [
+      "go to toaster 1",
+      "move butterknife 1 to drawer 11",
+      "go to cabinet 1",
+      "go to drawer 27",
+      "go to stoveburner 2",
+      "go to cabinet 13"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a clean butterknife in drawer.\n\nRecent observations and actions:\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a butterknife 1, a cellphone 1, a egg 1, a fork 2, a fork 1, a knife 2, a knife 1, a ladle 1, a lettuce 1, and a tomato 1.\n> take butterknife 1 from countertop 2\nYou pick up the butterknife 1 from the countertop 2.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see a spatula 1, a spoon 2, and a spoon 1.\n> clean butterknife 1 with sinkbasin 1\nYou clean the butterknife 1 using the sinkbasin 1.\n> go to drawer 17\nYou arrive at drawer 17. The drawer 17 is closed.\n> open drawer 11\nYou open the drawer 11. The drawer 11 is open. In it, you see nothing.\n\nCurrent observation:\nYou open the drawer 11. The drawer 11 is open. In it, you see nothing.\n\nPick the best next action to finish the goal.\n1. go to toaster 1\n2. move butterknife 1 to drawer 11\n3. go to cabinet 1\n4. go to drawer 27\n5. go to stoveburner 2\n6. go to cabinet 13\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30",
+    "split": "valid_seen"
+  },
+  {
+    "id": "e7f693e73f09_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776/game.tw-pddl",
+    "source_sha256": "e7f693e73f0902d5ed810dd5666aa9f22018fb087fa2cf13ab107588b5350ef1",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 2",
+      "take butterknife 1 from countertop 2",
+      "go to sinkbasin 1",
+      "clean butterknife 1 with sinkbasin 1",
+      "go to drawer 17",
+      "open drawer 11",
+      "go to sinkbasin 1",
+      "move butterknife 1 to sinkbasin 1",
+      "go to drawer 26",
+      "move butterknife 1 to drawer 11"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to sinkbasin 1",
+      "go to stoveburner 4",
+      "go to drawer 11",
+      "go to cabinet 12",
+      "go to drawer 12",
+      "go to drawer 22"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [
+      "take butterknife 1 from sinkbasin 1",
+      "go to drawer 11",
+      "move butterknife 1 to drawer 11"
+    ],
+    "prompt": "Goal: put a clean butterknife in drawer.\n\nRecent observations and actions:\n> go to drawer 17\nYou arrive at drawer 17. The drawer 17 is closed.\n> open drawer 11\nYou open the drawer 11. The drawer 11 is open. In it, you see nothing.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see a spatula 1, a spoon 2, and a spoon 1.\n> move butterknife 1 to sinkbasin 1\nYou move the butterknife 1 to the sinkbasin 1.\n> go to drawer 26\nYou arrive at drawer 26. The drawer 26 is closed.\n> move butterknife 1 to drawer 11\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to sinkbasin 1\n2. go to stoveburner 4\n3. go to drawer 11\n4. go to cabinet 12\n5. go to drawer 12\n6. go to drawer 22\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30",
+    "split": "valid_seen"
+  },
+  {
+    "id": "b1ecc9feeadd_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+    "source_sha256": "b1ecc9feeadd11664e8aa0494cd45e4c7b39365bf5362c61bf0f6cd80e52bc6b",
+    "mode": "normal",
+    "prefix": [
+      "go to diningtable 1",
+      "take ladle 1 from diningtable 1",
+      "go to sinkbasin 1",
+      "clean ladle 1 with sinkbasin 1",
+      "go to diningtable 1"
+    ],
+    "last_result": "You arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a butterknife 2, a cup 1, a fork 1, a knife 2, a knife 1, a lettuce 2, a lettuce 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, a spoon 1, a tomato 1, and a winebottle 1.",
+    "choices": [
+      "go to cabinet 1",
+      "go to fridge 1",
+      "go to drawer 1",
+      "go to drawer 4",
+      "move ladle 1 to diningtable 1",
+      "go to cabinet 19"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a clean ladle in diningtable.\n\nRecent observations and actions:\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a butterknife 2, a cup 1, a fork 1, a knife 2, a knife 1, a ladle 1, a lettuce 2, a lettuce 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, a spoon 1, a tomato 1, and \n> take ladle 1 from diningtable 1\nYou pick up the ladle 1 from the diningtable 1.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see a dishsponge 2, a egg 3, a fork 2, and a mug 3.\n> clean ladle 1 with sinkbasin 1\nYou clean the ladle 1 using the sinkbasin 1.\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a butterknife 2, a cup 1, a fork 1, a knife 2, a knife 1, a lettuce 2, a lettuce 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, a spoon 1, a tomato 1, and a winebottl\n\nCurrent observation:\nYou arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a butterknife 2, a cup 1, a fork 1, a knife 2, a knife 1, a lettuce 2, a lettuce 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, a spoon 1, a tomato 1, and a winebottle 1.\n\nPick the best next action to finish the goal.\n1. go to cabinet 1\n2. go to fridge 1\n3. go to drawer 1\n4. go to drawer 4\n5. move ladle 1 to diningtable 1\n6. go to cabinet 19\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16",
+    "split": "valid_seen"
+  },
+  {
+    "id": "b1ecc9feeadd_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+    "source_sha256": "b1ecc9feeadd11664e8aa0494cd45e4c7b39365bf5362c61bf0f6cd80e52bc6b",
+    "mode": "recovery",
+    "prefix": [
+      "go to diningtable 1",
+      "take ladle 1 from diningtable 1",
+      "go to sinkbasin 1",
+      "clean ladle 1 with sinkbasin 1",
+      "go to diningtable 1",
+      "go to cabinet 3",
+      "open cabinet 3",
+      "move ladle 1 to cabinet 3",
+      "go to cabinet 8",
+      "move ladle 1 to diningtable 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 2",
+      "go to garbagecan 1",
+      "go to cabinet 6",
+      "go to coffeemachine 1",
+      "go to cabinet 19",
+      "go to cabinet 3"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [
+      "take ladle 1 from cabinet 3",
+      "go to diningtable 1",
+      "move ladle 1 to diningtable 1"
+    ],
+    "prompt": "Goal: put a clean ladle in diningtable.\n\nRecent observations and actions:\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bread 2, a bread 1, a butterknife 2, a cup 1, a fork 1, a knife 2, a knife 1, a lettuce 2, a lettuce 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, a spoon 1, a tomato 1, and a winebottl\n> go to cabinet 3\nYou arrive at cabinet 3. The cabinet 3 is closed.\n> open cabinet 3\nYou open the cabinet 3. The cabinet 3 is open. In it, you see nothing.\n> move ladle 1 to cabinet 3\nYou move the ladle 1 to the cabinet 3.\n> go to cabinet 8\nYou arrive at cabinet 8. The cabinet 8 is closed.\n> move ladle 1 to diningtable 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 2\n2. go to garbagecan 1\n3. go to cabinet 6\n4. go to coffeemachine 1\n5. go to cabinet 19\n6. go to cabinet 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16",
+    "split": "valid_seen"
+  },
+  {
+    "id": "f44e90d4370e_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl",
+    "source_sha256": "f44e90d4370ec9174c95568baf3865d428af59c376c062679dd153adc008591a",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 2",
+      "take bread 1 from countertop 2",
+      "go to fridge 1",
+      "cool bread 1 with fridge 1",
+      "go to countertop 1"
+    ],
+    "last_result": "You arrive at countertop 1. On the countertop 1, you see nothing.",
+    "choices": [
+      "go to coffeemachine 1",
+      "go to microwave 1",
+      "go to shelf 1",
+      "move bread 1 to countertop 1",
+      "go to drawer 2",
+      "go to cabinet 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: cool some bread and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a bread 1, a butterknife 2, a egg 1, a kettle 1, a knife 3, a pan 3, a sink 1, and a soapbottle 2.\n> take bread 1 from countertop 2\nYou pick up the bread 1 from the countertop 2.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool bread 1 with fridge 1\nYou cool the bread 1 using the fridge 1.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see nothing.\n\nCurrent observation:\nYou arrive at countertop 1. On the countertop 1, you see nothing.\n\nPick the best next action to finish the goal.\n1. go to coffeemachine 1\n2. go to microwave 1\n3. go to shelf 1\n4. move bread 1 to countertop 1\n5. go to drawer 2\n6. go to cabinet 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7",
+    "split": "valid_seen"
+  },
+  {
+    "id": "f44e90d4370e_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl",
+    "source_sha256": "f44e90d4370ec9174c95568baf3865d428af59c376c062679dd153adc008591a",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 2",
+      "take bread 1 from countertop 2",
+      "go to fridge 1",
+      "cool bread 1 with fridge 1",
+      "go to countertop 1",
+      "go to fridge 1",
+      "open fridge 1",
+      "move bread 1 to fridge 1",
+      "go to cabinet 4",
+      "move bread 1 to countertop 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 2",
+      "go to stoveburner 3",
+      "go to cabinet 12",
+      "go to fridge 1",
+      "go to cabinet 10",
+      "go to cabinet 11"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [
+      "take bread 1 from fridge 1",
+      "go to countertop 1",
+      "move bread 1 to countertop 1"
+    ],
+    "prompt": "Goal: cool some bread and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see nothing.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> open fridge 1\nYou open the fridge 1. The fridge 1 is open. In it, you see nothing.\n> move bread 1 to fridge 1\nYou move the bread 1 to the fridge 1.\n> go to cabinet 4\nYou arrive at cabinet 4. The cabinet 4 is closed.\n> move bread 1 to countertop 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 2\n2. go to stoveburner 3\n3. go to cabinet 12\n4. go to fridge 1\n5. go to cabinet 10\n6. go to cabinet 11\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Bread-None-CounterTop-7",
+    "split": "valid_seen"
+  },
+  {
+    "id": "b1a1dfb082a7_normal",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888/game.tw-pddl",
+    "source_sha256": "b1a1dfb082a72753115127d553ff6e9d680470d7be6021fce230d63c8b630e8d",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 1",
+      "take spatula 1 from countertop 1",
+      "go to drawer 6",
+      "move spatula 1 to drawer 6",
+      "go to countertop 2",
+      "take spatula 2 from countertop 2",
+      "go to drawer 6"
+    ],
+    "last_result": "You arrive at drawer 6. On the drawer 6, you see a spatula 1.",
+    "choices": [
+      "examine spatula 2",
+      "go to cabinet 5",
+      "go to drawer 12",
+      "go to cabinet 2",
+      "move spatula 2 to drawer 6",
+      "go to cabinet 13"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [],
+    "prompt": "Goal: put two spatula in drawer.\n\nRecent observations and actions:\n> take spatula 1 from countertop 1\nYou pick up the spatula 1 from the countertop 1.\n> go to drawer 6\nYou arrive at drawer 6. On the drawer 6, you see nothing.\n> move spatula 1 to drawer 6\nYou move the spatula 1 to the drawer 6.\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a butterknife 2, a fork 3, a fork 2, and a spatula 2.\n> take spatula 2 from countertop 2\nYou pick up the spatula 2 from the countertop 2.\n> go to drawer 6\nYou arrive at drawer 6. On the drawer 6, you see a spatula 1.\n\nCurrent observation:\nYou arrive at drawer 6. On the drawer 6, you see a spatula 1.\n\nPick the best next action to finish the goal.\n1. examine spatula 2\n2. go to cabinet 5\n3. go to drawer 12\n4. go to cabinet 2\n5. move spatula 2 to drawer 6\n6. go to cabinet 13\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Spatula-None-Drawer-13",
+    "split": "valid_seen"
+  },
+  {
+    "id": "b1a1dfb082a7_recovery",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888/game.tw-pddl",
+    "source_sha256": "b1a1dfb082a72753115127d553ff6e9d680470d7be6021fce230d63c8b630e8d",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 1",
+      "take spatula 1 from countertop 1",
+      "go to drawer 6",
+      "move spatula 1 to drawer 6",
+      "go to countertop 2",
+      "take spatula 2 from countertop 2",
+      "go to drawer 6",
+      "go to countertop 2",
+      "move spatula 2 to countertop 2",
+      "go to cabinet 23",
+      "move spatula 2 to drawer 6"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 19",
+      "go to cabinet 1",
+      "go to cabinet 10",
+      "go to countertop 2",
+      "go to cabinet 8",
+      "go to stoveburner 3"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [
+      "take spatula 2 from countertop 2",
+      "go to drawer 6",
+      "move spatula 2 to drawer 6"
+    ],
+    "prompt": "Goal: put two spatula in drawer.\n\nRecent observations and actions:\n> take spatula 2 from countertop 2\nYou pick up the spatula 2 from the countertop 2.\n> go to drawer 6\nYou arrive at drawer 6. On the drawer 6, you see a spatula 1.\n> go to countertop 2\nYou arrive at countertop 2. On the countertop 2, you see a butterknife 2, a fork 3, and a fork 2.\n> move spatula 2 to countertop 2\nYou move the spatula 2 to the countertop 2.\n> go to cabinet 23\nYou arrive at cabinet 23. On the cabinet 23, you see nothing.\n> move spatula 2 to drawer 6\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 19\n2. go to cabinet 1\n3. go to cabinet 10\n4. go to countertop 2\n5. go to cabinet 8\n6. go to stoveburner 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Spatula-None-Drawer-13",
+    "split": "valid_seen"
+  },
+  {
+    "id": "999187a23754_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973/game.tw-pddl",
+    "source_sha256": "999187a23754eccd7a6c3866cbbb26b8ea8407dd81d5859b133ac14d0f02ec68",
+    "mode": "normal",
+    "prefix": [
+      "go to toilet 1",
+      "take candle 1 from toilet 1",
+      "go to cart 1"
+    ],
+    "last_result": "You arrive at cart 1. On the cart 1, you see a dishsponge 1, a spraybottle 3, and a spraybottle 2.",
+    "choices": [
+      "go to bathtubbasin 1",
+      "go to handtowelholder 2",
+      "go to toiletpaperhanger 1",
+      "move candle 1 to cart 1",
+      "go to shelf 3",
+      "go to shelf 2"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a candle in cart.\n\nRecent observations and actions:\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a candle 1, and a spraybottle 1.\n> take candle 1 from toilet 1\nYou pick up the candle 1 from the toilet 1.\n> go to cart 1\nYou arrive at cart 1. On the cart 1, you see a dishsponge 1, a spraybottle 3, and a spraybottle 2.\n\nCurrent observation:\nYou arrive at cart 1. On the cart 1, you see a dishsponge 1, a spraybottle 3, and a spraybottle 2.\n\nPick the best next action to finish the goal.\n1. go to bathtubbasin 1\n2. go to handtowelholder 2\n3. go to toiletpaperhanger 1\n4. move candle 1 to cart 1\n5. go to shelf 3\n6. go to shelf 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-Candle-None-Cart-401",
+    "split": "valid_seen"
+  },
+  {
+    "id": "999187a23754_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973/game.tw-pddl",
+    "source_sha256": "999187a23754eccd7a6c3866cbbb26b8ea8407dd81d5859b133ac14d0f02ec68",
+    "mode": "recovery",
+    "prefix": [
+      "go to toilet 1",
+      "take candle 1 from toilet 1",
+      "go to cart 1",
+      "go to shelf 3",
+      "move candle 1 to shelf 3",
+      "go to toilet 1",
+      "move candle 1 to cart 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cart 1",
+      "go to shelf 4",
+      "go to towelholder 2",
+      "go to handtowelholder 2",
+      "go to sinkbasin 1",
+      "go to shelf 3"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [
+      "take candle 1 from shelf 3",
+      "go to cart 1",
+      "move candle 1 to cart 1"
+    ],
+    "prompt": "Goal: put a candle in cart.\n\nRecent observations and actions:\n> take candle 1 from toilet 1\nYou pick up the candle 1 from the toilet 1.\n> go to cart 1\nYou arrive at cart 1. On the cart 1, you see a dishsponge 1, a spraybottle 3, and a spraybottle 2.\n> go to shelf 3\nYou arrive at shelf 3. On the shelf 3, you see nothing.\n> move candle 1 to shelf 3\nYou move the candle 1 to the shelf 3.\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a spraybottle 1.\n> move candle 1 to cart 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cart 1\n2. go to shelf 4\n3. go to towelholder 2\n4. go to handtowelholder 2\n5. go to sinkbasin 1\n6. go to shelf 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-Candle-None-Cart-401",
+    "split": "valid_seen"
+  },
+  {
+    "id": "0eb158afdf09_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364/game.tw-pddl",
+    "source_sha256": "0eb158afdf090ec3e63b7789701df34768f2e68310dc6ae6645631372126e4d1",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 1",
+      "take spraybottle 2 from countertop 1",
+      "go to garbagecan 1"
+    ],
+    "last_result": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing.",
+    "choices": [
+      "move spraybottle 2 to garbagecan 1",
+      "go to toiletpaperhanger 1",
+      "go to drawer 1",
+      "go to towelholder 2",
+      "examine garbagecan 1",
+      "go to sinkbasin 1"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a spraybottle in garbagecan.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a sink 1, and a spraybottle 2.\n> take spraybottle 2 from countertop 1\nYou pick up the spraybottle 2 from the countertop 1.\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n\nCurrent observation:\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n\nPick the best next action to finish the goal.\n1. move spraybottle 2 to garbagecan 1\n2. go to toiletpaperhanger 1\n3. go to drawer 1\n4. go to towelholder 2\n5. examine garbagecan 1\n6. go to sinkbasin 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-SprayBottle-None-GarbageCan-409",
+    "split": "valid_seen"
+  },
+  {
+    "id": "0eb158afdf09_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364/game.tw-pddl",
+    "source_sha256": "0eb158afdf090ec3e63b7789701df34768f2e68310dc6ae6645631372126e4d1",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 1",
+      "take spraybottle 2 from countertop 1",
+      "go to garbagecan 1",
+      "go to drawer 2",
+      "open drawer 2",
+      "move spraybottle 2 to drawer 2",
+      "go to countertop 1",
+      "move spraybottle 2 to garbagecan 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to toiletpaperhanger 1",
+      "go to handtowelholder 2",
+      "go to sinkbasin 1",
+      "go to drawer 6",
+      "go to drawer 5",
+      "go to drawer 2"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [
+      "take spraybottle 2 from drawer 2",
+      "go to garbagecan 1",
+      "move spraybottle 2 to garbagecan 1"
+    ],
+    "prompt": "Goal: put a spraybottle in garbagecan.\n\nRecent observations and actions:\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n> go to drawer 2\nYou arrive at drawer 2. The drawer 2 is closed.\n> open drawer 2\nYou open the drawer 2. The drawer 2 is open. In it, you see a soapbar 1, and a toiletpaper 2.\n> move spraybottle 2 to drawer 2\nYou move the spraybottle 2 to the drawer 2.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a sink 1.\n> move spraybottle 2 to garbagecan 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to toiletpaperhanger 1\n2. go to handtowelholder 2\n3. go to sinkbasin 1\n4. go to drawer 6\n5. go to drawer 5\n6. go to drawer 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-SprayBottle-None-GarbageCan-409",
+    "split": "valid_seen"
+  },
+  {
+    "id": "92da4f852fec_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065/game.tw-pddl",
+    "source_sha256": "92da4f852fece0e1f0943d4ea645e94eb15607144b670c669dc207071281c904",
+    "mode": "normal",
+    "prefix": [
+      "go to stoveburner 4",
+      "take pot 1 from stoveburner 4",
+      "go to fridge 1",
+      "cool pot 1 with fridge 1",
+      "go to diningtable 3"
+    ],
+    "last_result": "You arrive at diningtable 3. On the diningtable 3, you see a bread 1.",
+    "choices": [
+      "go to sidetable 1",
+      "go to toaster 1",
+      "move pot 1 to diningtable 3",
+      "go to microwave 1",
+      "go to cabinet 4",
+      "go to diningtable 1"
+    ],
+    "accepted": [
+      3
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a cool pot in diningtable.\n\nRecent observations and actions:\n> go to stoveburner 4\nYou arrive at stoveburner 4. On the stoveburner 4, you see a pot 1.\n> take pot 1 from stoveburner 4\nYou pick up the pot 1 from the stoveburner 4.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool pot 1 with fridge 1\nYou cool the pot 1 using the fridge 1.\n> go to diningtable 3\nYou arrive at diningtable 3. On the diningtable 3, you see a bread 1.\n\nCurrent observation:\nYou arrive at diningtable 3. On the diningtable 3, you see a bread 1.\n\nPick the best next action to finish the goal.\n1. go to sidetable 1\n2. go to toaster 1\n3. move pot 1 to diningtable 3\n4. go to microwave 1\n5. go to cabinet 4\n6. go to diningtable 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21",
+    "split": "valid_seen"
+  },
+  {
+    "id": "92da4f852fec_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065/game.tw-pddl",
+    "source_sha256": "92da4f852fece0e1f0943d4ea645e94eb15607144b670c669dc207071281c904",
+    "mode": "recovery",
+    "prefix": [
+      "go to stoveburner 4",
+      "take pot 1 from stoveburner 4",
+      "go to fridge 1",
+      "cool pot 1 with fridge 1",
+      "go to diningtable 3",
+      "go to cabinet 4",
+      "open cabinet 4",
+      "move pot 1 to cabinet 4",
+      "go to cabinet 3",
+      "move pot 1 to diningtable 3"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 1",
+      "go to cabinet 2",
+      "go to countertop 1",
+      "go to coffeemachine 1",
+      "go to sinkbasin 1",
+      "go to cabinet 4"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [
+      "take pot 1 from cabinet 4",
+      "go to diningtable 3",
+      "move pot 1 to diningtable 3"
+    ],
+    "prompt": "Goal: put a cool pot in diningtable.\n\nRecent observations and actions:\n> go to diningtable 3\nYou arrive at diningtable 3. On the diningtable 3, you see a bread 1.\n> go to cabinet 4\nYou arrive at cabinet 4. The cabinet 4 is closed.\n> open cabinet 4\nYou open the cabinet 4. The cabinet 4 is open. In it, you see nothing.\n> move pot 1 to cabinet 4\nYou move the pot 1 to the cabinet 4.\n> go to cabinet 3\nYou arrive at cabinet 3. The cabinet 3 is closed.\n> move pot 1 to diningtable 3\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 1\n2. go to cabinet 2\n3. go to countertop 1\n4. go to coffeemachine 1\n5. go to sinkbasin 1\n6. go to cabinet 4\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Pot-None-DiningTable-21",
+    "split": "valid_seen"
+  },
+  {
+    "id": "25ca20a603bc_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+    "source_sha256": "25ca20a603bcc502f372bb684ca7e11735e915c854b5b14e53f53fa933749424",
+    "mode": "normal",
+    "prefix": [
+      "go to garbagecan 1",
+      "take tomato 1 from garbagecan 1",
+      "go to fridge 1",
+      "cool tomato 1 with fridge 1",
+      "go to garbagecan 1"
+    ],
+    "last_result": "You arrive at garbagecan 1. On the garbagecan 1, you see nothing.",
+    "choices": [
+      "go to drawer 1",
+      "go to stoveburner 3",
+      "go to cabinet 4",
+      "go to cabinet 11",
+      "go to drawer 4",
+      "move tomato 1 to garbagecan 1"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [],
+    "prompt": "Goal: cool some tomato and put it in garbagecan.\n\nRecent observations and actions:\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see a tomato 1.\n> take tomato 1 from garbagecan 1\nYou pick up the tomato 1 from the garbagecan 1.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool tomato 1 with fridge 1\nYou cool the tomato 1 using the fridge 1.\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n\nCurrent observation:\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n\nPick the best next action to finish the goal.\n1. go to drawer 1\n2. go to stoveburner 3\n3. go to cabinet 4\n4. go to cabinet 11\n5. go to drawer 4\n6. move tomato 1 to garbagecan 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6",
+    "split": "valid_seen"
+  },
+  {
+    "id": "25ca20a603bc_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+    "source_sha256": "25ca20a603bcc502f372bb684ca7e11735e915c854b5b14e53f53fa933749424",
+    "mode": "recovery",
+    "prefix": [
+      "go to garbagecan 1",
+      "take tomato 1 from garbagecan 1",
+      "go to fridge 1",
+      "cool tomato 1 with fridge 1",
+      "go to garbagecan 1",
+      "go to fridge 1",
+      "open fridge 1",
+      "move tomato 1 to fridge 1",
+      "go to microwave 1",
+      "move tomato 1 to garbagecan 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 7",
+      "go to cabinet 2",
+      "go to fridge 1",
+      "go to cabinet 14",
+      "go to stoveburner 4",
+      "go to sinkbasin 1"
+    ],
+    "accepted": [
+      3
+    ],
+    "continuation": [
+      "take tomato 1 from fridge 1",
+      "go to garbagecan 1",
+      "move tomato 1 to garbagecan 1"
+    ],
+    "prompt": "Goal: cool some tomato and put it in garbagecan.\n\nRecent observations and actions:\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see nothing.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> open fridge 1\nYou open the fridge 1. The fridge 1 is open. In it, you see a bowl 1, and a lettuce 2.\n> move tomato 1 to fridge 1\nYou move the tomato 1 to the fridge 1.\n> go to microwave 1\nYou arrive at microwave 1. The microwave 1 is closed.\n> move tomato 1 to garbagecan 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 7\n2. go to cabinet 2\n3. go to fridge 1\n4. go to cabinet 14\n5. go to stoveburner 4\n6. go to sinkbasin 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6",
+    "split": "valid_seen"
+  },
+  {
+    "id": "c304c2b095e7_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510/game.tw-pddl",
+    "source_sha256": "c304c2b095e752efe63a1932d85f8b1deb3720381ce79f2d4fa0cfad6ce761e2",
+    "mode": "normal",
+    "prefix": [
+      "go to toilet 1",
+      "take toiletpaper 2 from toilet 1",
+      "go to toiletpaperhanger 1"
+    ],
+    "last_result": "You arrive at toiletpaperhanger 1. On the toiletpaperhanger 1, you see nothing.",
+    "choices": [
+      "go to drawer 2",
+      "go to shelf 1",
+      "go to drawer 1",
+      "go to dresser 1",
+      "go to bathtubbasin 1",
+      "move toiletpaper 2 to toiletpaperhanger 1"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a toiletpaper in toiletpaperhanger.\n\nRecent observations and actions:\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a candle 3, and a toiletpaper 2.\n> take toiletpaper 2 from toilet 1\nYou pick up the toiletpaper 2 from the toilet 1.\n> go to toiletpaperhanger 1\nYou arrive at toiletpaperhanger 1. On the toiletpaperhanger 1, you see nothing.\n\nCurrent observation:\nYou arrive at toiletpaperhanger 1. On the toiletpaperhanger 1, you see nothing.\n\nPick the best next action to finish the goal.\n1. go to drawer 2\n2. go to shelf 1\n3. go to drawer 1\n4. go to dresser 1\n5. go to bathtubbasin 1\n6. move toiletpaper 2 to toiletpaperhanger 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415",
+    "split": "valid_seen"
+  },
+  {
+    "id": "c304c2b095e7_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510/game.tw-pddl",
+    "source_sha256": "c304c2b095e752efe63a1932d85f8b1deb3720381ce79f2d4fa0cfad6ce761e2",
+    "mode": "recovery",
+    "prefix": [
+      "go to toilet 1",
+      "take toiletpaper 2 from toilet 1",
+      "go to toiletpaperhanger 1",
+      "go to drawer 4",
+      "open drawer 4",
+      "move toiletpaper 2 to drawer 4",
+      "go to drawer 3",
+      "move toiletpaper 2 to toiletpaperhanger 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 1",
+      "go to drawer 4",
+      "go to handtowelholder 2",
+      "go to countertop 1",
+      "go to drawer 2",
+      "go to towelholder 1"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take toiletpaper 2 from drawer 4",
+      "go to toiletpaperhanger 1",
+      "move toiletpaper 2 to toiletpaperhanger 1"
+    ],
+    "prompt": "Goal: put a toiletpaper in toiletpaperhanger.\n\nRecent observations and actions:\n> go to toiletpaperhanger 1\nYou arrive at toiletpaperhanger 1. On the toiletpaperhanger 1, you see nothing.\n> go to drawer 4\nYou arrive at drawer 4. The drawer 4 is closed.\n> open drawer 4\nYou open the drawer 4. The drawer 4 is open. In it, you see nothing.\n> move toiletpaper 2 to drawer 4\nYou move the toiletpaper 2 to the drawer 4.\n> go to drawer 3\nYou arrive at drawer 3. The drawer 3 is closed.\n> move toiletpaper 2 to toiletpaperhanger 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 1\n2. go to drawer 4\n3. go to handtowelholder 2\n4. go to countertop 1\n5. go to drawer 2\n6. go to towelholder 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415",
+    "split": "valid_seen"
+  },
+  {
+    "id": "83899711d6dd_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836/game.tw-pddl",
+    "source_sha256": "83899711d6dd0972eccf2921e93c4cea1fb2c62efe5c86da9c7b52897083dfe5",
+    "mode": "normal",
+    "prefix": [
+      "go to stoveburner 4",
+      "take pan 1 from stoveburner 4",
+      "go to fridge 1",
+      "cool pan 1 with fridge 1",
+      "go to diningtable 1"
+    ],
+    "last_result": "You arrive at diningtable 1. On the diningtable 1, you see a book 1, a bread 2, a bread 1, a dishsponge 1, a fork 1, a houseplant 1, a lettuce 1, a potato 3, a saltshaker 2, a saltshaker 1, a spatula 3, a spatula 2, a tomato 1, and a winebottle 2.",
+    "choices": [
+      "go to garbagecan 1",
+      "go to cabinet 1",
+      "go to cabinet 10",
+      "move pan 1 to diningtable 1",
+      "go to cabinet 13",
+      "go to countertop 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: cool some pan and put it in diningtable.\n\nRecent observations and actions:\n> go to stoveburner 4\nYou arrive at stoveburner 4. On the stoveburner 4, you see a pan 1.\n> take pan 1 from stoveburner 4\nYou pick up the pan 1 from the stoveburner 4.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool pan 1 with fridge 1\nYou cool the pan 1 using the fridge 1.\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a book 1, a bread 2, a bread 1, a dishsponge 1, a fork 1, a houseplant 1, a lettuce 1, a potato 3, a saltshaker 2, a saltshaker 1, a spatula 3, a spatula 2, a tomato 1, and a winebottle 2.\n\nCurrent observation:\nYou arrive at diningtable 1. On the diningtable 1, you see a book 1, a bread 2, a bread 1, a dishsponge 1, a fork 1, a houseplant 1, a lettuce 1, a potato 3, a saltshaker 2, a saltshaker 1, a spatula 3, a spatula 2, a tomato 1, and a winebottle 2.\n\nPick the best next action to finish the goal.\n1. go to garbagecan 1\n2. go to cabinet 1\n3. go to cabinet 10\n4. move pan 1 to diningtable 1\n5. go to cabinet 13\n6. go to countertop 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7",
+    "split": "valid_seen"
+  },
+  {
+    "id": "83899711d6dd_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836/game.tw-pddl",
+    "source_sha256": "83899711d6dd0972eccf2921e93c4cea1fb2c62efe5c86da9c7b52897083dfe5",
+    "mode": "recovery",
+    "prefix": [
+      "go to stoveburner 4",
+      "take pan 1 from stoveburner 4",
+      "go to fridge 1",
+      "cool pan 1 with fridge 1",
+      "go to diningtable 1",
+      "go to cabinet 6",
+      "open cabinet 6",
+      "move pan 1 to cabinet 6",
+      "go to garbagecan 1",
+      "move pan 1 to diningtable 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 2",
+      "go to stoveburner 2",
+      "go to stoveburner 1",
+      "go to cabinet 2",
+      "go to cabinet 6",
+      "go to countertop 2"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [
+      "take pan 1 from cabinet 6",
+      "go to diningtable 1",
+      "move pan 1 to diningtable 1"
+    ],
+    "prompt": "Goal: cool some pan and put it in diningtable.\n\nRecent observations and actions:\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a book 1, a bread 2, a bread 1, a dishsponge 1, a fork 1, a houseplant 1, a lettuce 1, a potato 3, a saltshaker 2, a saltshaker 1, a spatula 3, a spatula 2, a tomato 1, and a winebottle 2.\n> go to cabinet 6\nYou arrive at cabinet 6. The cabinet 6 is closed.\n> open cabinet 6\nYou open the cabinet 6. The cabinet 6 is open. In it, you see nothing.\n> move pan 1 to cabinet 6\nYou move the pan 1 to the cabinet 6.\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see a winebottle 3.\n> move pan 1 to diningtable 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 2\n2. go to stoveburner 2\n3. go to stoveburner 1\n4. go to cabinet 2\n5. go to cabinet 6\n6. go to countertop 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Pan-None-DiningTable-7",
+    "split": "valid_seen"
+  },
+  {
+    "id": "6fb9c7054aa6_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-Knife-None-SideTable-3/trial_T20190918_184236_557252/game.tw-pddl",
+    "source_sha256": "6fb9c7054aa6dfd8fac38a58e517633721de812b664e7761ffee8280ea23e474",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 1",
+      "take knife 4 from countertop 1",
+      "go to sidetable 1"
+    ],
+    "last_result": "You arrive at sidetable 1. On the sidetable 1, you see a mug 1, a peppershaker 1, and a tomato 1.",
+    "choices": [
+      "move knife 4 to sidetable 1",
+      "go to cabinet 4",
+      "go to coffeemachine 1",
+      "go to drawer 2",
+      "go to cabinet 1",
+      "go to drawer 5"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a knife in sidetable.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a apple 2, a bread 2, a bread 1, a dishsponge 2, a egg 1, a fork 3, a fork 2, a fork 1, a houseplant 1, a kettle 1, a knife 4, a knife 1, a lettuce 3, a lettuce 2, a pan 1, a papertowelroll 1, a peppersh\n> take knife 4 from countertop 1\nYou pick up the knife 4 from the countertop 1.\n> go to sidetable 1\nYou arrive at sidetable 1. On the sidetable 1, you see a mug 1, a peppershaker 1, and a tomato 1.\n\nCurrent observation:\nYou arrive at sidetable 1. On the sidetable 1, you see a mug 1, a peppershaker 1, and a tomato 1.\n\nPick the best next action to finish the goal.\n1. move knife 4 to sidetable 1\n2. go to cabinet 4\n3. go to coffeemachine 1\n4. go to drawer 2\n5. go to cabinet 1\n6. go to drawer 5\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-Knife-None-SideTable-3",
+    "split": "valid_seen"
+  },
+  {
+    "id": "6fb9c7054aa6_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-Knife-None-SideTable-3/trial_T20190918_184236_557252/game.tw-pddl",
+    "source_sha256": "6fb9c7054aa6dfd8fac38a58e517633721de812b664e7761ffee8280ea23e474",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 1",
+      "take knife 4 from countertop 1",
+      "go to sidetable 1",
+      "go to drawer 4",
+      "open drawer 4",
+      "move knife 4 to drawer 4",
+      "go to stoveburner 4",
+      "move knife 4 to sidetable 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to microwave 1",
+      "go to cabinet 4",
+      "go to coffeemachine 1",
+      "go to drawer 4",
+      "go to drawer 3",
+      "go to toaster 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [
+      "take knife 4 from drawer 4",
+      "go to sidetable 1",
+      "move knife 4 to sidetable 1"
+    ],
+    "prompt": "Goal: put a knife in sidetable.\n\nRecent observations and actions:\n> go to sidetable 1\nYou arrive at sidetable 1. On the sidetable 1, you see a mug 1, a peppershaker 1, and a tomato 1.\n> go to drawer 4\nYou arrive at drawer 4. The drawer 4 is closed.\n> open drawer 4\nYou open the drawer 4. The drawer 4 is open. In it, you see nothing.\n> move knife 4 to drawer 4\nYou move the knife 4 to the drawer 4.\n> go to stoveburner 4\nYou arrive at stoveburner 4. On the stoveburner 4, you see nothing.\n> move knife 4 to sidetable 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to microwave 1\n2. go to cabinet 4\n3. go to coffeemachine 1\n4. go to drawer 4\n5. go to drawer 3\n6. go to toaster 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-Knife-None-SideTable-3",
+    "split": "valid_seen"
+  },
+  {
+    "id": "7be5e6699b9d_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+    "source_sha256": "7be5e6699b9d2956287fd757f79a9e0bd25acf90a4c197afdb9a5cf6fd083531",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 1",
+      "take lettuce 1 from countertop 1",
+      "go to fridge 1",
+      "cool lettuce 1 with fridge 1",
+      "go to countertop 3"
+    ],
+    "last_result": "You arrive at countertop 3. On the countertop 3, you see a book 1, a bowl 2, a bowl 1, a bread 3, a bread 1, a dishsponge 1, a egg 1, a glassbottle 2, a papertowelroll 1, a spatula 2, a statue 1, and a winebottle 1.",
+    "choices": [
+      "go to shelf 3",
+      "go to stoveburner 2",
+      "go to drawer 9",
+      "move lettuce 1 to countertop 3",
+      "go to garbagecan 1",
+      "go to microwave 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: cool some lettuce and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a apple 1, a creditcard 1, a fork 1, a glassbottle 1, a lettuce 1, a saltshaker 2, and a spatula 1.\n> take lettuce 1 from countertop 1\nYou pick up the lettuce 1 from the countertop 1.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool lettuce 1 with fridge 1\nYou cool the lettuce 1 using the fridge 1.\n> go to countertop 3\nYou arrive at countertop 3. On the countertop 3, you see a book 1, a bowl 2, a bowl 1, a bread 3, a bread 1, a dishsponge 1, a egg 1, a glassbottle 2, a papertowelroll 1, a spatula 2, a statue 1, and a winebottle 1.\n\nCurrent observation:\nYou arrive at countertop 3. On the countertop 3, you see a book 1, a bowl 2, a bowl 1, a bread 3, a bread 1, a dishsponge 1, a egg 1, a glassbottle 2, a papertowelroll 1, a spatula 2, a statue 1, and a winebottle 1.\n\nPick the best next action to finish the goal.\n1. go to shelf 3\n2. go to stoveburner 2\n3. go to drawer 9\n4. move lettuce 1 to countertop 3\n5. go to garbagecan 1\n6. go to microwave 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1",
+    "split": "valid_seen"
+  },
+  {
+    "id": "7be5e6699b9d_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+    "source_sha256": "7be5e6699b9d2956287fd757f79a9e0bd25acf90a4c197afdb9a5cf6fd083531",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 1",
+      "take lettuce 1 from countertop 1",
+      "go to fridge 1",
+      "cool lettuce 1 with fridge 1",
+      "go to countertop 3",
+      "go to fridge 1",
+      "open fridge 1",
+      "move lettuce 1 to fridge 1",
+      "go to drawer 7",
+      "move lettuce 1 to countertop 3"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 2",
+      "go to cabinet 8",
+      "go to fridge 1",
+      "go to drawer 1",
+      "go to cabinet 3",
+      "go to toaster 1"
+    ],
+    "accepted": [
+      3
+    ],
+    "continuation": [
+      "take lettuce 1 from fridge 1",
+      "go to countertop 3",
+      "move lettuce 1 to countertop 3"
+    ],
+    "prompt": "Goal: cool some lettuce and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 3\nYou arrive at countertop 3. On the countertop 3, you see a book 1, a bowl 2, a bowl 1, a bread 3, a bread 1, a dishsponge 1, a egg 1, a glassbottle 2, a papertowelroll 1, a spatula 2, a statue 1, and a winebottle 1.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> open fridge 1\nYou open the fridge 1. The fridge 1 is open. In it, you see a cup 1, a mug 2, a plate 1, a pot 1, a potato 1, a tomato 2, and a tomato 1.\n> move lettuce 1 to fridge 1\nYou move the lettuce 1 to the fridge 1.\n> go to drawer 7\nYou arrive at drawer 7. The drawer 7 is closed.\n> move lettuce 1 to countertop 3\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 2\n2. go to cabinet 8\n3. go to fridge 1\n4. go to drawer 1\n5. go to cabinet 3\n6. go to toaster 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1",
+    "split": "valid_seen"
+  },
+  {
+    "id": "9f61e87a307c_normal",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554/game.tw-pddl",
+    "source_sha256": "9f61e87a307c51613888e43c1c3c6a7fcb8fdf26b2c43eccdf55c3e7ef3c2412",
+    "mode": "normal",
+    "prefix": [
+      "go to garbagecan 1",
+      "take tomato 2 from garbagecan 1",
+      "go to fridge 1",
+      "cool tomato 2 with fridge 1",
+      "go to countertop 1"
+    ],
+    "last_result": "You arrive at countertop 1. On the countertop 1, you see a cup 1, a mug 2, a peppershaker 2, a peppershaker 1, and a soapbottle 1.",
+    "choices": [
+      "move tomato 2 to countertop 1",
+      "go to garbagecan 1",
+      "examine countertop 1",
+      "go to cabinet 16",
+      "go to stoveburner 2",
+      "go to cabinet 13"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a cool tomato in countertop.\n\nRecent observations and actions:\n> go to garbagecan 1\nYou arrive at garbagecan 1. On the garbagecan 1, you see a egg 1, and a tomato 2.\n> take tomato 2 from garbagecan 1\nYou pick up the tomato 2 from the garbagecan 1.\n> go to fridge 1\nYou arrive at fridge 1. The fridge 1 is closed.\n> cool tomato 2 with fridge 1\nYou cool the tomato 2 using the fridge 1.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a cup 1, a mug 2, a peppershaker 2, a peppershaker 1, and a soapbottle 1.\n\nCurrent observation:\nYou arrive at countertop 1. On the countertop 1, you see a cup 1, a mug 2, a peppershaker 2, a peppershaker 1, and a soapbottle 1.\n\nPick the best next action to finish the goal.\n1. move tomato 2 to countertop 1\n2. go to garbagecan 1\n3. examine countertop 1\n4. go to cabinet 16\n5. go to stoveburner 2\n6. go to cabinet 13\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12",
+    "split": "valid_seen"
+  },
+  {
+    "id": "9f61e87a307c_recovery",
+    "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554/game.tw-pddl",
+    "source_sha256": "9f61e87a307c51613888e43c1c3c6a7fcb8fdf26b2c43eccdf55c3e7ef3c2412",
+    "mode": "recovery",
+    "prefix": [
+      "go to garbagecan 1",
+      "take tomato 2 from garbagecan 1",
+      "go to fridge 1",
+      "cool tomato 2 with fridge 1",
+      "go to countertop 1",
+      "go to microwave 1",
+      "open microwave 1",
+      "move tomato 2 to microwave 1",
+      "go to cabinet 10",
+      "move tomato 2 to countertop 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 17",
+      "go to cabinet 15",
+      "go to cabinet 9",
+      "go to cabinet 11",
+      "go to microwave 1",
+      "go to toaster 1"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [
+      "take tomato 2 from microwave 1",
+      "go to countertop 1",
+      "move tomato 2 to countertop 1"
+    ],
+    "prompt": "Goal: put a cool tomato in countertop.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a cup 1, a mug 2, a peppershaker 2, a peppershaker 1, and a soapbottle 1.\n> go to microwave 1\nYou arrive at microwave 1. The microwave 1 is closed.\n> open microwave 1\nYou open the microwave 1. The microwave 1 is open. In it, you see a mug 1.\n> move tomato 2 to microwave 1\nYou move the tomato 2 to the microwave 1.\n> go to cabinet 10\nYou arrive at cabinet 10. The cabinet 10 is closed.\n> move tomato 2 to countertop 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 17\n2. go to cabinet 15\n3. go to cabinet 9\n4. go to cabinet 11\n5. go to microwave 1\n6. go to toaster 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12",
+    "split": "valid_seen"
+  },
+  {
+    "id": "187a2946a3b1_normal",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl",
+    "source_sha256": "187a2946a3b1b5920de50a1a497d653b680d3113bc97a96fdf0c0f84ee4a7dd5",
+    "mode": "normal",
+    "prefix": [
+      "go to diningtable 1",
+      "take watch 2 from diningtable 1",
+      "go to dresser 1",
+      "move watch 2 to dresser 1",
+      "go to diningtable 1",
+      "take watch 1 from diningtable 1",
+      "go to dresser 1"
+    ],
+    "last_result": "You arrive at dresser 1. On the dresser 1, you see a television 1, and a watch 2.",
+    "choices": [
+      "examine dresser 1",
+      "go to armchair 1",
+      "go to drawer 1",
+      "move watch 1 to dresser 1",
+      "go to sidetable 1",
+      "go to sofa 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [],
+    "prompt": "Goal: put two watch in dresser.\n\nRecent observations and actions:\n> take watch 2 from diningtable 1\nYou pick up the watch 2 from the diningtable 1.\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a television 1.\n> move watch 2 to dresser 1\nYou move the watch 2 to the dresser 1.\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a laptop 3, a laptop 2, a remotecontrol 3, a statue 3, a statue 2, and a watch 1.\n> take watch 1 from diningtable 1\nYou pick up the watch 1 from the diningtable 1.\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a television 1, and a watch 2.\n\nCurrent observation:\nYou arrive at dresser 1. On the dresser 1, you see a television 1, and a watch 2.\n\nPick the best next action to finish the goal.\n1. examine dresser 1\n2. go to armchair 1\n3. go to drawer 1\n4. move watch 1 to dresser 1\n5. go to sidetable 1\n6. go to sofa 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Watch-None-Dresser-205",
+    "split": "valid_seen"
+  },
+  {
+    "id": "187a2946a3b1_recovery",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl",
+    "source_sha256": "187a2946a3b1b5920de50a1a497d653b680d3113bc97a96fdf0c0f84ee4a7dd5",
+    "mode": "recovery",
+    "prefix": [
+      "go to diningtable 1",
+      "take watch 2 from diningtable 1",
+      "go to dresser 1",
+      "move watch 2 to dresser 1",
+      "go to diningtable 1",
+      "take watch 1 from diningtable 1",
+      "go to dresser 1",
+      "go to sidetable 3",
+      "move watch 1 to sidetable 3",
+      "go to armchair 2",
+      "move watch 1 to dresser 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to diningtable 1",
+      "go to drawer 1",
+      "go to sidetable 3",
+      "go to drawer 2",
+      "go to armchair 1",
+      "go to drawer 3"
+    ],
+    "accepted": [
+      3
+    ],
+    "continuation": [
+      "take watch 1 from sidetable 3",
+      "go to dresser 1",
+      "move watch 1 to dresser 1"
+    ],
+    "prompt": "Goal: put two watch in dresser.\n\nRecent observations and actions:\n> take watch 1 from diningtable 1\nYou pick up the watch 1 from the diningtable 1.\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a television 1, and a watch 2.\n> go to sidetable 3\nYou arrive at sidetable 3. On the sidetable 3, you see a desklamp 1, and a houseplant 1.\n> move watch 1 to sidetable 3\nYou move the watch 1 to the sidetable 3.\n> go to armchair 2\nYou arrive at armchair 2. On the armchair 2, you see a laptop 1.\n> move watch 1 to dresser 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to diningtable 1\n2. go to drawer 1\n3. go to sidetable 3\n4. go to drawer 2\n5. go to armchair 1\n6. go to drawer 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-Watch-None-Dresser-205",
+    "split": "valid_seen"
+  },
+  {
+    "id": "ae0ceef6da5a_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068/game.tw-pddl",
+    "source_sha256": "ae0ceef6da5a0fd46e2aa7a2f922243f6e6c11bf06478d8cd607b917709a5403",
+    "mode": "normal",
+    "prefix": [
+      "go to toilet 1",
+      "take dishsponge 3 from toilet 1",
+      "go to sinkbasin 2",
+      "clean dishsponge 3 with sinkbasin 2",
+      "go to countertop 1"
+    ],
+    "last_result": "You arrive at countertop 1. On the countertop 1, you see a candle 1, a mirror 1, a showerglass 1, and a soapbottle 1.",
+    "choices": [
+      "go to garbagecan 1",
+      "move dishsponge 3 to countertop 1",
+      "examine countertop 1",
+      "go to toiletpaperhanger 1",
+      "go to towelholder 1",
+      "examine dishsponge 3"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [],
+    "prompt": "Goal: clean some dishsponge and put it in countertop.\n\nRecent observations and actions:\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a dishsponge 3, a papertowelroll 1, a soapbar 1, and a spraybottle 3.\n> take dishsponge 3 from toilet 1\nYou pick up the dishsponge 3 from the toilet 1.\n> go to sinkbasin 2\nYou arrive at sinkbasin 2. On the sinkbasin 2, you see nothing.\n> clean dishsponge 3 with sinkbasin 2\nYou clean the dishsponge 3 using the sinkbasin 2.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a candle 1, a mirror 1, a showerglass 1, and a soapbottle 1.\n\nCurrent observation:\nYou arrive at countertop 1. On the countertop 1, you see a candle 1, a mirror 1, a showerglass 1, and a soapbottle 1.\n\nPick the best next action to finish the goal.\n1. go to garbagecan 1\n2. move dishsponge 3 to countertop 1\n3. examine countertop 1\n4. go to toiletpaperhanger 1\n5. go to towelholder 1\n6. examine dishsponge 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403",
+    "split": "valid_seen"
+  },
+  {
+    "id": "ae0ceef6da5a_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068/game.tw-pddl",
+    "source_sha256": "ae0ceef6da5a0fd46e2aa7a2f922243f6e6c11bf06478d8cd607b917709a5403",
+    "mode": "recovery",
+    "prefix": [
+      "go to toilet 1",
+      "take dishsponge 3 from toilet 1",
+      "go to sinkbasin 2",
+      "clean dishsponge 3 with sinkbasin 2",
+      "go to countertop 1",
+      "go to sinkbasin 1",
+      "move dishsponge 3 to sinkbasin 1",
+      "go to cabinet 3",
+      "move dishsponge 3 to countertop 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to bathtubbasin 1",
+      "go to sinkbasin 1",
+      "go to cabinet 4",
+      "go to cabinet 1",
+      "go to cabinet 2",
+      "go to toiletpaperhanger 1"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take dishsponge 3 from sinkbasin 1",
+      "go to countertop 1",
+      "move dishsponge 3 to countertop 1"
+    ],
+    "prompt": "Goal: clean some dishsponge and put it in countertop.\n\nRecent observations and actions:\n> clean dishsponge 3 with sinkbasin 2\nYou clean the dishsponge 3 using the sinkbasin 2.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a candle 1, a mirror 1, a showerglass 1, and a soapbottle 1.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.\n> move dishsponge 3 to sinkbasin 1\nYou move the dishsponge 3 to the sinkbasin 1.\n> go to cabinet 3\nYou arrive at cabinet 3. The cabinet 3 is closed.\n> move dishsponge 3 to countertop 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to bathtubbasin 1\n2. go to sinkbasin 1\n3. go to cabinet 4\n4. go to cabinet 1\n5. go to cabinet 2\n6. go to toiletpaperhanger 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403",
+    "split": "valid_seen"
+  },
+  {
+    "id": "4d22e431909c_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747/game.tw-pddl",
+    "source_sha256": "4d22e431909cffcf2abb2710c2c76e7c2c214bb1dedd8b74392df5dca28a4e89",
+    "mode": "normal",
+    "prefix": [
+      "go to countertop 1",
+      "take ladle 1 from countertop 1",
+      "go to sinkbasin 1",
+      "clean ladle 1 with sinkbasin 1",
+      "go to coffeemachine 1"
+    ],
+    "last_result": "You arrive at coffeemachine 1. On the coffeemachine 1, you see a mug 2.",
+    "choices": [
+      "go to sinkbasin 1",
+      "go to stoveburner 1",
+      "go to cabinet 6",
+      "go to cabinet 5",
+      "go to stoveburner 2",
+      "move ladle 1 to countertop 2"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [],
+    "prompt": "Goal: clean some ladle and put it in countertop.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a bowl 3, a bread 1, a butterknife 2, a fork 2, a fork 1, a knife 2, a ladle 1, a lettuce 2, a peppershaker 1, a plate 1, a potato 1, a soapbottle 2, a spoon 2, a spoon 1, and a tomato 1.\n> take ladle 1 from countertop 1\nYou pick up the ladle 1 from the countertop 1.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see a butterknife 1, a cup 1, and a spatula 2.\n> clean ladle 1 with sinkbasin 1\nYou clean the ladle 1 using the sinkbasin 1.\n> go to coffeemachine 1\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see a mug 2.\n\nCurrent observation:\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see a mug 2.\n\nPick the best next action to finish the goal.\n1. go to sinkbasin 1\n2. go to stoveburner 1\n3. go to cabinet 6\n4. go to cabinet 5\n5. go to stoveburner 2\n6. move ladle 1 to countertop 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14",
+    "split": "valid_seen"
+  },
+  {
+    "id": "4d22e431909c_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747/game.tw-pddl",
+    "source_sha256": "4d22e431909cffcf2abb2710c2c76e7c2c214bb1dedd8b74392df5dca28a4e89",
+    "mode": "recovery",
+    "prefix": [
+      "go to countertop 1",
+      "take ladle 1 from countertop 1",
+      "go to sinkbasin 1",
+      "clean ladle 1 with sinkbasin 1",
+      "go to coffeemachine 1",
+      "go to cabinet 7",
+      "move ladle 1 to cabinet 7",
+      "go to stoveburner 3",
+      "move ladle 1 to countertop 2"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to cabinet 1",
+      "go to sinkbasin 1",
+      "go to microwave 1",
+      "go to cabinet 7",
+      "go to coffeemachine 1",
+      "go to fridge 1"
+    ],
+    "accepted": [
+      4
+    ],
+    "continuation": [
+      "take ladle 1 from cabinet 7",
+      "go to countertop 2",
+      "move ladle 1 to countertop 2"
+    ],
+    "prompt": "Goal: clean some ladle and put it in countertop.\n\nRecent observations and actions:\n> clean ladle 1 with sinkbasin 1\nYou clean the ladle 1 using the sinkbasin 1.\n> go to coffeemachine 1\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see a mug 2.\n> go to cabinet 7\nYou arrive at cabinet 7. On the cabinet 7, you see a saltshaker 3.\n> move ladle 1 to cabinet 7\nYou move the ladle 1 to the cabinet 7.\n> go to stoveburner 3\nYou arrive at stoveburner 3. On the stoveburner 3, you see a pot 2.\n> move ladle 1 to countertop 2\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to cabinet 1\n2. go to sinkbasin 1\n3. go to microwave 1\n4. go to cabinet 7\n5. go to coffeemachine 1\n6. go to fridge 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14",
+    "split": "valid_seen"
+  },
+  {
+    "id": "035b75be5951_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295/game.tw-pddl",
+    "source_sha256": "035b75be5951f45b91c91431748cc738ae53045f744dd53d2fc6a7754329aca6",
+    "mode": "normal",
+    "prefix": [
+      "go to diningtable 1",
+      "take fork 4 from diningtable 1",
+      "go to sinkbasin 1",
+      "clean fork 4 with sinkbasin 1",
+      "go to coffeemachine 1"
+    ],
+    "last_result": "You arrive at coffeemachine 1. On the coffeemachine 1, you see nothing.",
+    "choices": [
+      "move fork 4 to countertop 1",
+      "go to cabinet 9",
+      "go to cabinet 8",
+      "examine fork 4",
+      "go to stoveburner 3",
+      "go to fridge 1"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a clean fork in countertop.\n\nRecent observations and actions:\n> go to diningtable 1\nYou arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spa\n> take fork 4 from diningtable 1\nYou pick up the fork 4 from the diningtable 1.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.\n> clean fork 4 with sinkbasin 1\nYou clean the fork 4 using the sinkbasin 1.\n> go to coffeemachine 1\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see nothing.\n\nCurrent observation:\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see nothing.\n\nPick the best next action to finish the goal.\n1. move fork 4 to countertop 1\n2. go to cabinet 9\n3. go to cabinet 8\n4. examine fork 4\n5. go to stoveburner 3\n6. go to fridge 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23",
+    "split": "valid_seen"
+  },
+  {
+    "id": "035b75be5951_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295/game.tw-pddl",
+    "source_sha256": "035b75be5951f45b91c91431748cc738ae53045f744dd53d2fc6a7754329aca6",
+    "mode": "recovery",
+    "prefix": [
+      "go to diningtable 1",
+      "take fork 4 from diningtable 1",
+      "go to sinkbasin 1",
+      "clean fork 4 with sinkbasin 1",
+      "go to coffeemachine 1",
+      "go to drawer 1",
+      "move fork 4 to drawer 1",
+      "go to cabinet 5",
+      "move fork 4 to countertop 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to diningtable 1",
+      "go to cabinet 10",
+      "go to fridge 1",
+      "go to cabinet 7",
+      "go to drawer 1",
+      "go to stoveburner 1"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [
+      "take fork 4 from drawer 1",
+      "go to countertop 1",
+      "move fork 4 to countertop 1"
+    ],
+    "prompt": "Goal: put a clean fork in countertop.\n\nRecent observations and actions:\n> clean fork 4 with sinkbasin 1\nYou clean the fork 4 using the sinkbasin 1.\n> go to coffeemachine 1\nYou arrive at coffeemachine 1. On the coffeemachine 1, you see nothing.\n> go to drawer 1\nYou arrive at drawer 1. On the drawer 1, you see a peppershaker 2.\n> move fork 4 to drawer 1\nYou move the fork 4 to the drawer 1.\n> go to cabinet 5\nYou arrive at cabinet 5. The cabinet 5 is closed.\n> move fork 4 to countertop 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to diningtable 1\n2. go to cabinet 10\n3. go to fridge 1\n4. go to cabinet 7\n5. go to drawer 1\n6. go to stoveburner 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-Fork-None-CounterTop-23",
+    "split": "valid_seen"
+  },
+  {
+    "id": "3d462be1916c_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528/game.tw-pddl",
+    "source_sha256": "3d462be1916cc11c8cdefe28c18a06c934bbbd920be17459f7860a6395ab798b",
+    "mode": "normal",
+    "prefix": [
+      "go to dresser 1",
+      "take cellphone 1 from dresser 1",
+      "go to bed 1"
+    ],
+    "last_result": "You arrive at bed 1. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.",
+    "choices": [
+      "go to drawer 7",
+      "go to shelf 7",
+      "go to shelf 1",
+      "go to garbagecan 1",
+      "move cellphone 1 to bed 1",
+      "go to shelf 3"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [],
+    "prompt": "Goal: put some cellphone on bed.\n\nRecent observations and actions:\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a alarmclock 1, a cd 3, a cellphone 1, a creditcard 1, a desklamp 1, a pen 2, a pen 1, a pencil 2, and a pencil 1.\n> take cellphone 1 from dresser 1\nYou pick up the cellphone 1 from the dresser 1.\n> go to bed 1\nYou arrive at bed 1. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.\n\nCurrent observation:\nYou arrive at bed 1. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.\n\nPick the best next action to finish the goal.\n1. go to drawer 7\n2. go to shelf 7\n3. go to shelf 1\n4. go to garbagecan 1\n5. move cellphone 1 to bed 1\n6. go to shelf 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-CellPhone-None-Bed-324",
+    "split": "valid_seen"
+  },
+  {
+    "id": "3d462be1916c_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528/game.tw-pddl",
+    "source_sha256": "3d462be1916cc11c8cdefe28c18a06c934bbbd920be17459f7860a6395ab798b",
+    "mode": "recovery",
+    "prefix": [
+      "go to dresser 1",
+      "take cellphone 1 from dresser 1",
+      "go to bed 1",
+      "go to drawer 4",
+      "open drawer 4",
+      "move cellphone 1 to drawer 4",
+      "go to drawer 7",
+      "move cellphone 1 to bed 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to drawer 4",
+      "go to shelf 2",
+      "go to dresser 1",
+      "go to shelf 7",
+      "go to shelf 6",
+      "go to drawer 3"
+    ],
+    "accepted": [
+      1
+    ],
+    "continuation": [
+      "take cellphone 1 from drawer 4",
+      "go to bed 1",
+      "move cellphone 1 to bed 1"
+    ],
+    "prompt": "Goal: put some cellphone on bed.\n\nRecent observations and actions:\n> go to bed 1\nYou arrive at bed 1. On the bed 1, you see a book 1, a laptop 2, a laptop 1, a pillow 2, and a pillow 1.\n> go to drawer 4\nYou arrive at drawer 4. The drawer 4 is closed.\n> open drawer 4\nYou open the drawer 4. The drawer 4 is open. In it, you see nothing.\n> move cellphone 1 to drawer 4\nYou move the cellphone 1 to the drawer 4.\n> go to drawer 7\nYou arrive at drawer 7. The drawer 7 is closed.\n> move cellphone 1 to bed 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to drawer 4\n2. go to shelf 2\n3. go to dresser 1\n4. go to shelf 7\n5. go to shelf 6\n6. go to drawer 3\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-CellPhone-None-Bed-324",
+    "split": "valid_seen"
+  },
+  {
+    "id": "fd0192a62795_normal",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715/game.tw-pddl",
+    "source_sha256": "fd0192a6279517b9fa4a9422e9b4ba43030da775a92654ca23704d66fa35d6bf",
+    "mode": "normal",
+    "prefix": [
+      "go to sidetable 1",
+      "take creditcard 2 from sidetable 1",
+      "go to dresser 1",
+      "move creditcard 2 to dresser 1",
+      "go to sidetable 1",
+      "take creditcard 1 from sidetable 1",
+      "go to dresser 1"
+    ],
+    "last_result": "You arrive at dresser 1. On the dresser 1, you see a creditcard 2, a keychain 2, a pen 1, a pencil 2, a pencil 1, and a television 1.",
+    "choices": [
+      "go to countertop 1",
+      "examine creditcard 1",
+      "go to diningtable 1",
+      "go to bed 1",
+      "go to armchair 2",
+      "move creditcard 1 to dresser 1"
+    ],
+    "accepted": [
+      6
+    ],
+    "continuation": [],
+    "prompt": "Goal: put two creditcard in dresser.\n\nRecent observations and actions:\n> take creditcard 2 from sidetable 1\nYou pick up the creditcard 2 from the sidetable 1.\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a keychain 2, a pen 1, a pencil 2, a pencil 1, and a television 1.\n> move creditcard 2 to dresser 1\nYou move the creditcard 2 to the dresser 1.\n> go to sidetable 1\nYou arrive at sidetable 1. On the sidetable 1, you see a alarmclock 3, a alarmclock 2, a creditcard 1, and a keychain 1.\n> take creditcard 1 from sidetable 1\nYou pick up the creditcard 1 from the sidetable 1.\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a creditcard 2, a keychain 2, a pen 1, a pencil 2, a pencil 1, and a television 1.\n\nCurrent observation:\nYou arrive at dresser 1. On the dresser 1, you see a creditcard 2, a keychain 2, a pen 1, a pencil 2, a pencil 1, and a television 1.\n\nPick the best next action to finish the goal.\n1. go to countertop 1\n2. examine creditcard 1\n3. go to diningtable 1\n4. go to bed 1\n5. go to armchair 2\n6. move creditcard 1 to dresser 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-CreditCard-None-Dresser-311",
+    "split": "valid_seen"
+  },
+  {
+    "id": "fd0192a62795_recovery",
+    "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715/game.tw-pddl",
+    "source_sha256": "fd0192a6279517b9fa4a9422e9b4ba43030da775a92654ca23704d66fa35d6bf",
+    "mode": "recovery",
+    "prefix": [
+      "go to sidetable 1",
+      "take creditcard 2 from sidetable 1",
+      "go to dresser 1",
+      "move creditcard 2 to dresser 1",
+      "go to sidetable 1",
+      "take creditcard 1 from sidetable 1",
+      "go to dresser 1",
+      "go to drawer 1",
+      "open drawer 1",
+      "move creditcard 1 to drawer 1",
+      "go to bed 1",
+      "move creditcard 1 to dresser 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to sidetable 1",
+      "go to drawer 1",
+      "go to dresser 1",
+      "go to armchair 2",
+      "go to countertop 1",
+      "go to laundryhamper 1"
+    ],
+    "accepted": [
+      2
+    ],
+    "continuation": [
+      "take creditcard 1 from drawer 1",
+      "go to dresser 1",
+      "move creditcard 1 to dresser 1"
+    ],
+    "prompt": "Goal: put two creditcard in dresser.\n\nRecent observations and actions:\n> go to dresser 1\nYou arrive at dresser 1. On the dresser 1, you see a creditcard 2, a keychain 2, a pen 1, a pencil 2, a pencil 1, and a television 1.\n> go to drawer 1\nYou arrive at drawer 1. The drawer 1 is closed.\n> open drawer 1\nYou open the drawer 1. The drawer 1 is open. In it, you see a cd 1.\n> move creditcard 1 to drawer 1\nYou move the creditcard 1 to the drawer 1.\n> go to bed 1\nYou arrive at bed 1. On the bed 1, you see a book 2, a laptop 1, a pillow 2, and a pillow 1.\n> move creditcard 1 to dresser 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to sidetable 1\n2. go to drawer 1\n3. go to dresser 1\n4. go to armchair 2\n5. go to countertop 1\n6. go to laundryhamper 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_two_obj_and_place-CreditCard-None-Dresser-311",
+    "split": "valid_seen"
+  },
+  {
+    "id": "f7129b6cb46c_normal",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384/game.tw-pddl",
+    "source_sha256": "f7129b6cb46c104ce70145a3d1d5088057643ad23f0a3ea802ecf00519674964",
+    "mode": "normal",
+    "prefix": [
+      "go to toilet 1",
+      "take soapbottle 3 from toilet 1",
+      "go to countertop 1"
+    ],
+    "last_result": "You arrive at countertop 1. On the countertop 1, you see a spraybottle 1.",
+    "choices": [
+      "go to toilet 1",
+      "go to cabinet 4",
+      "go to sinkbasin 2",
+      "examine countertop 1",
+      "move soapbottle 3 to countertop 1",
+      "go to cabinet 2"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a soapbottle in countertop.\n\nRecent observations and actions:\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a soapbottle 3, and a toiletpaper 2.\n> take soapbottle 3 from toilet 1\nYou pick up the soapbottle 3 from the toilet 1.\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a spraybottle 1.\n\nCurrent observation:\nYou arrive at countertop 1. On the countertop 1, you see a spraybottle 1.\n\nPick the best next action to finish the goal.\n1. go to toilet 1\n2. go to cabinet 4\n3. go to sinkbasin 2\n4. examine countertop 1\n5. move soapbottle 3 to countertop 1\n6. go to cabinet 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-SoapBottle-None-CounterTop-417",
+    "split": "valid_seen"
+  },
+  {
+    "id": "f7129b6cb46c_recovery",
+    "source": "json_2.1.1/valid_seen/pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384/game.tw-pddl",
+    "source_sha256": "f7129b6cb46c104ce70145a3d1d5088057643ad23f0a3ea802ecf00519674964",
+    "mode": "recovery",
+    "prefix": [
+      "go to toilet 1",
+      "take soapbottle 3 from toilet 1",
+      "go to countertop 1",
+      "go to cabinet 4",
+      "open cabinet 4",
+      "move soapbottle 3 to cabinet 4",
+      "go to sinkbasin 1",
+      "move soapbottle 3 to countertop 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to toilet 1",
+      "go to towelholder 1",
+      "go to toiletpaperhanger 1",
+      "go to countertop 1",
+      "go to cabinet 4",
+      "go to sinkbasin 2"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [
+      "take soapbottle 3 from cabinet 4",
+      "go to countertop 1",
+      "move soapbottle 3 to countertop 1"
+    ],
+    "prompt": "Goal: put a soapbottle in countertop.\n\nRecent observations and actions:\n> go to countertop 1\nYou arrive at countertop 1. On the countertop 1, you see a spraybottle 1.\n> go to cabinet 4\nYou arrive at cabinet 4. The cabinet 4 is closed.\n> open cabinet 4\nYou open the cabinet 4. The cabinet 4 is open. In it, you see a candle 2, a soapbottle 2, and a soapbottle 1.\n> move soapbottle 3 to cabinet 4\nYou move the soapbottle 3 to the cabinet 4.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.\n> move soapbottle 3 to countertop 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to toilet 1\n2. go to towelholder 1\n3. go to toiletpaperhanger 1\n4. go to countertop 1\n5. go to cabinet 4\n6. go to sinkbasin 2\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_and_place_simple-SoapBottle-None-CounterTop-417",
+    "split": "valid_seen"
+  },
+  {
+    "id": "5a98a7a9ece4_normal",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+    "source_sha256": "5a98a7a9ece4dff7c192ecc31a9493ed0dae4a648f0b1e86d7f33650e5260397",
+    "mode": "normal",
+    "prefix": [
+      "go to toilet 1",
+      "take dishsponge 1 from toilet 1",
+      "go to sinkbasin 1",
+      "clean dishsponge 1 with sinkbasin 1",
+      "go to cart 1"
+    ],
+    "last_result": "You arrive at cart 1. On the cart 1, you see a cloth 2, a cloth 1, a soapbottle 1, and a spraybottle 3.",
+    "choices": [
+      "go to handtowelholder 2",
+      "go to shelf 2",
+      "move dishsponge 1 to cart 1",
+      "go to bathtubbasin 1",
+      "go to towelholder 2",
+      "go to toiletpaperhanger 1"
+    ],
+    "accepted": [
+      3
+    ],
+    "continuation": [],
+    "prompt": "Goal: put a clean dishsponge in cart.\n\nRecent observations and actions:\n> go to toilet 1\nYou arrive at toilet 1. On the toilet 1, you see a candle 1, a dishsponge 1, a papertowelroll 1, a spraybottle 2, and a spraybottle 1.\n> take dishsponge 1 from toilet 1\nYou pick up the dishsponge 1 from the toilet 1.\n> go to sinkbasin 1\nYou arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.\n> clean dishsponge 1 with sinkbasin 1\nYou clean the dishsponge 1 using the sinkbasin 1.\n> go to cart 1\nYou arrive at cart 1. On the cart 1, you see a cloth 2, a cloth 1, a soapbottle 1, and a spraybottle 3.\n\nCurrent observation:\nYou arrive at cart 1. On the cart 1, you see a cloth 2, a cloth 1, a soapbottle 1, and a spraybottle 3.\n\nPick the best next action to finish the goal.\n1. go to handtowelholder 2\n2. go to shelf 2\n3. move dishsponge 1 to cart 1\n4. go to bathtubbasin 1\n5. go to towelholder 2\n6. go to toiletpaperhanger 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401",
+    "split": "valid_seen"
+  },
+  {
+    "id": "5a98a7a9ece4_recovery",
+    "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+    "source_sha256": "5a98a7a9ece4dff7c192ecc31a9493ed0dae4a648f0b1e86d7f33650e5260397",
+    "mode": "recovery",
+    "prefix": [
+      "go to toilet 1",
+      "take dishsponge 1 from toilet 1",
+      "go to sinkbasin 1",
+      "clean dishsponge 1 with sinkbasin 1",
+      "go to cart 1",
+      "go to shelf 4",
+      "move dishsponge 1 to shelf 4",
+      "go to handtowelholder 2",
+      "move dishsponge 1 to cart 1"
+    ],
+    "last_result": "Nothing happens.",
+    "choices": [
+      "go to garbagecan 1",
+      "go to shelf 1",
+      "go to toilet 1",
+      "go to handtowelholder 1",
+      "go to shelf 4",
+      "go to toiletpaperhanger 1"
+    ],
+    "accepted": [
+      5
+    ],
+    "continuation": [
+      "take dishsponge 1 from shelf 4",
+      "go to cart 1",
+      "move dishsponge 1 to cart 1"
+    ],
+    "prompt": "Goal: put a clean dishsponge in cart.\n\nRecent observations and actions:\n> clean dishsponge 1 with sinkbasin 1\nYou clean the dishsponge 1 using the sinkbasin 1.\n> go to cart 1\nYou arrive at cart 1. On the cart 1, you see a cloth 2, a cloth 1, a soapbottle 1, and a spraybottle 3.\n> go to shelf 4\nYou arrive at shelf 4. On the shelf 4, you see a toiletpaper 1.\n> move dishsponge 1 to shelf 4\nYou move the dishsponge 1 to the shelf 4.\n> go to handtowelholder 2\nYou arrive at handtowelholder 2. On the handtowelholder 2, you see a handtowel 1.\n> move dishsponge 1 to cart 1\nNothing happens.\n\nCurrent observation:\nNothing happens.\n\nPick the best next action to finish the goal.\n1. go to garbagecan 1\n2. go to shelf 1\n3. go to toilet 1\n4. go to handtowelholder 1\n5. go to shelf 4\n6. go to toiletpaperhanger 1\n\nYou may reason briefly. End with one line exactly like FINAL: 3, substituting the action number.",
+    "group": "pick_clean_then_place_in_recep-DishSponge-None-Cart-401",
+    "split": "valid_seen"
+  }
+]

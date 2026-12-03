@@ -1,0 +1,33 @@
+{
+  "phase": "validation",
+  "start": "reset",
+  "block": 0,
+  "policy": "all_large",
+  "episodes": [
+    {
+      "id": "6fb9c7054aa6_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "c304c2b095e7_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "b1a1dfb082a7_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "7be5e6699b9d_recovery",
+      "won": false,
+      "steps": 24
+    }
+  ],
+  "requests": 96,
+  "timely": 63,
+  "invalid": 7,
+  "large": 82,
+  "elapsed_s": 60.06208715400135
+}

@@ -1,0 +1,147 @@
+{
+  "target": 24,
+  "task_groups": 24,
+  "states": 48,
+  "official_asset_sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+  "cases_sha256": "f981dd16b1030376761fe15024f8bd9a17db4711e240637467bed0e95c7e35e2",
+  "selection": "Unused valid_unseen games first, then unused valid_seen games. Fixed salted member order and simulator eligibility only.",
+  "policies": [
+    "all_small",
+    "fixed",
+    "slack"
+  ],
+  "workload": {
+    "pattern": "burst",
+    "gaps_s": [
+      1.37,
+      2.11
+    ],
+    "deadlines_s": {
+      "normal": 1.5,
+      "recovery": 4.0
+    }
+  },
+  "accepted": {
+    "pick_heat_then_place_in_recep-Egg-None-CounterTop-2": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Egg-None-CounterTop-2/trial_T20190908_122951_021026/game.tw-pddl",
+      "sha256": "84f80a3ce2bd94d3651a4faa8d6225dff5721c65914ef77d32679307fa35770f"
+    },
+    "pick_cool_then_place_in_recep-Bowl-None-Cabinet-20": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bowl-None-Cabinet-20/trial_T20190909_112912_154874/game.tw-pddl",
+      "sha256": "703a71ff3651b588f0bc7b682417fc0d2d90c91263920e2dfed2b730a021f83c"
+    },
+    "pick_two_obj_and_place-Book-None-Desk-302": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Book-None-Desk-302/trial_T20190906_181233_363875/game.tw-pddl",
+      "sha256": "a032de7156b99bd2297a6df1d9382fa24c2c4986fd18ea25a8ef10cb15e77817"
+    },
+    "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30/trial_T20190908_052007_212776/game.tw-pddl",
+      "sha256": "e7f693e73f0902d5ed810dd5666aa9f22018fb087fa2cf13ab107588b5350ef1"
+    },
+    "pick_clean_then_place_in_recep-Ladle-None-DiningTable-16": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-DiningTable-16/trial_T20190909_183724_205399/game.tw-pddl",
+      "sha256": "b1ecc9feeadd11664e8aa0494cd45e4c7b39365bf5362c61bf0f6cd80e52bc6b"
+    },
+    "pick_cool_then_place_in_recep-Bread-None-CounterTop-7": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Bread-None-CounterTop-7/trial_T20190909_045605_307949/game.tw-pddl",
+      "sha256": "f44e90d4370ec9174c95568baf3865d428af59c376c062679dd153adc008591a"
+    },
+    "pick_two_obj_and_place-Spatula-None-Drawer-13": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Spatula-None-Drawer-13/trial_T20190908_183331_203888/game.tw-pddl",
+      "sha256": "b1a1dfb082a72753115127d553ff6e9d680470d7be6021fce230d63c8b630e8d"
+    },
+    "pick_and_place_simple-Candle-None-Cart-401": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-Candle-None-Cart-401/trial_T20190909_081908_677973/game.tw-pddl",
+      "sha256": "999187a23754eccd7a6c3866cbbb26b8ea8407dd81d5859b133ac14d0f02ec68"
+    },
+    "pick_and_place_simple-SprayBottle-None-GarbageCan-409": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-GarbageCan-409/trial_T20190908_054742_818364/game.tw-pddl",
+      "sha256": "0eb158afdf090ec3e63b7789701df34768f2e68310dc6ae6645631372126e4d1"
+    },
+    "pick_cool_then_place_in_recep-Pot-None-DiningTable-21": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pot-None-DiningTable-21/trial_T20190909_004531_429065/game.tw-pddl",
+      "sha256": "92da4f852fece0e1f0943d4ea645e94eb15607144b670c669dc207071281c904"
+    },
+    "pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+      "sha256": "25ca20a603bcc502f372bb684ca7e11735e915c854b5b14e53f53fa933749424"
+    },
+    "pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-415/trial_T20190908_050518_595510/game.tw-pddl",
+      "sha256": "c304c2b095e752efe63a1932d85f8b1deb3720381ce79f2d4fa0cfad6ce761e2"
+    },
+    "pick_cool_then_place_in_recep-Pan-None-DiningTable-7": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Pan-None-DiningTable-7/trial_T20190908_232648_241836/game.tw-pddl",
+      "sha256": "83899711d6dd0972eccf2921e93c4cea1fb2c62efe5c86da9c7b52897083dfe5"
+    },
+    "pick_and_place_simple-Knife-None-SideTable-3": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-Knife-None-SideTable-3/trial_T20190918_184236_557252/game.tw-pddl",
+      "sha256": "6fb9c7054aa6dfd8fac38a58e517633721de812b664e7761ffee8280ea23e474"
+    },
+    "pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Lettuce-None-CounterTop-1/trial_T20190908_042713_075616/game.tw-pddl",
+      "sha256": "7be5e6699b9d2956287fd757f79a9e0bd25acf90a4c197afdb9a5cf6fd083531"
+    },
+    "pick_cool_then_place_in_recep-Tomato-None-CounterTop-12": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554/game.tw-pddl",
+      "sha256": "9f61e87a307c51613888e43c1c3c6a7fcb8fdf26b2c43eccdf55c3e7ef3c2412"
+    },
+    "pick_two_obj_and_place-Watch-None-Dresser-205": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-Watch-None-Dresser-205/trial_T20190907_182211_592010/game.tw-pddl",
+      "sha256": "187a2946a3b1b5920de50a1a497d653b680d3113bc97a96fdf0c0f84ee4a7dd5"
+    },
+    "pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-CounterTop-403/trial_T20190908_144357_621068/game.tw-pddl",
+      "sha256": "ae0ceef6da5a0fd46e2aa7a2f922243f6e6c11bf06478d8cd607b917709a5403"
+    },
+    "pick_clean_then_place_in_recep-Ladle-None-CounterTop-14": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747/game.tw-pddl",
+      "sha256": "4d22e431909cffcf2abb2710c2c76e7c2c214bb1dedd8b74392df5dca28a4e89"
+    },
+    "pick_clean_then_place_in_recep-Fork-None-CounterTop-23": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Fork-None-CounterTop-23/trial_T20190908_233922_171295/game.tw-pddl",
+      "sha256": "035b75be5951f45b91c91431748cc738ae53045f744dd53d2fc6a7754329aca6"
+    },
+    "pick_and_place_simple-CellPhone-None-Bed-324": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-CellPhone-None-Bed-324/trial_T20190907_233817_198528/game.tw-pddl",
+      "sha256": "3d462be1916cc11c8cdefe28c18a06c934bbbd920be17459f7860a6395ab798b"
+    },
+    "pick_two_obj_and_place-CreditCard-None-Dresser-311": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_two_obj_and_place-CreditCard-None-Dresser-311/trial_T20190907_201917_045715/game.tw-pddl",
+      "sha256": "fd0192a6279517b9fa4a9422e9b4ba43030da775a92654ca23704d66fa35d6bf"
+    },
+    "pick_and_place_simple-SoapBottle-None-CounterTop-417": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_and_place_simple-SoapBottle-None-CounterTop-417/trial_T20190910_112922_368384/game.tw-pddl",
+      "sha256": "f7129b6cb46c104ce70145a3d1d5088057643ad23f0a3ea802ecf00519674964"
+    },
+    "pick_clean_then_place_in_recep-DishSponge-None-Cart-401": {
+      "split": "valid_seen",
+      "source": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-DishSponge-None-Cart-401/trial_T20190907_024634_972453/game.tw-pddl",
+      "sha256": "5a98a7a9ece4dff7c192ecc31a9493ed0dae4a648f0b1e86d7f33650e5260397"
+    }
+  },
+  "excluded_native_game_errors": []
+}

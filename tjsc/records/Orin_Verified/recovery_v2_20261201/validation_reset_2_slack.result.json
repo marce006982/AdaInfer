@@ -1,0 +1,33 @@
+{
+  "phase": "validation",
+  "start": "reset",
+  "block": 2,
+  "policy": "slack",
+  "episodes": [
+    {
+      "id": "fd0192a62795_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "035b75be5951_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "999187a23754_recovery",
+      "won": false,
+      "steps": 24
+    },
+    {
+      "id": "e7f693e73f09_recovery",
+      "won": false,
+      "steps": 24
+    }
+  ],
+  "requests": 96,
+  "timely": 91,
+  "invalid": 24,
+  "large": 38,
+  "elapsed_s": 41.31807065398607
+}

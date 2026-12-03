@@ -1,0 +1,662 @@
+{
+  "note": "Descriptive resampling of eight observed matched blocks per device; repeated states and within-queue interference preclude treating requests as independent. Leave-one-group-out removes score contributions only, not arrivals.",
+  "results": {
+    "Orin": {
+      "all_small": {
+        "delta_pp": 2.34375,
+        "block_deltas": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          3
+        ],
+        "win_tie_loss": [
+          4,
+          4,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.5208333333333334,
+          4.166666666666667
+        ],
+        "leave_one_group_contribution_range": [
+          0.8152173913043478,
+          4.076086956521739
+        ],
+        "group_win_tie_loss": [
+          6,
+          11,
+          7
+        ],
+        "by_mode": {
+          "normal": -8,
+          "recovery": 17
+        }
+      },
+      "fixed": {
+        "delta_pp": 34.895833333333336,
+        "block_deltas": [
+          12,
+          22,
+          4,
+          4,
+          28,
+          32,
+          13,
+          19
+        ],
+        "win_tie_loss": [
+          8,
+          0,
+          0
+        ],
+        "observed_block_resampling_95": [
+          20.833333333333332,
+          48.697916666666664
+        ],
+        "leave_one_group_contribution_range": [
+          33.42391304347826,
+          36.141304347826086
+        ],
+        "group_win_tie_loss": [
+          24,
+          0,
+          0
+        ],
+        "by_mode": {
+          "normal": 108,
+          "recovery": 26
+        }
+      },
+      "slack": {
+        "delta_pp": 11.197916666666666,
+        "block_deltas": [
+          5,
+          6,
+          1,
+          2,
+          11,
+          11,
+          4,
+          3
+        ],
+        "win_tie_loss": [
+          8,
+          0,
+          0
+        ],
+        "observed_block_resampling_95": [
+          6.25,
+          16.40625
+        ],
+        "leave_one_group_contribution_range": [
+          9.782608695652174,
+          12.771739130434783
+        ],
+        "group_win_tie_loss": [
+          17,
+          4,
+          3
+        ],
+        "by_mode": {
+          "normal": 51,
+          "recovery": -8
+        }
+      },
+      "h4": {
+        "delta_pp": 6.25,
+        "block_deltas": [
+          5,
+          6,
+          1,
+          1,
+          5,
+          3,
+          1,
+          2
+        ],
+        "win_tie_loss": [
+          8,
+          0,
+          0
+        ],
+        "observed_block_resampling_95": [
+          3.6458333333333335,
+          9.114583333333334
+        ],
+        "leave_one_group_contribution_range": [
+          4.891304347826087,
+          7.608695652173913
+        ],
+        "group_win_tie_loss": [
+          12,
+          9,
+          3
+        ],
+        "by_mode": {
+          "normal": 34,
+          "recovery": -10
+        }
+      },
+      "observed_only": {
+        "delta_pp": 2.34375,
+        "block_deltas": [
+          3,
+          2,
+          2,
+          1,
+          -2,
+          0,
+          -1,
+          4
+        ],
+        "win_tie_loss": [
+          5,
+          1,
+          2
+        ],
+        "observed_block_resampling_95": [
+          -0.5208333333333334,
+          4.947916666666667
+        ],
+        "leave_one_group_contribution_range": [
+          0.8152173913043478,
+          3.532608695652174
+        ],
+        "group_win_tie_loss": [
+          10,
+          9,
+          5
+        ],
+        "by_mode": {
+          "normal": 21,
+          "recovery": -12
+        }
+      },
+      "opportunity": {
+        "delta_pp": 4.6875,
+        "block_deltas": [
+          4,
+          6,
+          1,
+          2,
+          0,
+          2,
+          -1,
+          4
+        ],
+        "win_tie_loss": [
+          6,
+          1,
+          1
+        ],
+        "observed_block_resampling_95": [
+          1.5625,
+          7.8125
+        ],
+        "leave_one_group_contribution_range": [
+          3.532608695652174,
+          5.706521739130435
+        ],
+        "group_win_tie_loss": [
+          11,
+          10,
+          3
+        ],
+        "by_mode": {
+          "normal": 19,
+          "recovery": -1
+        }
+      },
+      "mechanism": {
+        "reserve_rejections_of_head_feasible": 91,
+        "warm_start_rejections": 4,
+        "rejections_with_waiting_request": 11,
+        "controller_p95_us": 161.6020017536357,
+        "large": 92
+      }
+    },
+    "Thor": {
+      "all_small": {
+        "delta_pp": 9.114583333333334,
+        "block_deltas": [
+          4,
+          5,
+          5,
+          4,
+          5,
+          4,
+          5,
+          3
+        ],
+        "win_tie_loss": [
+          8,
+          0,
+          0
+        ],
+        "observed_block_resampling_95": [
+          8.072916666666666,
+          10.15625
+        ],
+        "leave_one_group_contribution_range": [
+          7.336956521739131,
+          11.684782608695652
+        ],
+        "group_win_tie_loss": [
+          7,
+          13,
+          4
+        ],
+        "by_mode": {
+          "normal": -3,
+          "recovery": 38
+        }
+      },
+      "fixed": {
+        "delta_pp": 2.8645833333333335,
+        "block_deltas": [
+          1,
+          3,
+          0,
+          -1,
+          1,
+          6,
+          1,
+          0
+        ],
+        "win_tie_loss": [
+          5,
+          2,
+          1
+        ],
+        "observed_block_resampling_95": [
+          0.2604166666666667,
+          5.989583333333333
+        ],
+        "leave_one_group_contribution_range": [
+          1.9021739130434783,
+          4.076086956521739
+        ],
+        "group_win_tie_loss": [
+          7,
+          16,
+          1
+        ],
+        "by_mode": {
+          "normal": 13,
+          "recovery": -2
+        }
+      },
+      "slack": {
+        "delta_pp": 2.34375,
+        "block_deltas": [
+          1,
+          1,
+          0,
+          -1,
+          1,
+          6,
+          1,
+          0
+        ],
+        "win_tie_loss": [
+          5,
+          2,
+          1
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          5.46875
+        ],
+        "leave_one_group_contribution_range": [
+          1.358695652173913,
+          3.532608695652174
+        ],
+        "group_win_tie_loss": [
+          7,
+          16,
+          1
+        ],
+        "by_mode": {
+          "normal": 11,
+          "recovery": -2
+        }
+      },
+      "h4": {
+        "delta_pp": 0.5208333333333334,
+        "block_deltas": [
+          1,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          -1
+        ],
+        "win_tie_loss": [
+          4,
+          2,
+          2
+        ],
+        "observed_block_resampling_95": [
+          -0.78125,
+          1.5625
+        ],
+        "leave_one_group_contribution_range": [
+          -0.2717391304347826,
+          1.6304347826086956
+        ],
+        "group_win_tie_loss": [
+          3,
+          20,
+          1
+        ],
+        "by_mode": {
+          "normal": 5,
+          "recovery": -3
+        }
+      },
+      "observed_only": {
+        "delta_pp": 0.5208333333333334,
+        "block_deltas": [
+          1,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          -1
+        ],
+        "win_tie_loss": [
+          4,
+          2,
+          2
+        ],
+        "observed_block_resampling_95": [
+          -0.78125,
+          1.5625
+        ],
+        "leave_one_group_contribution_range": [
+          -0.2717391304347826,
+          1.6304347826086956
+        ],
+        "group_win_tie_loss": [
+          3,
+          20,
+          1
+        ],
+        "by_mode": {
+          "normal": 5,
+          "recovery": -3
+        }
+      },
+      "opportunity": {
+        "delta_pp": 0.5208333333333334,
+        "block_deltas": [
+          1,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          -1
+        ],
+        "win_tie_loss": [
+          4,
+          2,
+          2
+        ],
+        "observed_block_resampling_95": [
+          -0.78125,
+          1.5625
+        ],
+        "leave_one_group_contribution_range": [
+          -0.2717391304347826,
+          1.6304347826086956
+        ],
+        "group_win_tie_loss": [
+          3,
+          20,
+          1
+        ],
+        "by_mode": {
+          "normal": 5,
+          "recovery": -3
+        }
+      },
+      "mechanism": {
+        "reserve_rejections_of_head_feasible": 15,
+        "warm_start_rejections": 4,
+        "rejections_with_waiting_request": 5,
+        "controller_p95_us": 98.84199243970215,
+        "large": 177
+      }
+    },
+    "RTX 5060 Ti": {
+      "all_small": {
+        "delta_pp": 8.333333333333334,
+        "block_deltas": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "win_tie_loss": [
+          8,
+          0,
+          0
+        ],
+        "observed_block_resampling_95": [
+          8.333333333333334,
+          8.333333333333334
+        ],
+        "leave_one_group_contribution_range": [
+          6.521739130434782,
+          10.869565217391305
+        ],
+        "group_win_tie_loss": [
+          8,
+          12,
+          4
+        ],
+        "by_mode": {
+          "normal": 0,
+          "recovery": 32
+        }
+      },
+      "fixed": {
+        "delta_pp": 1.3020833333333333,
+        "block_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        "win_tie_loss": [
+          1,
+          7,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          3.90625
+        ],
+        "leave_one_group_contribution_range": [
+          1.0869565217391304,
+          1.358695652173913
+        ],
+        "group_win_tie_loss": [
+          5,
+          19,
+          0
+        ],
+        "by_mode": {
+          "normal": 4,
+          "recovery": 1
+        }
+      },
+      "slack": {
+        "delta_pp": 0.0,
+        "block_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "win_tie_loss": [
+          0,
+          8,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "leave_one_group_contribution_range": [
+          0.0,
+          0.0
+        ],
+        "group_win_tie_loss": [
+          0,
+          24,
+          0
+        ],
+        "by_mode": {
+          "normal": 0,
+          "recovery": 0
+        }
+      },
+      "h4": {
+        "delta_pp": 0.0,
+        "block_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "win_tie_loss": [
+          0,
+          8,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "leave_one_group_contribution_range": [
+          0.0,
+          0.0
+        ],
+        "group_win_tie_loss": [
+          0,
+          24,
+          0
+        ],
+        "by_mode": {
+          "normal": 0,
+          "recovery": 0
+        }
+      },
+      "observed_only": {
+        "delta_pp": 0.0,
+        "block_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "win_tie_loss": [
+          0,
+          8,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "leave_one_group_contribution_range": [
+          0.0,
+          0.0
+        ],
+        "group_win_tie_loss": [
+          0,
+          24,
+          0
+        ],
+        "by_mode": {
+          "normal": 0,
+          "recovery": 0
+        }
+      },
+      "opportunity": {
+        "delta_pp": 0.0,
+        "block_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "win_tie_loss": [
+          0,
+          8,
+          0
+        ],
+        "observed_block_resampling_95": [
+          0.0,
+          0.0
+        ],
+        "leave_one_group_contribution_range": [
+          0.0,
+          0.0
+        ],
+        "group_win_tie_loss": [
+          0,
+          24,
+          0
+        ],
+        "by_mode": {
+          "normal": 0,
+          "recovery": 0
+        }
+      },
+      "mechanism": {
+        "reserve_rejections_of_head_feasible": 4,
+        "warm_start_rejections": 4,
+        "rejections_with_waiting_request": 0,
+        "controller_p95_us": 118.90000314451754,
+        "large": 188
+      }
+    }
+  }
+}

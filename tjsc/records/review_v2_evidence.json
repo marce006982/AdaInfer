@@ -1,0 +1,300 @@
+{
+  "ablation": {
+    "queue_only": {
+      "wins": 23,
+      "ties": 44,
+      "losses": 17,
+      "mean_pp": -1.099537037037037,
+      "min": -86,
+      "max": 11
+    },
+    "history_only": {
+      "wins": 2,
+      "ties": 75,
+      "losses": 7,
+      "mean_pp": -0.3141534391534392,
+      "min": -56,
+      "max": 1
+    },
+    "reserve_p70": {
+      "wins": 29,
+      "ties": 47,
+      "losses": 8,
+      "mean_pp": 0.22114748677248677,
+      "min": -16,
+      "max": 16
+    },
+    "reserve_p80": {
+      "wins": 21,
+      "ties": 57,
+      "losses": 6,
+      "mean_pp": 0.15087632275132276,
+      "min": -3,
+      "max": 9
+    },
+    "reserve_p90": {
+      "wins": 0,
+      "ties": 84,
+      "losses": 0,
+      "mean_pp": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "reserve_p95": {
+      "wins": 2,
+      "ties": 60,
+      "losses": 22,
+      "mean_pp": -0.5291005291005291,
+      "min": -33,
+      "max": 3
+    },
+    "reserve_p100": {
+      "wins": 2,
+      "ties": 60,
+      "losses": 22,
+      "mean_pp": -0.5291005291005291,
+      "min": -33,
+      "max": 3
+    }
+  },
+  "gate": {
+    "Orin": {
+      "compact": 9,
+      "candidate": 5,
+      "admit": false,
+      "all_small": 128,
+      "reserve": 119
+    },
+    "Thor": {
+      "compact": 10,
+      "candidate": 3,
+      "admit": false,
+      "all_small": 132,
+      "reserve": 121
+    }
+  },
+  "blocks": {
+    "Orin": [
+      {
+        "block": "1.06_1.5_burst_2026120151",
+        "diff": {
+          "all_small": 0,
+          "slack": 11,
+          "observed_only": -2,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.06_1.5_burst_2026120152",
+        "diff": {
+          "all_small": 2,
+          "slack": 11,
+          "observed_only": 0,
+          "opportunity": 2
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 0,
+          "slack": 5,
+          "observed_only": 3,
+          "opportunity": 4
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 0,
+          "slack": 6,
+          "observed_only": 2,
+          "opportunity": 6
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120151",
+        "diff": {
+          "all_small": 0,
+          "slack": 4,
+          "observed_only": -1,
+          "opportunity": -1
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120152",
+        "diff": {
+          "all_small": 3,
+          "slack": 3,
+          "observed_only": 4,
+          "opportunity": 4
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 2,
+          "slack": 1,
+          "observed_only": 2,
+          "opportunity": 1
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 2,
+          "slack": 2,
+          "observed_only": 1,
+          "opportunity": 2
+        }
+      }
+    ],
+    "Thor": [
+      {
+        "block": "1.06_1.5_burst_2026120151",
+        "diff": {
+          "all_small": 5,
+          "slack": 1,
+          "observed_only": 1,
+          "opportunity": 1
+        }
+      },
+      {
+        "block": "1.06_1.5_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": 6,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 4,
+          "slack": 1,
+          "observed_only": 1,
+          "opportunity": 1
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 5,
+          "slack": 1,
+          "observed_only": 1,
+          "opportunity": 1
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120151",
+        "diff": {
+          "all_small": 5,
+          "slack": 1,
+          "observed_only": 1,
+          "opportunity": 1
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120152",
+        "diff": {
+          "all_small": 3,
+          "slack": 0,
+          "observed_only": -1,
+          "opportunity": -1
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 5,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": -1,
+          "observed_only": -1,
+          "opportunity": -1
+        }
+      }
+    ],
+    "RTX 5060 Ti": [
+      {
+        "block": "1.06_1.5_burst_2026120151",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.06_1.5_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.37_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120151",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "1.37_1.25_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120151",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      },
+      {
+        "block": "2.11_1.0_burst_2026120152",
+        "diff": {
+          "all_small": 4,
+          "slack": 0,
+          "observed_only": 0,
+          "opportunity": 0
+        }
+      }
+    ]
+  }
+}

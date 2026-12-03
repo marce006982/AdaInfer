@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it."
+title: "AdaInfer: Deadline-Aware Model Selection with Routine-Time Reservation for Edge Inference"
+type: software
+authors:
+  - given-names: Yu
+    family-names: Gong
+  - given-names: Ling
+    family-names: Wang
+version: "2.0.0-tjsc"
+date-released: 2026-12-04
+url: "https://github.com/marce006982/AdaInfer"
+repository-code: "https://github.com/marce006982/AdaInfer"

@@ -1,5 +1,11 @@
 # AdaInfer
 
+## Deadline-aware TJSC version
+
+The current manuscript, **AdaInfer: Deadline-Aware Model Selection with Routine-Time Reservation for Edge Inference**, has its own code and data in [tjsc/](tjsc/README.md), released as [v2.0.0-tjsc](https://github.com/marce006982/AdaInfer/releases/tag/v2.0.0-tjsc). It uses failure feedback, dispatch slack and routine-time reservation across three GPU platforms. Run the offline audit with python -B tjsc/verify.py.
+
+The remainder of this README documents the legacy tabular Q-learning artifact (v1.0.0).
+
 Code and data for **AdaInfer: Feedback-Based Runtime Configuration Control for Edge LLM Inference**.
 
 AdaInfer is a lightweight runtime controller for edge LLM services. It jointly selects a model configuration and a feasible generation cap from the request target, runtime pressure, burst state, and resident configuration, then updates a compact tabular policy from observed quality and latency.

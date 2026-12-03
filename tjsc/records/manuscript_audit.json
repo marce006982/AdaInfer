@@ -1,0 +1,2436 @@
+{
+  "Orin": {
+    "pair1_live": {
+      "runs": 64,
+      "aggregates": {
+        "probability": {
+          "n": 384,
+          "joint": 212,
+          "correct": 283,
+          "timely": 304,
+          "large": 160,
+          "p95": 4.979040808000718,
+          "service": 450.3954253831107,
+          "queue": 1.261715598270636,
+          "controller_us": 81.3210493409618,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 115,
+              "correct": 184,
+              "timely": 121
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 97,
+              "correct": 99,
+              "timely": 183
+            }
+          }
+        },
+        "slack": {
+          "n": 384,
+          "joint": 222,
+          "correct": 281,
+          "timely": 320,
+          "large": 155,
+          "p95": 4.320498714994756,
+          "service": 442.2798630049365,
+          "queue": 1.0010940543437528,
+          "controller_us": 41.071171835938,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 125,
+              "correct": 184,
+              "timely": 131
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 97,
+              "correct": 97,
+              "timely": 189
+            }
+          }
+        },
+        "h4": {
+          "n": 384,
+          "joint": 241,
+          "correct": 284,
+          "timely": 338,
+          "large": 153,
+          "p95": 3.783334368999931,
+          "service": 437.8333887838817,
+          "queue": 0.7997269556720615,
+          "controller_us": 104.82926838524993,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 142,
+              "correct": 184,
+              "timely": 149
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 99,
+              "correct": 100,
+              "timely": 189
+            }
+          }
+        },
+        "fixed": {
+          "n": 384,
+          "joint": 131,
+          "correct": 286,
+          "timely": 183,
+          "large": 183,
+          "p95": 7.347858583998459,
+          "service": 501.4772079639297,
+          "queue": 2.342062104328041,
+          "controller_us": 36.50764585927391,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 68,
+              "correct": 184,
+              "timely": 71
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 63,
+              "correct": 102,
+              "timely": 112
+            }
+          }
+        },
+        "observed_only": {
+          "n": 384,
+          "joint": 256,
+          "correct": 287,
+          "timely": 351,
+          "large": 152,
+          "p95": 3.7569804750019102,
+          "service": 434.33869239510386,
+          "queue": 0.7168519913797695,
+          "controller_us": 134.28974964805698,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 155,
+              "correct": 184,
+              "timely": 163
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 101,
+              "correct": 103,
+              "timely": 188
+            }
+          }
+        },
+        "opportunity": {
+          "n": 384,
+          "joint": 247,
+          "correct": 274,
+          "timely": 356,
+          "large": 136,
+          "p95": 3.7100417640031083,
+          "service": 407.7328591719488,
+          "queue": 0.5767968072708717,
+          "controller_us": 485.3022213827292,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 157,
+              "correct": 184,
+              "timely": 165
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 90,
+              "correct": 90,
+              "timely": 191
+            }
+          }
+        },
+        "all_small": {
+          "n": 384,
+          "joint": 256,
+          "correct": 256,
+          "timely": 384,
+          "large": 0,
+          "p95": 0.4449667469962151,
+          "service": 127.4620370149496,
+          "queue": 0.00028500071353694995,
+          "controller_us": 50.487208587431574,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 184,
+              "correct": 184,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 72,
+              "correct": 72,
+              "timely": 192
+            }
+          }
+        },
+        "reserve": {
+          "n": 384,
+          "joint": 265,
+          "correct": 273,
+          "timely": 376,
+          "large": 92,
+          "p95": 3.351364939000632,
+          "service": 311.93905644597544,
+          "queue": 0.30950839227352844,
+          "controller_us": 85.06668740437817,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 176,
+              "correct": 184,
+              "timely": 184
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 89,
+              "correct": 89,
+              "timely": 192
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "probability": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            4,
+            2,
+            1,
+            1,
+            13,
+            21,
+            2,
+            9
+          ]
+        },
+        "slack": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            5,
+            6,
+            1,
+            2,
+            11,
+            11,
+            4,
+            3
+          ]
+        },
+        "h4": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            5,
+            6,
+            1,
+            1,
+            5,
+            3,
+            1,
+            2
+          ]
+        },
+        "fixed": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            12,
+            22,
+            4,
+            4,
+            28,
+            32,
+            13,
+            19
+          ]
+        },
+        "observed_only": {
+          "wins": 5,
+          "ties": 1,
+          "losses": 2,
+          "deltas": [
+            3,
+            2,
+            2,
+            1,
+            -2,
+            0,
+            -1,
+            4
+          ]
+        },
+        "opportunity": {
+          "wins": 6,
+          "ties": 1,
+          "losses": 1,
+          "deltas": [
+            4,
+            6,
+            1,
+            2,
+            0,
+            2,
+            -1,
+            4
+          ]
+        },
+        "all_small": {
+          "wins": 4,
+          "ties": 4,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            0,
+            3
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "1.3700/1.0000": {
+          "probability": 58,
+          "slack": 53,
+          "h4": 53,
+          "fixed": 30,
+          "observed_only": 59,
+          "opportunity": 54,
+          "all_small": 64,
+          "reserve": 64
+        },
+        "2.1100/1.0000": {
+          "observed_only": 65,
+          "h4": 66,
+          "opportunity": 65,
+          "fixed": 60,
+          "probability": 66,
+          "all_small": 64,
+          "slack": 65,
+          "reserve": 68
+        },
+        "1.0600/1.5000": {
+          "h4": 58,
+          "slack": 44,
+          "observed_only": 68,
+          "reserve": 66,
+          "probability": 32,
+          "all_small": 64,
+          "opportunity": 64,
+          "fixed": 6
+        },
+        "1.3700/1.2500": {
+          "slack": 60,
+          "all_small": 64,
+          "probability": 56,
+          "fixed": 35,
+          "h4": 64,
+          "reserve": 67,
+          "observed_only": 64,
+          "opportunity": 64
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    },
+    "pair2_live": {
+      "runs": 24,
+      "aggregates": {
+        "fixed": {
+          "n": 192,
+          "joint": 59,
+          "correct": 104,
+          "timely": 106,
+          "large": 88,
+          "p95": 19.5641430389951,
+          "service": 847.0742004140775,
+          "queue": 4.52190058495277,
+          "controller_us": 38.346885882371375,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 54,
+              "correct": 92,
+              "timely": 56
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 5,
+              "correct": 12,
+              "timely": 50
+            }
+          }
+        },
+        "probability": {
+          "n": 192,
+          "joint": 128,
+          "correct": 128,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.5618264749937225,
+          "service": 79.63539988308912,
+          "queue": 0.00035996606743537995,
+          "controller_us": 107.61358885247319,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 36,
+              "correct": 36,
+              "timely": 96
+            }
+          }
+        },
+        "opportunity": {
+          "n": 192,
+          "joint": 128,
+          "correct": 128,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.5609131940000225,
+          "service": 81.62948052809224,
+          "queue": 0.0006744722134044423,
+          "controller_us": 423.75920823663665,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 36,
+              "correct": 36,
+              "timely": 96
+            }
+          }
+        },
+        "slack": {
+          "n": 192,
+          "joint": 97,
+          "correct": 112,
+          "timely": 176,
+          "large": 71,
+          "p95": 11.931213884992758,
+          "service": 702.1434616850311,
+          "queue": 1.824059859280472,
+          "controller_us": 45.484327832430914,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 77,
+              "correct": 92,
+              "timely": 80
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 20,
+              "correct": 20,
+              "timely": 96
+            }
+          }
+        },
+        "all_small": {
+          "n": 192,
+          "joint": 128,
+          "correct": 128,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.5639046500000404,
+          "service": 81.3540061620879,
+          "queue": 0.000318320333462907,
+          "controller_us": 54.742333759350004,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 36,
+              "correct": 36,
+              "timely": 96
+            }
+          }
+        },
+        "reserve": {
+          "n": 192,
+          "joint": 119,
+          "correct": 119,
+          "timely": 192,
+          "large": 33,
+          "p95": 9.579997674998594,
+          "service": 372.53753552387934,
+          "queue": 0.4683659640418985,
+          "controller_us": 95.22381863765379,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 27,
+              "correct": 27,
+              "timely": 96
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "fixed": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            22,
+            21,
+            8,
+            9
+          ]
+        },
+        "probability": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -5,
+            -4
+          ]
+        },
+        "opportunity": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -5,
+            -4
+          ]
+        },
+        "slack": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            11,
+            9,
+            1,
+            1
+          ]
+        },
+        "all_small": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -5,
+            -4
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "4.4488/3.2473": {
+          "fixed": 21,
+          "probability": 64,
+          "opportunity": 64,
+          "slack": 44,
+          "all_small": 64,
+          "reserve": 64
+        },
+        "6.8517/3.2473": {
+          "reserve": 55,
+          "all_small": 64,
+          "probability": 64,
+          "slack": 53,
+          "opportunity": 64,
+          "fixed": 38
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    }
+  },
+  "closed_loop_v2": {
+    "development/recovery/slack": {
+      "n": 8,
+      "won": 3,
+      "requests": 158,
+      "timely": 157,
+      "large": 74,
+      "invalid": 24
+    },
+    "development/recovery/opportunity": {
+      "n": 8,
+      "won": 1,
+      "requests": 176,
+      "timely": 176,
+      "large": 2,
+      "invalid": 76
+    },
+    "development/recovery/reserve": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 192,
+      "large": 0,
+      "invalid": 78
+    },
+    "development/recovery/all_small": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 192,
+      "large": 0,
+      "invalid": 78
+    },
+    "development/recovery/progress_only": {
+      "n": 8,
+      "won": 3,
+      "requests": 158,
+      "timely": 151,
+      "large": 70,
+      "invalid": 28
+    },
+    "development/recovery/progress_queue": {
+      "n": 8,
+      "won": 3,
+      "requests": 166,
+      "timely": 165,
+      "large": 45,
+      "invalid": 47
+    },
+    "development/recovery/all_large": {
+      "n": 8,
+      "won": 4,
+      "requests": 131,
+      "timely": 98,
+      "large": 128,
+      "invalid": 1
+    },
+    "development/recovery/fixed": {
+      "n": 8,
+      "won": 3,
+      "requests": 152,
+      "timely": 148,
+      "large": 70,
+      "invalid": 27
+    },
+    "development/reset/all_large": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 120,
+      "large": 178,
+      "invalid": 8
+    },
+    "development/reset/reserve": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 192,
+      "large": 0,
+      "invalid": 137
+    },
+    "development/reset/progress_only": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 177,
+      "large": 78,
+      "invalid": 41
+    },
+    "development/reset/opportunity": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 192,
+      "large": 0,
+      "invalid": 137
+    },
+    "development/reset/slack": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 186,
+      "large": 65,
+      "invalid": 39
+    },
+    "development/reset/all_small": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 192,
+      "large": 0,
+      "invalid": 137
+    },
+    "development/reset/progress_queue": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 191,
+      "large": 36,
+      "invalid": 63
+    },
+    "development/reset/fixed": {
+      "n": 8,
+      "won": 0,
+      "requests": 192,
+      "timely": 179,
+      "large": 75,
+      "invalid": 35
+    },
+    "validation/recovery/opportunity": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 4,
+      "invalid": 178
+    },
+    "validation/recovery/reserve": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 0,
+      "invalid": 188
+    },
+    "validation/recovery/slack": {
+      "n": 16,
+      "won": 3,
+      "requests": 348,
+      "timely": 317,
+      "large": 108,
+      "invalid": 94
+    },
+    "validation/recovery/fixed": {
+      "n": 16,
+      "won": 6,
+      "requests": 317,
+      "timely": 271,
+      "large": 141,
+      "invalid": 74
+    },
+    "validation/recovery/all_small": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 0,
+      "invalid": 188
+    },
+    "validation/recovery/all_large": {
+      "n": 16,
+      "won": 7,
+      "requests": 305,
+      "timely": 202,
+      "large": 267,
+      "invalid": 19
+    },
+    "validation/recovery/progress_queue": {
+      "n": 16,
+      "won": 3,
+      "requests": 362,
+      "timely": 357,
+      "large": 75,
+      "invalid": 119
+    },
+    "validation/recovery/progress_only": {
+      "n": 16,
+      "won": 4,
+      "requests": 330,
+      "timely": 290,
+      "large": 139,
+      "invalid": 91
+    },
+    "validation/reset/all_large": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 246,
+      "large": 330,
+      "invalid": 29
+    },
+    "validation/reset/progress_queue": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 382,
+      "large": 91,
+      "invalid": 160
+    },
+    "validation/reset/slack": {
+      "n": 16,
+      "won": 2,
+      "requests": 362,
+      "timely": 344,
+      "large": 119,
+      "invalid": 123
+    },
+    "validation/reset/reserve": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 0,
+      "invalid": 297
+    },
+    "validation/reset/progress_only": {
+      "n": 16,
+      "won": 1,
+      "requests": 374,
+      "timely": 338,
+      "large": 156,
+      "invalid": 107
+    },
+    "validation/reset/all_small": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 0,
+      "invalid": 297
+    },
+    "validation/reset/fixed": {
+      "n": 16,
+      "won": 1,
+      "requests": 373,
+      "timely": 320,
+      "large": 196,
+      "invalid": 76
+    },
+    "validation/reset/opportunity": {
+      "n": 16,
+      "won": 0,
+      "requests": 384,
+      "timely": 384,
+      "large": 0,
+      "invalid": 297
+    }
+  },
+  "Thor": {
+    "pair1_live": {
+      "runs": 64,
+      "aggregates": {
+        "probability": {
+          "n": 384,
+          "joint": 288,
+          "correct": 304,
+          "timely": 368,
+          "large": 192,
+          "p95": 3.3237248869991163,
+          "service": 355.56458987320366,
+          "queue": 0.40516997641945335,
+          "controller_us": 50.80866143695554,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 168,
+              "correct": 184,
+              "timely": 176
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 120,
+              "correct": 120,
+              "timely": 192
+            }
+          }
+        },
+        "slack": {
+          "n": 384,
+          "joint": 290,
+          "correct": 304,
+          "timely": 370,
+          "large": 191,
+          "p95": 3.132410289996187,
+          "service": 353.8667896939296,
+          "queue": 0.3913875604637269,
+          "controller_us": 24.51477860176965,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 170,
+              "correct": 184,
+              "timely": 178
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 120,
+              "correct": 120,
+              "timely": 192
+            }
+          }
+        },
+        "h4": {
+          "n": 384,
+          "joint": 297,
+          "correct": 305,
+          "timely": 376,
+          "large": 186,
+          "p95": 2.7380359069939004,
+          "service": 347.6700074839464,
+          "queue": 0.31172532069793607,
+          "controller_us": 49.84011684427969,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 176,
+              "correct": 184,
+              "timely": 184
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 121,
+              "correct": 121,
+              "timely": 192
+            }
+          }
+        },
+        "fixed": {
+          "n": 384,
+          "joint": 288,
+          "correct": 304,
+          "timely": 368,
+          "large": 192,
+          "p95": 3.2389352759928443,
+          "service": 356.1448925910663,
+          "queue": 0.4049305541459489,
+          "controller_us": 23.920762752519902,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 168,
+              "correct": 184,
+              "timely": 176
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 120,
+              "correct": 120,
+              "timely": 192
+            }
+          }
+        },
+        "observed_only": {
+          "n": 384,
+          "joint": 297,
+          "correct": 305,
+          "timely": 376,
+          "large": 186,
+          "p95": 2.791275822004536,
+          "service": 347.4159609099879,
+          "queue": 0.3139780566614642,
+          "controller_us": 74.63180429567728,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 176,
+              "correct": 184,
+              "timely": 184
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 121,
+              "correct": 121,
+              "timely": 192
+            }
+          }
+        },
+        "opportunity": {
+          "n": 384,
+          "joint": 297,
+          "correct": 305,
+          "timely": 376,
+          "large": 186,
+          "p95": 2.795032445996185,
+          "service": 348.88513509114273,
+          "queue": 0.32126448858070944,
+          "controller_us": 156.45156778039868,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 176,
+              "correct": 184,
+              "timely": 184
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 121,
+              "correct": 121,
+              "timely": 192
+            }
+          }
+        },
+        "all_small": {
+          "n": 384,
+          "joint": 264,
+          "correct": 264,
+          "timely": 384,
+          "large": 0,
+          "p95": 0.17780921100347769,
+          "service": 48.306931276936666,
+          "queue": 0.00020729985430989473,
+          "controller_us": 29.995177214914293,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 184,
+              "correct": 184,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 80,
+              "correct": 80,
+              "timely": 192
+            }
+          }
+        },
+        "reserve": {
+          "n": 384,
+          "joint": 299,
+          "correct": 302,
+          "timely": 381,
+          "large": 177,
+          "p95": 2.6368484539998462,
+          "service": 330.54320157277107,
+          "queue": 0.2529031669091258,
+          "controller_us": 49.44999235097688,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 181,
+              "correct": 184,
+              "timely": 189
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 118,
+              "correct": 118,
+              "timely": 192
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "probability": {
+          "wins": 5,
+          "ties": 2,
+          "losses": 1,
+          "deltas": [
+            1,
+            3,
+            0,
+            -1,
+            1,
+            6,
+            1,
+            0
+          ]
+        },
+        "slack": {
+          "wins": 5,
+          "ties": 2,
+          "losses": 1,
+          "deltas": [
+            1,
+            1,
+            0,
+            -1,
+            1,
+            6,
+            1,
+            0
+          ]
+        },
+        "h4": {
+          "wins": 4,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            1,
+            1,
+            0,
+            -1,
+            1,
+            0,
+            1,
+            -1
+          ]
+        },
+        "fixed": {
+          "wins": 5,
+          "ties": 2,
+          "losses": 1,
+          "deltas": [
+            1,
+            3,
+            0,
+            -1,
+            1,
+            6,
+            1,
+            0
+          ]
+        },
+        "observed_only": {
+          "wins": 4,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            1,
+            1,
+            0,
+            -1,
+            1,
+            0,
+            1,
+            -1
+          ]
+        },
+        "opportunity": {
+          "wins": 4,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            1,
+            1,
+            0,
+            -1,
+            1,
+            0,
+            1,
+            -1
+          ]
+        },
+        "all_small": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            4,
+            5,
+            5,
+            4,
+            5,
+            4,
+            5,
+            3
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "1.3700/1.0000": {
+          "probability": 71,
+          "slack": 73,
+          "h4": 73,
+          "fixed": 71,
+          "observed_only": 73,
+          "opportunity": 73,
+          "all_small": 66,
+          "reserve": 75
+        },
+        "2.1100/1.0000": {
+          "observed_only": 76,
+          "h4": 76,
+          "opportunity": 76,
+          "fixed": 76,
+          "probability": 76,
+          "all_small": 66,
+          "slack": 76,
+          "reserve": 75
+        },
+        "1.0600/1.5000": {
+          "h4": 74,
+          "slack": 68,
+          "observed_only": 74,
+          "reserve": 75,
+          "probability": 68,
+          "all_small": 66,
+          "opportunity": 74,
+          "fixed": 68
+        },
+        "1.3700/1.2500": {
+          "slack": 73,
+          "all_small": 66,
+          "probability": 73,
+          "fixed": 73,
+          "h4": 74,
+          "reserve": 74,
+          "observed_only": 74,
+          "opportunity": 74
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    },
+    "pair2_live": {
+      "runs": 24,
+      "aggregates": {
+        "fixed": {
+          "n": 192,
+          "joint": 56,
+          "correct": 102,
+          "timely": 108,
+          "large": 88,
+          "p95": 13.27416794400051,
+          "service": 578.5088636090513,
+          "queue": 3.075029420697774,
+          "controller_us": 20.299072919745715,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 54,
+              "correct": 92,
+              "timely": 56
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 2,
+              "correct": 10,
+              "timely": 52
+            }
+          }
+        },
+        "probability": {
+          "n": 192,
+          "joint": 132,
+          "correct": 132,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.19195902399951592,
+          "service": 26.131222604039067,
+          "queue": 0.000284486359494925,
+          "controller_us": 64.9536612703135,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 40,
+              "correct": 40,
+              "timely": 96
+            }
+          }
+        },
+        "opportunity": {
+          "n": 192,
+          "joint": 132,
+          "correct": 132,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.18871467901044525,
+          "service": 26.181847835054214,
+          "queue": 0.0003847185466459753,
+          "controller_us": 211.85035912670477,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 40,
+              "correct": 40,
+              "timely": 96
+            }
+          }
+        },
+        "slack": {
+          "n": 192,
+          "joint": 96,
+          "correct": 111,
+          "timely": 176,
+          "large": 71,
+          "p95": 8.080648454008042,
+          "service": 474.526601628997,
+          "queue": 1.2410220698799321,
+          "controller_us": 23.680067746075412,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 77,
+              "correct": 92,
+              "timely": 80
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 19,
+              "correct": 19,
+              "timely": 96
+            }
+          }
+        },
+        "all_small": {
+          "n": 192,
+          "joint": 132,
+          "correct": 132,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.190845946999616,
+          "service": 26.35435707497527,
+          "queue": 0.0002109837346703595,
+          "controller_us": 30.515885441673163,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 40,
+              "correct": 40,
+              "timely": 96
+            }
+          }
+        },
+        "reserve": {
+          "n": 192,
+          "joint": 121,
+          "correct": 121,
+          "timely": 192,
+          "large": 33,
+          "p95": 6.5529584440082544,
+          "service": 235.74168482702953,
+          "queue": 0.3198565284736408,
+          "controller_us": 55.45571347435422,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 92,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 29,
+              "correct": 29,
+              "timely": 96
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "fixed": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            23,
+            22,
+            8,
+            12
+          ]
+        },
+        "probability": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -7,
+            -4
+          ]
+        },
+        "opportunity": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -7,
+            -4
+          ]
+        },
+        "slack": {
+          "wins": 4,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            13,
+            9,
+            1,
+            2
+          ]
+        },
+        "all_small": {
+          "wins": 0,
+          "ties": 2,
+          "losses": 2,
+          "deltas": [
+            0,
+            0,
+            -7,
+            -4
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "3.0761/2.2453": {
+          "fixed": 21,
+          "probability": 66,
+          "opportunity": 66,
+          "slack": 44,
+          "all_small": 66,
+          "reserve": 66
+        },
+        "4.7376/2.2453": {
+          "reserve": 55,
+          "all_small": 66,
+          "probability": 66,
+          "slack": 52,
+          "opportunity": 66,
+          "fixed": 35
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    }
+  },
+  "RTX 5060 Ti": {
+    "desktop_absolute": {
+      "runs": 64,
+      "aggregates": {
+        "probability": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 192,
+          "p95": 1.161093200003961,
+          "service": 176.66504700001678,
+          "queue": 0.002385927864452242,
+          "controller_us": 42.327343711197805,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        },
+        "slack": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 192,
+          "p95": 1.1676800000059302,
+          "service": 178.02765780003392,
+          "queue": 0.0033449666666266844,
+          "controller_us": 25.500520810813516,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        },
+        "h4": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 192,
+          "p95": 1.1768205999978818,
+          "service": 177.8138647000378,
+          "queue": 0.0030909244792193626,
+          "controller_us": 36.964843559417204,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        },
+        "fixed": {
+          "n": 384,
+          "joint": 299,
+          "correct": 304,
+          "timely": 378,
+          "large": 191,
+          "p95": 1.2120807000028435,
+          "service": 181.48697800007358,
+          "queue": 0.09953046510408588,
+          "controller_us": 25.257552086562402,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 188,
+              "correct": 192,
+              "timely": 188
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 111,
+              "correct": 112,
+              "timely": 190
+            }
+          }
+        },
+        "observed_only": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 192,
+          "p95": 1.1680846999952337,
+          "service": 177.47930880001513,
+          "queue": 0.0026791721354015863,
+          "controller_us": 65.91588529166377,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        },
+        "opportunity": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 192,
+          "p95": 1.1802592000021832,
+          "service": 180.38870360006695,
+          "queue": 0.005090442968859558,
+          "controller_us": 101.75989575600397,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        },
+        "all_small": {
+          "n": 384,
+          "joint": 272,
+          "correct": 272,
+          "timely": 384,
+          "large": 0,
+          "p95": 0.12078690000635106,
+          "service": 34.392241800065676,
+          "queue": 0.00010847864562416969,
+          "controller_us": 23.59270833570311,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 80,
+              "correct": 80,
+              "timely": 192
+            }
+          }
+        },
+        "reserve": {
+          "n": 384,
+          "joint": 304,
+          "correct": 304,
+          "timely": 384,
+          "large": 188,
+          "p95": 1.1508318999985931,
+          "service": 171.14858070001355,
+          "queue": 0.002359190885499629,
+          "controller_us": 42.41015625439104,
+          "mode": {
+            "normal": {
+              "n": 192,
+              "joint": 192,
+              "correct": 192,
+              "timely": 192
+            },
+            "recovery": {
+              "n": 192,
+              "joint": 112,
+              "correct": 112,
+              "timely": 192
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "probability": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "slack": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "h4": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "wins": 1,
+          "ties": 7,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0
+          ]
+        },
+        "observed_only": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "opportunity": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "all_small": {
+          "wins": 8,
+          "ties": 0,
+          "losses": 0,
+          "deltas": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 8,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "1.3700/1.0000": {
+          "probability": 76,
+          "slack": 76,
+          "h4": 76,
+          "fixed": 76,
+          "observed_only": 76,
+          "opportunity": 76,
+          "all_small": 68,
+          "reserve": 76
+        },
+        "2.1100/1.0000": {
+          "observed_only": 76,
+          "h4": 76,
+          "opportunity": 76,
+          "fixed": 76,
+          "probability": 76,
+          "all_small": 68,
+          "slack": 76,
+          "reserve": 76
+        },
+        "1.0600/1.5000": {
+          "h4": 76,
+          "slack": 76,
+          "observed_only": 76,
+          "reserve": 76,
+          "probability": 76,
+          "all_small": 68,
+          "opportunity": 76,
+          "fixed": 76
+        },
+        "1.3700/1.2500": {
+          "slack": 76,
+          "all_small": 68,
+          "probability": 76,
+          "fixed": 71,
+          "h4": 76,
+          "reserve": 76,
+          "observed_only": 76,
+          "opportunity": 76
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    },
+    "desktop_normalized": {
+      "runs": 32,
+      "aggregates": {
+        "probability": {
+          "n": 192,
+          "joint": 129,
+          "correct": 149,
+          "timely": 168,
+          "large": 85,
+          "p95": 1.3035395000042627,
+          "service": 80.86985630002891,
+          "queue": 0.18948984166646218,
+          "controller_us": 39.454687604726736,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 78,
+              "correct": 96,
+              "timely": 78
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 51,
+              "correct": 53,
+              "timely": 90
+            }
+          }
+        },
+        "slack": {
+          "n": 192,
+          "joint": 131,
+          "correct": 148,
+          "timely": 173,
+          "large": 81,
+          "p95": 1.2204359999959706,
+          "service": 77.8733287000141,
+          "queue": 0.1560697036457365,
+          "controller_us": 18.74062487180102,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 80,
+              "correct": 96,
+              "timely": 80
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 51,
+              "correct": 52,
+              "timely": 93
+            }
+          }
+        },
+        "h4": {
+          "n": 192,
+          "joint": 131,
+          "correct": 148,
+          "timely": 173,
+          "large": 81,
+          "p95": 1.2403886999964016,
+          "service": 77.78861530000722,
+          "queue": 0.15941971875001096,
+          "controller_us": 31.41145820488115,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 80,
+              "correct": 96,
+              "timely": 80
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 51,
+              "correct": 52,
+              "timely": 93
+            }
+          }
+        },
+        "fixed": {
+          "n": 192,
+          "joint": 92,
+          "correct": 152,
+          "timely": 119,
+          "large": 95,
+          "p95": 1.846862800004601,
+          "service": 89.83246109998436,
+          "queue": 0.4056413828124808,
+          "controller_us": 13.939583330587388,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 53,
+              "correct": 96,
+              "timely": 53
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 39,
+              "correct": 56,
+              "timely": 66
+            }
+          }
+        },
+        "observed_only": {
+          "n": 192,
+          "joint": 127,
+          "correct": 149,
+          "timely": 166,
+          "large": 84,
+          "p95": 1.283311600003799,
+          "service": 80.77554629997758,
+          "queue": 0.18955975729170405,
+          "controller_us": 43.909374918863854,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 76,
+              "correct": 96,
+              "timely": 76
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 51,
+              "correct": 53,
+              "timely": 90
+            }
+          }
+        },
+        "opportunity": {
+          "n": 192,
+          "joint": 135,
+          "correct": 148,
+          "timely": 178,
+          "large": 78,
+          "p95": 1.2112897999977577,
+          "service": 75.15347210004256,
+          "queue": 0.12447615885381917,
+          "controller_us": 124.39218729317267,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 83,
+              "correct": 96,
+              "timely": 83
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 52,
+              "correct": 52,
+              "timely": 95
+            }
+          }
+        },
+        "all_small": {
+          "n": 192,
+          "joint": 136,
+          "correct": 136,
+          "timely": 192,
+          "large": 0,
+          "p95": 0.1176841999986209,
+          "service": 15.472033100035333,
+          "queue": 0.00012050677022064822,
+          "controller_us": 29.13906238669976,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 96,
+              "correct": 96,
+              "timely": 96
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 40,
+              "correct": 40,
+              "timely": 96
+            }
+          }
+        },
+        "reserve": {
+          "n": 192,
+          "joint": 140,
+          "correct": 144,
+          "timely": 188,
+          "large": 39,
+          "p95": 1.1165452999994159,
+          "service": 45.84067400005006,
+          "queue": 0.03460510104139303,
+          "controller_us": 39.75572917624959,
+          "mode": {
+            "normal": {
+              "n": 96,
+              "joint": 92,
+              "correct": 96,
+              "timely": 92
+            },
+            "recovery": {
+              "n": 96,
+              "joint": 48,
+              "correct": 48,
+              "timely": 96
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "probability": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "deltas": [
+            4,
+            5,
+            -2,
+            4
+          ]
+        },
+        "slack": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "deltas": [
+            6,
+            1,
+            -1,
+            3
+          ]
+        },
+        "h4": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "deltas": [
+            6,
+            1,
+            -1,
+            3
+          ]
+        },
+        "fixed": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "deltas": [
+            20,
+            22,
+            -1,
+            7
+          ]
+        },
+        "observed_only": {
+          "wins": 3,
+          "ties": 1,
+          "losses": 0,
+          "deltas": [
+            6,
+            3,
+            0,
+            4
+          ]
+        },
+        "opportunity": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 1,
+          "deltas": [
+            1,
+            2,
+            -1,
+            3
+          ]
+        },
+        "all_small": {
+          "wins": 1,
+          "ties": 2,
+          "losses": 1,
+          "deltas": [
+            0,
+            0,
+            -2,
+            6
+          ]
+        },
+        "reserve": {
+          "wins": 0,
+          "ties": 4,
+          "losses": 0,
+          "deltas": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "cells": {
+        "0.4778/0.3488": {
+          "probability": 59,
+          "slack": 61,
+          "h4": 61,
+          "fixed": 26,
+          "observed_only": 59,
+          "opportunity": 65,
+          "all_small": 68,
+          "reserve": 68
+        },
+        "0.7359/0.3488": {
+          "observed_only": 68,
+          "h4": 70,
+          "opportunity": 70,
+          "fixed": 66,
+          "probability": 70,
+          "all_small": 68,
+          "slack": 70,
+          "reserve": 72
+        }
+      },
+      "row_keys": [
+        "index",
+        "id",
+        "mode",
+        "model",
+        "cap",
+        "correct",
+        "timely",
+        "joint",
+        "parsed",
+        "raw",
+        "finish_reason",
+        "queue_depth",
+        "visible",
+        "scores",
+        "decision_s",
+        "reserve_budget_s",
+        "seen_arrivals",
+        "arrived_s",
+        "completed_s",
+        "emission_jitter_s",
+        "deadline_s",
+        "planned_s",
+        "local_slack_model",
+        "expired_at_dispatch",
+        "controller_s",
+        "server_latency_s",
+        "service_s",
+        "queue_s",
+        "response_s",
+        "tokens",
+        "prompt_tokens"
+      ]
+    }
+  },
+  "scan": {
+    "all_small": {
+      "wins": 50,
+      "ties": 34,
+      "losses": 0,
+      "mean_delta": 21.107142857142858,
+      "min": 0,
+      "max": 45
+    },
+    "fixed": {
+      "wins": 45,
+      "ties": 1,
+      "losses": 38,
+      "mean_delta": 70,
+      "min": -12,
+      "max": 341
+    },
+    "slack": {
+      "wins": 27,
+      "ties": 14,
+      "losses": 43,
+      "mean_delta": 18.416666666666668,
+      "min": -13,
+      "max": 155
+    },
+    "reserve": {
+      "wins": 0,
+      "ties": 84,
+      "losses": 0,
+      "mean_delta": 0,
+      "min": 0,
+      "max": 0
+    },
+    "probability": {
+      "wins": 35,
+      "ties": 14,
+      "losses": 35,
+      "mean_delta": 25.392857142857142,
+      "min": -12,
+      "max": 175
+    },
+    "h4": {
+      "wins": 21,
+      "ties": 15,
+      "losses": 48,
+      "mean_delta": 4.880952380952381,
+      "min": -13,
+      "max": 90
+    },
+    "opportunity": {
+      "wins": 30,
+      "ties": 14,
+      "losses": 40,
+      "mean_delta": 5.2976190476190474,
+      "min": -10,
+      "max": 54
+    },
+    "observed_only": {
+      "wins": 27,
+      "ties": 16,
+      "losses": 41,
+      "mean_delta": 9.166666666666666,
+      "min": -13,
+      "max": 107
+    }
+  }
+}

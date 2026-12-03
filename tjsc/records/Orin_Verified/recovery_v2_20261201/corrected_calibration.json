@@ -1,0 +1,26 @@
+{
+  "normal/4B": {
+    "n": 24,
+    "old": 24,
+    "new": 24,
+    "valid": 24
+  },
+  "normal/0.6B": {
+    "n": 24,
+    "old": 23,
+    "new": 23,
+    "valid": 23
+  },
+  "recovery/0.6B": {
+    "n": 24,
+    "old": 9,
+    "new": 9,
+    "valid": 24
+  },
+  "recovery/4B": {
+    "n": 24,
+    "old": 13,
+    "new": 13,
+    "valid": 24
+  }
+}
