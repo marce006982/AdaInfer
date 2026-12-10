@@ -1,0 +1,49 @@
+{
+  "condition": "F1",
+  "seed": 2026120901,
+  "policy": "slack",
+  "nominal_load": 0.5,
+  "nominal_vision_load": 0.15,
+  "n": 64,
+  "timely_correct": 0.515625,
+  "timely_correct_goodput": 0.8318886705317864,
+  "response_s": {
+    "p50": 0.884345570527131,
+    "p95": 4.063364131961153,
+    "p99": 4.508696718068395
+  },
+  "total_worker_s": 30.644890475086868,
+  "large_calls": 11,
+  "controller_p95_s": 2.0222971215844154e-05,
+  "by_kind": {
+    "routine": {
+      "n": 27,
+      "accuracy": 0.7407407407407407,
+      "deadline_miss": 0.1111111111111111
+    },
+    "query": {
+      "n": 10,
+      "accuracy": 0.9,
+      "deadline_miss": 0.3
+    },
+    "composite": {
+      "n": 15,
+      "accuracy": 0.26666666666666666,
+      "deadline_miss": 0.2
+    },
+    "recovery": {
+      "n": 12,
+      "accuracy": 0.4166666666666667,
+      "deadline_miss": 0.08333333333333333
+    }
+  },
+  "vision_jobs": 486,
+  "vision_p95_s": 0.011568159999995942,
+  "vision_deadline_miss": 0.0,
+  "timely_by_kind": {
+    "routine": 17,
+    "query": 7,
+    "composite": 4,
+    "recovery": 5
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "nominal_llm_load": 0.5,
+  "reference_s": 0.30344242580395075,
+  "mean_gap_s": 0.6068848516079015,
+  "seed": [
+    2026120901,
+    2026120902,
+    2026120903
+  ],
+  "workloads": {
+    "W1": [
+      60,
+      20,
+      10,
+      10
+    ],
+    "W2": [
+      40,
+      20,
+      20,
+      20
+    ],
+    "W3": [
+      25,
+      15,
+      20,
+      40
+    ],
+    "W4": [
+      40,
+      10,
+      10,
+      40
+    ]
+  },
+  "policies": [
+    "all_small",
+    "slack",
+    "AdaInfer"
+  ],
+  "conditions": {
+    "F0": 0,
+    "F1": 0.15,
+    "F2": 0.35,
+    "F3": 0.6,
+    "F4": 0.7
+  },
+  "model_aliases": {
+    "0.6B": "Qwen2.5-1.5B",
+    "4B": "Qwen2.5-7B"
+  },
+  "commands": {
+    "0.6B": [
+      "[redacted]",
+      "-m",
+      "[redacted]",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18343",
+      "--ctx-size",
+      "4608",
+      "--parallel",
+      "1",
+      "--n-gpu-layers",
+      "99",
+      "--device",
+      "CUDA0",
+      "--verbosity",
+      "4",
+      "--threads",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "512",
+      "--no-context-shift",
+      "--cache-ram",
+      "0"
+    ],
+    "4B": [
+      "[redacted]",
+      "-m",
+      "[redacted]",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18344",
+      "--ctx-size",
+      "4608",
+      "--parallel",
+      "1",
+      "--n-gpu-layers",
+      "99",
+      "--device",
+      "CUDA0",
+      "--verbosity",
+      "4",
+      "--threads",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "512",
+      "--no-context-shift",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "isolated_visual_job_s": 0.012247267999999999,
+  "notes": "Frozen selected prompt/grammar and fixed P90; complete 36 online runs and 45 contention runs, balanced 64-request prefix. No adaptive selection based on results."
+}

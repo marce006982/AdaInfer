@@ -1,0 +1,23 @@
+{
+  "matched_shapes": [
+    [
+      2048,
+      16
+    ],
+    [
+      256,
+      64
+    ]
+  ],
+  "isolated_cost_gap": 0.0022301227112622407,
+  "prefill_share_difference": 0.6618693051656983,
+  "routine_shape": [
+    256,
+    16
+  ],
+  "deadlines_ms": [
+    500,
+    1500
+  ],
+  "repetitions": 5
+}

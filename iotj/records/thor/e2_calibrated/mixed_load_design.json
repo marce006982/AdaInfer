@@ -1,0 +1,18 @@
+{
+  "n_calibration_homes": 16,
+  "mean_seconds_per_shape": {
+    "W1": 0.03117975346322055,
+    "W2": 0.21846376538451295,
+    "W3": 0.46457344062946504
+  },
+  "workload_seconds_per_request": {
+    "W4": 0.23807231982573285,
+    "short_long": 0.12482175942386675
+  },
+  "base_gap_s": 0.34010331403676125,
+  "target_max_load": 0.7,
+  "estimated_load_by_workload": {
+    "W4": 0.7,
+    "short_long": 0.36701130001448606
+  }
+}

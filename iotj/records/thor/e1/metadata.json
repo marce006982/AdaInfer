@@ -1,0 +1,99 @@
+{
+  "device": "Thor",
+  "binary": "[redacted]",
+  "weights": {
+    "0.6B": "[redacted]",
+    "4B": "[redacted]"
+  },
+  "seed": 20261209,
+  "concurrency": 1,
+  "native_no_thinking_prefix": true,
+  "dataset_manifest": {
+    "asset_sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+    "salt": "AdaInfer:2026-12-04:expanded:v1:",
+    "targets": {
+      "calibration": 52,
+      "evaluation": 104
+    },
+    "evaluation": {
+      "groups": 104,
+      "states": 208,
+      "splits": {
+        "valid_unseen": 68,
+        "valid_seen": 140
+      },
+      "cases_sha256": "5fd2311c3e4f76e4511366da0e3bc5c9e427fd8c5f66435001f20358d8d9f0e7",
+      "rejected": []
+    },
+    "calibration": {
+      "groups": 52,
+      "states": 104,
+      "splits": {
+        "train": 104
+      },
+      "cases_sha256": "1a5f19a8268164ac4c90d5a68ae41e15ba0ac372363c77e7d3215fe498ea183a",
+      "rejected": []
+    }
+  },
+  "commands": {
+    "0.6B": [
+      "[redacted]",
+      "-m",
+      "[redacted]",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18291",
+      "--ctx-size",
+      "4608",
+      "--parallel",
+      "1",
+      "--n-gpu-layers",
+      "99",
+      "--device",
+      "CUDA0",
+      "--verbosity",
+      "4",
+      "--threads",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "512",
+      "--no-context-shift",
+      "--cache-ram",
+      "0"
+    ],
+    "4B": [
+      "[redacted]",
+      "-m",
+      "[redacted]",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18292",
+      "--ctx-size",
+      "4608",
+      "--parallel",
+      "1",
+      "--n-gpu-layers",
+      "99",
+      "--device",
+      "CUDA0",
+      "--verbosity",
+      "4",
+      "--threads",
+      "4",
+      "--batch-size",
+      "512",
+      "--ubatch-size",
+      "512",
+      "--no-context-shift",
+      "--cache-ram",
+      "0"
+    ]
+  },
+  "version": "version: 0.4.1-dev (build 1, commit 972d231)\nbuilt with GNU 13.3.0 for Linux aarch64",
+  "gpu": "GPU 0: NVIDIA Thor (UUID: GPU-a7c66ad2-6dbb-0ab8-c1a2-37ba6dba3600)",
+  "power_mode": "NV Power Mode: 120W\n1"
+}

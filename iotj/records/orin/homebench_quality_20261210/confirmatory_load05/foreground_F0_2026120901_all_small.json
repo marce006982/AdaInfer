@@ -1,0 +1,46 @@
+{
+  "condition": "F0",
+  "seed": 2026120901,
+  "policy": "all_small",
+  "nominal_load": 0.5,
+  "nominal_vision_load": 0,
+  "n": 64,
+  "timely_correct": 0.546875,
+  "timely_correct_goodput": 0.8832049781765051,
+  "response_s": {
+    "p50": 0.7015161827975164,
+    "p95": 1.783625952484675,
+    "p99": 2.395546344073475
+  },
+  "total_worker_s": 24.518987333751284,
+  "large_calls": 0,
+  "controller_p95_s": 2.1823914721608162e-05,
+  "by_kind": {
+    "routine": {
+      "n": 27,
+      "accuracy": 0.7407407407407407,
+      "deadline_miss": 0.037037037037037035
+    },
+    "query": {
+      "n": 10,
+      "accuracy": 0.9,
+      "deadline_miss": 0.0
+    },
+    "composite": {
+      "n": 15,
+      "accuracy": 0.26666666666666666,
+      "deadline_miss": 0.0
+    },
+    "recovery": {
+      "n": 12,
+      "accuracy": 0.25,
+      "deadline_miss": 0.0
+    }
+  },
+  "timely_by_kind": {
+    "routine": 19,
+    "query": 9,
+    "composite": 4,
+    "recovery": 3
+  }
+}

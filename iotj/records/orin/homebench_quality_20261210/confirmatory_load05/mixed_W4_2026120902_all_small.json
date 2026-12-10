@@ -1,0 +1,45 @@
+{
+  "workload": "W4",
+  "seed": 2026120902,
+  "policy": "all_small",
+  "nominal_load": 0.5,
+  "n": 128,
+  "timely_correct": 0.4453125,
+  "timely_correct_goodput": 0.6997133084434324,
+  "response_s": {
+    "p50": 0.4918165546295228,
+    "p95": 1.1868235463325458,
+    "p99": 1.5700941263518828
+  },
+  "total_worker_s": 46.01637247321196,
+  "large_calls": 0,
+  "controller_p95_s": 2.2432999685406685e-05,
+  "by_kind": {
+    "routine": {
+      "n": 51,
+      "accuracy": 0.7450980392156863,
+      "deadline_miss": 0.0
+    },
+    "query": {
+      "n": 13,
+      "accuracy": 0.8461538461538461,
+      "deadline_miss": 0.0
+    },
+    "composite": {
+      "n": 13,
+      "accuracy": 0.38461538461538464,
+      "deadline_miss": 0.0
+    },
+    "recovery": {
+      "n": 51,
+      "accuracy": 0.058823529411764705,
+      "deadline_miss": 0.0
+    }
+  },
+  "timely_by_kind": {
+    "routine": 38,
+    "query": 11,
+    "composite": 5,
+    "recovery": 3
+  }
+}

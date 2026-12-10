@@ -1,0 +1,42 @@
+{
+  "source_sha256": "08d5cea7e219969e1ca59a675d9afce931abb169a56cd918bcaca409da52e43f",
+  "dataset_sha256": "982f46e355e4cbaac3ae9226ecc270ea3c8e790b23e41445b077755559ab946c",
+  "profile_source_sha256": "063415df28353967d24a9d082b1084d7d3a5fec61d84180164a861163bd07d3c",
+  "seeds": [
+    2026121001,
+    2026121002,
+    2026121003
+  ],
+  "workloads": [
+    "W2",
+    "W4"
+  ],
+  "policies": [
+    "fixed_p90",
+    "length_p90"
+  ],
+  "requests_per_trace": 128,
+  "nominal_load": 0.7,
+  "reference_s": 0.20326336347837545,
+  "slope_s_per_input_token": {
+    "0.6B": 0.00012026188970864858,
+    "4B": 0.0006090095510437518
+  },
+  "fixed_p90_s": {
+    "recovery/0.6B": 0.1693992520449683,
+    "normal/0.6B": 0.5099945920519531,
+    "recovery/4B": 0.6161281390814111,
+    "normal/4B": 1.5004862040514126
+  },
+  "residual_p90_s": {
+    "recovery/0.6B/64": 0.12125344325677127,
+    "normal/0.6B/32": 0.09112023352432144,
+    "normal/0.6B/128": 0.5297039495091039,
+    "normal/0.6B/64": 0.43004393910845695,
+    "recovery/4B/64": 0.37130569746177833,
+    "normal/4B/32": 0.15672430302201806,
+    "normal/4B/64": 0.3810512770575375,
+    "normal/4B/128": 1.2621621844177433
+  },
+  "methodology": "Nonnegative Theil-Sen slope of prefill vs input tokens plus P90 of service-minus-slope by model, mode and configured output cap. Unseen arrivals use the existing fixed profile."
+}

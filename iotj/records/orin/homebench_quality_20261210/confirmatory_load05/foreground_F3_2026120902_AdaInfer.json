@@ -1,0 +1,49 @@
+{
+  "condition": "F3",
+  "seed": 2026120902,
+  "policy": "AdaInfer",
+  "nominal_load": 0.5,
+  "nominal_vision_load": 0.6,
+  "n": 64,
+  "timely_correct": 0.484375,
+  "timely_correct_goodput": 0.7926410337893152,
+  "response_s": {
+    "p50": 1.2678759183155996,
+    "p95": 2.807774808860634,
+    "p99": 3.251866534946849
+  },
+  "total_worker_s": 32.45846800447907,
+  "large_calls": 6,
+  "controller_p95_s": 8.614303078502417e-05,
+  "by_kind": {
+    "routine": {
+      "n": 23,
+      "accuracy": 0.782608695652174,
+      "deadline_miss": 0.43478260869565216
+    },
+    "query": {
+      "n": 13,
+      "accuracy": 0.8461538461538461,
+      "deadline_miss": 0.07692307692307693
+    },
+    "composite": {
+      "n": 14,
+      "accuracy": 0.42857142857142855,
+      "deadline_miss": 0.0
+    },
+    "recovery": {
+      "n": 14,
+      "accuracy": 0.2857142857142857,
+      "deadline_miss": 0.0
+    }
+  },
+  "vision_jobs": 1916,
+  "vision_p95_s": 0.009663297999999987,
+  "vision_deadline_miss": 0.0026096033402922755,
+  "timely_by_kind": {
+    "routine": 11,
+    "query": 10,
+    "composite": 6,
+    "recovery": 4
+  }
+}

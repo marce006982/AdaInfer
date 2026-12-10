@@ -1,0 +1,17 @@
+{
+  "file_counts": {
+    "orin:records": 278,
+    "orin:code": 12,
+    "thor:records": 56,
+    "thor:code": 4
+  },
+  "jsonl_rows": {
+    "orin": 60799,
+    "thor": 6898
+  },
+  "omitted_field_counts": {
+    "output": 23264,
+    "sensitive_string": 18
+  },
+  "excluded_files": []
+}

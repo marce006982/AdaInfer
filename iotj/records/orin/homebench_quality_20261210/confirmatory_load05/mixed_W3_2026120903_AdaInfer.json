@@ -1,0 +1,45 @@
+{
+  "workload": "W3",
+  "seed": 2026120903,
+  "policy": "AdaInfer",
+  "nominal_load": 0.5,
+  "n": 128,
+  "timely_correct": 0.5,
+  "timely_correct_goodput": 0.7757889158246007,
+  "response_s": {
+    "p50": 1.0229446124964667,
+    "p95": 2.618550408880523,
+    "p99": 3.1159750709972514
+  },
+  "total_worker_s": 62.60908817523159,
+  "large_calls": 32,
+  "controller_p95_s": 0.0001571170287206769,
+  "by_kind": {
+    "routine": {
+      "n": 32,
+      "accuracy": 0.71875,
+      "deadline_miss": 0.21875
+    },
+    "query": {
+      "n": 19,
+      "accuracy": 0.8421052631578947,
+      "deadline_miss": 0.0
+    },
+    "composite": {
+      "n": 26,
+      "accuracy": 0.2692307692307692,
+      "deadline_miss": 0.07692307692307693
+    },
+    "recovery": {
+      "n": 51,
+      "accuracy": 0.47058823529411764,
+      "deadline_miss": 0.0
+    }
+  },
+  "timely_by_kind": {
+    "routine": 17,
+    "query": 16,
+    "composite": 7,
+    "recovery": 24
+  }
+}
