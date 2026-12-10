@@ -1,18 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this research compendium, please cite the accompanying manuscript."
-title: "AdaInfer: Feedback-Based Runtime Configuration Control for Edge LLM Inference"
+message: "If you use this research artifact, please cite the accompanying manuscript."
+title: "AdaInfer: Mitigating Scheduling Traps of LLM Recovery Escalation on Shared Non-Preemptive Edge Accelerators"
 type: software
 authors:
-  - family-names: Gong
-    given-names: Yu
-  - family-names: Wang
-    given-names: Ling
-version: 1.0.0
-date-released: 2026-09-12
-abstract: "Code, measurements, request-level records, and analysis scripts supporting AdaInfer."
+  - given-names: Yu
+    family-names: Gong
+  - given-names: Ling
+    family-names: Wang
+version: "3.1.0-iotj"
+date-released: 2026-12-10
+url: "https://github.com/marce006982/AdaInfer"
+repository-code: "https://github.com/marce006982/AdaInfer"
 keywords:
   - edge inference
-  - large language models
-  - runtime configuration
-  - tabular Q-learning
+  - AIoT
+  - LLM serving
+  - deadline-aware scheduling
   - reproducibility
